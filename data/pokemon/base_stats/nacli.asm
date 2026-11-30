@@ -1,0 +1,18 @@
+	bst 280,  55,  55,  75,  35,  35,  25
+	;   bst   hp  atk  def  sat  sdf  spe
+
+	db ROCK, ROCK ; type
+	db 255 ; catch rate
+	db 56 ; base exp
+	db NO_ITEM, HARD_STONE ; held items
+	dn GENDER_F50, HATCH_FAST ; gender ratio, step cycles to hatch
+
+	abilities_for NACLI, STURDY, STURDY, CLEAR_BODY
+	db GROWTH_MEDIUM_SLOW ; growth rate
+	dn EGG_MINERAL, EGG_MINERAL ; egg groups
+
+	ev_yield 1 Def
+
+	; tm/hm learnset
+	tmhm CURSE, TOXIC, HIDDEN_POWER, SUNNY_DAY, PROTECT, RAIN_DANCE, BULLDOZE, EARTHQUAKE, RETURN, DIG, ROCK_SMASH, FLASH_CANNON, SANDSTORM, SUBSTITUTE, FACADE, REST, ATTRACT, ROCK_SLIDE, EXPLOSION, STONE_EDGE, STRENGTH, BODY_SLAM, CHARM, DEFENSE_CURL, DOUBLE_EDGE, EARTH_POWER, ENDURE, HEADBUTT, IRON_HEAD, ROLLOUT, SWAGGER, SLEEP_TALK
+	; end

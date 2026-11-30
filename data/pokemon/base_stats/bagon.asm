@@ -1,0 +1,18 @@
+	bst 300,  45,  75,  60,  40,  30,  50
+	;   bst   hp  atk  def  sat  sdf  spe
+
+	db DRAGON, DRAGON ; type
+	db 45 ; catch rate
+	db 60 ; base exp
+	db NO_ITEM, DRAGON_SCALE ; held items
+	dn GENDER_F50, HATCH_FAST ; gender ratio, step cycles to hatch
+
+	abilities_for BAGON, ROCK_HEAD, ROCK_HEAD, SHEER_FORCE
+	db GROWTH_SLOW ; growth rate
+	dn EGG_DRAGON, EGG_DRAGON ; egg groups
+
+	ev_yield 1 Atk
+
+	; tm/hm learnset
+	tmhm DRAGON_CLAW, ROAR, TOXIC, HIDDEN_POWER, SUNNY_DAY, HONE_CLAWS, PROTECT, RAIN_DANCE, RETURN, ROCK_SMASH, FLAMETHROWER, FIRE_BLAST, SUBSTITUTE, FACADE, FLAME_CHARGE, REST, ATTRACT, ROCK_SLIDE, FALSE_SWIPE, DRAGON_PULSE, SHADOW_CLAW, CUT, SURF, STRENGTH, WATERFALL, BODY_SLAM, CHARM, SLEEP_TALK, SWAGGER, DOUBLE_EDGE, ENDURE, HEADBUTT, IRON_HEAD, ZEN_HEADBUTT
+	; end

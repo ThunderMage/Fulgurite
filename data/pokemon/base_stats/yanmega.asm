@@ -1,0 +1,18 @@
+	bst 515,  86,  76,  86, 116,  56,  95
+	;   bst   hp  atk  def  sat  sdf  spe
+
+	db BUG, DRAGON ; type
+	db 30 ; catch rate
+	db 198 ; base exp
+	db NO_ITEM, WIDE_LENS ; held items
+	dn GENDER_F50, HATCH_MEDIUM_FAST ; gender ratio, step cycles to hatch
+
+	abilities_for YANMEGA, SPEED_BOOST, TINTED_LENS, LEVITATE
+	db GROWTH_MEDIUM_FAST ; growth rate
+	dn EGG_BUG, EGG_BUG ; egg groups
+
+	ev_yield 2 Atk
+
+	; tm/hm learnset
+	tmhm DRAGON_CLAW, CURSE, TOXIC, HIDDEN_POWER, SUNNY_DAY, HYPER_BEAM, PROTECT, GIGA_DRAIN, SOLAR_BEAM, RETURN, PSYCHIC, SHADOW_BALL, DOUBLE_TEAM, SWIFT, AERIAL_ACE, SUBSTITUTE, FACADE, REST, ATTRACT, THIEF, STEEL_WING, LEECH_LIFE, ROOST, DRAGON_PULSE, GIGA_IMPACT, U_TURN, FLASH, FLY, DOUBLE_EDGE, DREAM_EATER, ENDURE, HEADBUTT, SLEEP_TALK, SWAGGER
+	; end

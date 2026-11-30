@@ -1,0 +1,22 @@
+	bst 590, 105, 115, 121,  65,  93,  91
+	;   bst   hp  atk  def  sat  sdf  spe
+
+	db FIRE, DRAGON ; type
+	db 3 ; catch rate
+	db 270 ; base exp
+	db NO_ITEM, CHARCOAL ; held items
+	dn GENDER_UNKNOWN, HATCH_UNKNOWN ; gender ratio, step cycles to hatch
+
+if DEF(FAITHFUL)
+	abilities_for GOUGING_FIRE, MEGA_SOL, MEGA_SOL, MEGA_SOL
+else
+	abilities_for GOUGING_FIRE, MEGA_SOL, MEGA_SOL, MEGA_SOL
+endc
+	db GROWTH_SLOW ; growth rate
+	dn EGG_NONE, EGG_NONE ; egg groups
+
+	ev_yield 3 Def
+
+	; tm/hm learnset
+	tmhm DRAGON_CLAW, ROAR, TOXIC, HIDDEN_POWER, SUNNY_DAY, HONE_CLAWS, HYPER_BEAM, PROTECT, RAIN_DANCE, BULLDOZE, RETURN, DIG, ROCK_SMASH, FLAMETHROWER, SLUDGE_BOMB, FIRE_BLAST, SUBSTITUTE, FACADE, FLAME_CHARGE, REST, DRAGON_PULSE, WILL_O_WISP, GIGA_IMPACT, STRENGTH, BODY_SLAM, COUNTER, DOUBLE_EDGE, ENDURE, HEADBUTT, IRON_HEAD, SLEEP_TALK, SWAGGER, ZEN_HEADBUTT
+	; end

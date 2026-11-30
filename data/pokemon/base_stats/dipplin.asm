@@ -1,0 +1,18 @@
+	bst 485,  80,  80, 110,  95,  80,  40
+	;   bst   hp  atk  def  sat  sdf  spe
+
+	db GRASS, DRAGON ; type
+	db 45 ; catch rate
+	db 170 ; base exp
+	db NO_ITEM, MIRACLE_SEED ; held items
+	dn GENDER_F50, HATCH_FAST ; gender ratio, step cycles to hatch
+
+	abilities_for DIPPLIN, GLUTTONY, BULLETPROOF, REGENERATOR
+	db GROWTH_MEDIUM_SLOW ; growth rate
+	dn EGG_GRASS, EGG_DRAGON ; egg groups
+
+	ev_yield 2 Def
+
+	; tm/hm learnset
+	tmhm TOXIC, HIDDEN_POWER, SUNNY_DAY, HYPER_BEAM, PROTECT, GIGA_DRAIN, SOLAR_BEAM, RETURN, ROCK_SMASH, REFLECT, SUBSTITUTE, FACADE, REST, ATTRACT, LEECH_LIFE, ENERGY_BALL, DRAGON_PULSE, GIGA_IMPACT, U_TURN, FLASH, GYRO_BALL, CUT, BODY_SLAM, CHARM, DEFENSE_CURL, DOUBLE_EDGE, ENDURE, HEADBUTT, ROLLOUT, SEED_BOMB, SLEEP_TALK
+	; end

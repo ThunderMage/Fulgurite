@@ -1,0 +1,18 @@
+	bst 319,  50,  47,  50,  57,  50,  65
+	;   bst   hp  atk  def  sat  sdf  spe
+
+	db BUG, ELECTRIC ; type
+	db 190 ; catch rate
+	db 64 ; base exp
+	db NO_ITEM, SILVERPOWDER ; held items
+	dn GENDER_F50, HATCH_FAST ; gender ratio, step cycles to hatch
+
+	abilities_for JOLTIK, COMPOUND_EYES, UNNERVE, SWARM
+	db GROWTH_MEDIUM_FAST ; growth rate
+	dn EGG_BUG, EGG_BUG ; egg groups
+
+	ev_yield 1 Spe
+
+	; tm/hm learnset
+	tmhm TOXIC, HIDDEN_POWER, LIGHT_SCREEN, PROTECT, RAIN_DANCE, GIGA_DRAIN, THUNDERBOLT, THUNDER, RETURN, SWIFT, SUBSTITUTE, FACADE, REST, ATTRACT, THIEF, LEECH_LIFE, ENERGY_BALL, FALSE_SWIPE, X_SCISSOR, WILD_CHARGE, POISON_JAB, FLASH, VOLT_SWITCH, THUNDER_WAVE, CUT, AGILITY, CHARM, ENDURE, HEADBUTT, SLEEP_TALK, SWAGGER, ZAP_CANNON, SUCKER_PUNCH, DOUBLE_TEAM
+	; end

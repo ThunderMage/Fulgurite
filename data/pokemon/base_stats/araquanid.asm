@@ -1,0 +1,18 @@
+	bst 484,  68,  80,  92,  80, 122,  42
+	;   bst   hp  atk  def  sat  sdf  spe
+
+	db WATER, BUG ; type
+	db 100 ; catch rate
+	db 159 ; base exp
+	db NO_ITEM, MYSTIC_WATER ; held items
+	dn GENDER_F50, HATCH_FAST ; gender ratio, step cycles to hatch
+
+	abilities_for ARAQUANID, WATER_ABSORB, WATER_ABSORB, DRIZZLE
+	db GROWTH_MEDIUM_FAST ; growth rate
+	dn EGG_WATER1, EGG_BUG ; egg groups
+
+	ev_yield 2 SDf
+	
+	; tm/hm learnset
+	tmhm TOXIC, HIDDEN_POWER, ICE_BEAM, BLIZZARD, HYPER_BEAM, PROTECT, RAIN_DANCE, GIGA_DRAIN, RETURN, REFLECT, SUBSTITUTE, FACADE, REST, ATTRACT, LEECH_LIFE, SCALD, X_SCISSOR, WATER_PULSE, POISON_JAB, GIGA_IMPACT, CUT, SURF, WHIRLPOOL, WATERFALL, BODY_SLAM, CHARM, ENDURE, HEADBUTT, ICY_WIND, SLEEP_TALK, SWAGGER, AURORA_BEAM
+	; end

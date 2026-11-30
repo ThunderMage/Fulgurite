@@ -1,0 +1,18 @@
+	bst 340,  50,  70,  50,  50,  50,  70
+	;   bst   hp  atk  def  sat  sdf  spe
+
+	db GROUND, DRAGON ; type
+	db 120 ; catch rate
+	db 119 ; base exp
+	db NO_ITEM, SOFT_SAND ; held items
+	dn GENDER_F50, HATCH_FAST ; gender ratio, step cycles to hatch
+
+	abilities_for VIBRAVA, LEVITATE, LEVITATE, LEVITATE
+	db GROWTH_MEDIUM_SLOW ; growth rate
+	dn EGG_BUG, EGG_DRAGON ; egg groups
+
+	ev_yield 1 Atk, 1 Spe
+
+	; tm/hm learnset
+	tmhm DRAGON_CLAW, TOXIC, HIDDEN_POWER, SUNNY_DAY, HYPER_BEAM, PROTECT, BULLDOZE, SOLAR_BEAM, EARTHQUAKE, RETURN, DIG, ROCK_SMASH, SANDSTORM, SWIFT, AERIAL_ACE, SUBSTITUTE, FACADE, REST, ATTRACT, STEEL_WING, ROCK_SLIDE, LEECH_LIFE, DRAGON_PULSE, GIGA_IMPACT, U_TURN, STONE_EDGE, CUT, FLY, STRENGTH, BODY_SLAM, CHARM, DOUBLE_EDGE, EARTH_POWER, ENDURE, HEADBUTT, SWAGGER
+	; end

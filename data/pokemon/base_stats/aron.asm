@@ -1,0 +1,18 @@
+	bst 330,  50,  70, 100,  40,  40,  30
+	;   bst   hp  atk  def  sat  sdf  spe
+
+	db STEEL, STEEL ; type
+	db 180 ; catch rate
+	db 66 ; base exp
+	db NO_ITEM, METAL_COAT ; held items
+	dn GENDER_F50, HATCH_FAST ; gender ratio, step cycles to hatch
+
+	abilities_for ARON, STURDY, ROCK_HEAD, FILTER
+	db GROWTH_SLOW ; growth rate
+	dn EGG_MONSTER, EGG_MONSTER ; egg groups
+
+	ev_yield 1 Def
+
+	; tm/hm learnset
+	tmhm TOXIC, HIDDEN_POWER, HONE_CLAWS, PROTECT, BULLDOZE, EARTHQUAKE, RETURN, DIG, ROCK_SMASH, FLASH_CANNON, SANDSTORM, SUBSTITUTE, FACADE, REST, ATTRACT, ROCK_SLIDE, FALSE_SWIPE, SHADOW_CLAW, STONE_EDGE, GYRO_BALL, CUT, STRENGTH, BODY_SLAM, CHARM, DEFENSE_CURL, DOUBLE_EDGE, EARTH_POWER, ENDURE, HEADBUTT, IRON_HEAD, ROLLOUT, SLEEP_TALK, SWAGGER, ZEN_HEADBUTT
+	; end

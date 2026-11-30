@@ -1,0 +1,18 @@
+	bst 360,  55,  85,  55,  50,  55,  60
+	;   bst   hp  atk  def  sat  sdf  spe
+
+	db BUG, FIRE ; type
+	db 45 ; catch rate
+	db 72 ; base exp
+	db NO_ITEM, SILVERPOWDER ; held items
+	dn GENDER_F50, HATCH_SLOW ; gender ratio, step cycles to hatch
+
+	abilities_for MEW, FLAME_BODY, FLAME_BODY, SWARM
+	db GROWTH_SLOW ; growth rate
+	dn EGG_NONE, EGG_NONE ; egg groups
+
+	ev_yield 1 Atk
+
+	; tm/hm learnset
+	tmhm CALM_MIND, TOXIC, HIDDEN_POWER, SUNNY_DAY, LIGHT_SCREEN, PROTECT, RAIN_DANCE, GIGA_DRAIN, SOLAR_BEAM, RETURN, PSYCHIC, FLAMETHROWER, FIRE_BLAST, SUBSTITUTE, FACADE, FLAME_CHARGE, REST, ATTRACT, LEECH_LIFE, X_SCISSOR, WILD_CHARGE, ACROBATICS, U_TURN, CUT, BODY_SLAM, CHARM, COUNTER, DEFENSE_CURL, DOUBLE_EDGE, ENDURE, HEADBUTT, SLEEP_TALK, SWAGGER
+	; end

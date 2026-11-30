@@ -1,0 +1,18 @@
+	bst 550,  60,  60,  60, 120, 130, 120
+	;   bst   hp  atk  def  sat  sdf  spe
+
+	db GHOST, FAIRY ; type
+	db 30 ; catch rate
+	db 285 ; base exp
+	db NO_ITEM, SPELL_TAG ; held items
+	dn GENDER_UNKNOWN, HATCH_UNKNOWN ; gender ratio, step cycles to hatch
+
+	abilities_for FLUTTER_MANE, LEVITATE, LEVITATE, LEVITATE
+	db GROWTH_SLOW ; growth rate
+	dn EGG_NONE, EGG_NONE ; egg groups
+
+	ev_yield 1 SAt, 1 SDf, 1 Spe
+
+	; tm/hm learnset
+	tmhm CALM_MIND, TOXIC, HIDDEN_POWER, SUNNY_DAY, HYPER_BEAM, PROTECT, THUNDERBOLT, THUNDER, RETURN, PSYCHIC, SHADOW_BALL, DOUBLE_TEAM, SWIFT, SUBSTITUTE, REST, DAZZLINGLEAM, ENERGY_BALL, DARK_PULSE, WILL_O_WISP, GIGA_IMPACT, THUNDER_WAVE, FLY, CHARM, DREAM_EATER, ENDURE, HYPER_VOICE, ICY_WIND, SLEEP_TALK, SWAGGER, TRICK_ROOM
+	; end
