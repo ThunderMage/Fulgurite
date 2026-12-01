@@ -115,85 +115,85 @@
 	def_grass_wildmons ROCK_TUNNEL_1F
 	db 6 percent ; encounter rate
 	; morn
-	wildmon 49, MAROWAK ; CHANGE TO NACLI
-	wildmon 50, SLUGMA
-	wildmon 51, SANDSHREW
-	wildmon 51, ONIX ; CHANGE TO MAKUHITA
-	wildmon 51, GOLBAT ; CHANGE TO TRAPINCH
-	wildmon 54, MACHOKE
-	wildmon 51, MAROWAK
+	wildmon 24, MAROWAK ; CHANGE TO NACLI
+	wildmon 24, SLUGMA
+	wildmon 24, SANDSHREW
+	wildmon 24, ONIX ; CHANGE TO MAKUHITA
+	wildmon 24, GOLBAT ; CHANGE TO TRAPINCH
+	wildmon 24, MACHOKE
+	wildmon 24, MAROWAK
 	; day
-	wildmon 49, MAROWAK
-	wildmon 50, SLUGMA
-	wildmon 51, SANDSHREW
-	wildmon 51, ONIX
-	wildmon 51, GOLBAT
-	wildmon 54, MACHOKE
-	wildmon 51, MAROWAK
+	wildmon 24, MAROWAK
+	wildmon 24, SLUGMA
+	wildmon 24, SANDSHREW
+	wildmon 24, ONIX
+	wildmon 24, GOLBAT
+	wildmon 24, MACHOKE
+	wildmon 24, MAROWAK
 	; nite
-	wildmon 49, MAROWAK
-	wildmon 50, SLUGMA
-	wildmon 51, SANDSHREW
-	wildmon 51, ONIX
-	wildmon 54, HAUNTER
-	wildmon 51, GOLBAT
-	wildmon 51, GOLBAT
+	wildmon 24, MAROWAK
+	wildmon 24, SLUGMA
+	wildmon 24, SANDSHREW
+	wildmon 24, ONIX
+	wildmon 24, HAUNTER
+	wildmon 24, GOLBAT
+	wildmon 24, GOLBAT
 	end_grass_wildmons
 
 	def_grass_wildmons ROCK_TUNNEL_B1F
 	db 6 percent ; encounter rate
 	; morn
-	wildmon 50, MAROWAK
-	wildmon 51, GRAVELER
-	wildmon 52, ONIX
-	wildmon 52, GOLBAT
-	wildmon 55, MACHOKE
-	wildmon 52, GRAVELER
-	wildmon 52, STEELIX
+	wildmon 25, MAROWAK
+	wildmon 25, GRAVELER
+	wildmon 25, ONIX
+	wildmon 25, GOLBAT
+	wildmon 25, MACHOKE
+	wildmon 25, GRAVELER
+	wildmon 25, STEELIX
 	; day
-	wildmon 50, MAROWAK
-	wildmon 51, GRAVELER
-	wildmon 52, ONIX
-	wildmon 52, GOLBAT
-	wildmon 55, MACHOKE
-	wildmon 52, GRAVELER
-	wildmon 52, STEELIX
+	wildmon 25, MAROWAK
+	wildmon 25, GRAVELER
+	wildmon 25, ONIX
+	wildmon 25, GOLBAT
+	wildmon 25, MACHOKE
+	wildmon 25, GRAVELER
+	wildmon 25, STEELIX
 	; nite
-	wildmon 50, MAROWAK
-	wildmon 51, GRAVELER
-	wildmon 52, ONIX
-	wildmon 52, HAUNTER
-	wildmon 55, GOLBAT
-	wildmon 52, GRAVELER
-	wildmon 52, STEELIX
+	wildmon 25, MAROWAK
+	wildmon 25, GRAVELER
+	wildmon 25, ONIX
+	wildmon 25, HAUNTER
+	wildmon 25, GOLBAT
+	wildmon 25, GRAVELER
+	wildmon 25, STEELIX
 	end_grass_wildmons
 
 	def_grass_wildmons ROCK_TUNNEL_2F
 	db 6 percent ; encounter rate
 	; morn
-	wildmon 52, MAROWAK
-	wildmon 54, GRAVELER
-	wildmon 52, GOLBAT
-	wildmon 54, MACHOKE
-	wildmon 55, GRAVELER
-	wildmon 55, KANGASKHAN
-	wildmon 56, KANGASKHAN
+	wildmon 25, MAROWAK
+	wildmon 25, GRAVELER
+	wildmon 25, GOLBAT
+	wildmon 25, MACHOKE
+	wildmon 25, GRAVELER
+	wildmon 25, KANGASKHAN
+	wildmon 25, KANGASKHAN
 	; day
-	wildmon 52, MAROWAK
-	wildmon 54, GRAVELER
-	wildmon 52, GOLBAT
-	wildmon 54, MACHOKE
-	wildmon 55, GRAVELER
-	wildmon 55, KANGASKHAN
-	wildmon 56, KANGASKHAN
+	wildmon 25, MAROWAK
+	wildmon 25, GRAVELER
+	wildmon 25, GOLBAT
+	wildmon 25, MACHOKE
+	wildmon 25, GRAVELER
+	wildmon 25, KANGASKHAN
+	wildmon 25, KANGASKHAN
 	; nite
-	wildmon 52, GOLBAT
-	wildmon 54, GRAVELER
-	wildmon 52, GRAVELER
-	wildmon 54, MACHOKE
-	wildmon 55, GOLBAT
-	wildmon 55, HAUNTER
-	wildmon 56, HAUNTER
+	wildmon 25, GOLBAT
+	wildmon 25, GRAVELER
+	wildmon 25, GRAVELER
+	wildmon 25, MACHOKE
+	wildmon 25, GOLBAT
+	wildmon 25, HAUNTER
+	wildmon 25, HAUNTER
 	end_grass_wildmons
 
 	def_grass_wildmons VICTORY_ROAD_1F
@@ -675,29 +675,29 @@
 	def_grass_wildmons ROUTE_12_SOUTH
 	db 12 percent ; encounter rate
 	; morn
-	wildmon 50, MEOWTH, ALOLAN_FORM
-	wildmon 50, TEDDIURSA
-	wildmon 50, SNEASEL, HISUIAN_FORM
-	wildmon 51, WEEPINBELL ; CHANGE TO MIMIKYU
-	wildmon 53, FARFETCH_D
-	wildmon 52, FARFETCH_D
-	wildmon 54, FARFETCH_D
+	wildmon 25, MEOWTH, ALOLAN_FORM
+	wildmon 25, TEDDIURSA
+	wildmon 25, SNEASEL, HISUIAN_FORM
+	wildmon 25, WEEPINBELL ; CHANGE TO MIMIKYU
+	wildmon 25, FARFETCH_D
+	wildmon 25, FARFETCH_D
+	wildmon 25, FARFETCH_D
 	; day
-	wildmon 50, MEOWTH, ALOLAN_FORM
-	wildmon 50, TEDDIURSA
-	wildmon 50, SNEASEL, HISUIAN_FORM
-	wildmon 51, WEEPINBELL
-	wildmon 53, FARFETCH_D
-	wildmon 52, FARFETCH_D
-	wildmon 54, FARFETCH_D
+	wildmon 25, MEOWTH, ALOLAN_FORM
+	wildmon 25, TEDDIURSA
+	wildmon 25, SNEASEL, HISUIAN_FORM
+	wildmon 25, WEEPINBELL
+	wildmon 25, FARFETCH_D
+	wildmon 25, FARFETCH_D
+	wildmon 25, FARFETCH_D
 	; nite
-	wildmon 50, MEOWTH, ALOLAN_FORM
-	wildmon 50, TEDDIURSA
-	wildmon 50, SNEASEL, HISUIAN_FORM
-	wildmon 51, GLOOM
-	wildmon 53, FARFETCH_D
-	wildmon 52, FARFETCH_D
-	wildmon 54, FARFETCH_D
+	wildmon 25, MEOWTH, ALOLAN_FORM
+	wildmon 25, TEDDIURSA
+	wildmon 25, SNEASEL, HISUIAN_FORM
+	wildmon 25, GLOOM
+	wildmon 25, FARFETCH_D
+	wildmon 25, FARFETCH_D
+	wildmon 25, FARFETCH_D
 	end_grass_wildmons
 
 	def_grass_wildmons ROUTE_13_EAST

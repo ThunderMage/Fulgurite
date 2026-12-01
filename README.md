@@ -1,3 +1,7 @@
+# Everything below the dotted line is the contents of the README from [Rangi42's Polished Crystal Repository](https://github.com/Rangi42/polishedcrystal), which this project uses as a foundation.
+
+# .........................................................................................................................
+
 # Pokémon Polished Crystal
 
 This is a custom Pokémon game based on [the Pokémon Crystal disassembly](https://github.com/pret/pokecrystal).

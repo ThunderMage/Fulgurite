@@ -32,6 +32,10 @@ Route10North_MapScriptHeader:
 	; cuttree_event 14,  6, EVENT_ROUTE_10_CUT_TREE_1
 	; cuttree_event 15,  6, EVENT_ROUTE_10_CUT_TREE_2
 	; object_event 14,  7, SPRITE_FLOATING_BALL, SPRITEMOVEDATA_POKEMON, 0, 0, -1, 0, OBJECTTYPE_SCRIPT, 0, Route10NorthElectrode, EVENT_ROUTE_10_NORTH_ELECTRODE
+	object_event 18, 20, SPRITE_CAMPER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, 0, OBJECTTYPE_GENERICTRAINER, 3, GenericTrainerCamperGrant, -1
+	object_event 12, 16, SPRITE_ACE_TRAINER_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, 0, OBJECTTYPE_GENERICTRAINER, 1, GenericTrainerAceDuoThomandkae1, -1
+	object_event 13, 16, SPRITE_ACE_TRAINER_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, 0, OBJECTTYPE_GENERICTRAINER, 1, GenericTrainerAceDuoThomandkae2, -1
+	object_event  9, 24, SPRITE_COWGIRL, SPRITEMOVEDATA_SPINRANDOM_FAST, 0, 0, -1, 0, OBJECTTYPE_GENERICTRAINER, 2, GenericTrainerCowgirlDaniela, -1
 
 	object_const_def
 	; const ROUTE10_ZAPDOS
@@ -41,6 +45,84 @@ Route10North_MapScriptHeader:
 	; const ROUTE10_KRIS
 	; const ROUTE10_CRYS
 	; const ROUTE10_BETA
+
+GenericTrainerCamperGrant:
+	generictrainer CAMPER, GRANT, EVENT_BEAT_CAMPER_GRANT, CamperGrantSeenText, CamperGrantBeatenText
+	
+	text "See ya!"
+	done
+
+GenericTrainerAceDuoThomandkae1:
+	generictrainer ACE_DUO, THOMANDKAE1, EVENT_BEAT_ACE_DUO_THOM_AND_KAE, AceDuoThomandkae1SeenText, AceDuoThomandkae1BeatenText
+
+	text "Thom: Your power"
+	line "is impossible to"
+	cont "predict!"
+	done
+
+GenericTrainerAceDuoThomandkae2:
+	generictrainer ACE_DUO, THOMANDKAE2, EVENT_BEAT_ACE_DUO_THOM_AND_KAE, AceDuoThomandkae2SeenText, AceDuoThomandkae2BeatenText
+
+	text "Kae: I figured you"
+	line "were an ordinary"
+
+	para "lone trainer."
+	line "Boy, was I wrong!"
+	done
+	
+GenericTrainerCowgirlDaniela:
+	generictrainer COWGIRL, DANIELA, EVENT_BEAT_COWGIRL_DANIELA, CowgirlDanielaSeenText, CowgirlDanielaBeatenText
+
+	text "Have you ever"
+	line "tried to ride a"
+	cont "Tauros?"
+	done
+
+CamperGrantSeenText:
+	text "I'm not good with"
+	line "crowds, so I'm"
+	cont "camping out here"
+	cont "with my #mon!"
+	done
+
+CamperGrantBeatenText:
+	text "I should head"
+	line "deeper into the"
+	cont "mountain…"
+	done
+	
+AceDuoThomandkae1SeenText:
+	text "Thom: One plus one"
+	line "is two. But the"
+
+	para "two of us together"
+	line "is much stronger!"
+	done
+
+AceDuoThomandkae1BeatenText:
+	text "Thom: That wasn't"
+	line "what I expected…"
+	done
+
+AceDuoThomandkae2SeenText:
+	text "Kae: The two of us"
+	line "aren't just some"
+	cont "boring pair!"
+	done
+
+AceDuoThomandkae2BeatenText:
+	text "Kae: You're"
+	line "unusual, too!"
+	done
+	
+CowgirlDanielaSeenText:
+	text "Hiya, cutie!"
+	done
+
+CowgirlDanielaBeatenText:
+	text "Well aren't you a"
+	line "feisty one?"
+	done
 
 ; Route10NorthLawrenceScene:
 	; sdefer Route10NorthLawrenceEncounter1Script

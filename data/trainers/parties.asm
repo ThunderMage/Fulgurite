@@ -2272,9 +2272,9 @@ YoungsterGroup:
 	end_trainer
 
 	def_trainer CHAZ, "Chaz"
-	tr_mon 23, SANDSHREW, MALE
-	tr_mon 23, FURRET, MALE
-	tr_mon 23, GRIMER, MALE | ALOLAN_FORM
+	tr_mon 24, SANDSHREW, MALE
+	tr_mon 24, FURRET, MALE
+	tr_mon 24, GRIMER, MALE | ALOLAN_FORM
 	end_trainer
 
 	def_trainer TYLER, "Tyler"
@@ -2492,8 +2492,8 @@ CamperGroup:
 	end_trainer
 
 	def_trainer GRANT, "Grant"
-	tr_mon LEVEL_FROM_BADGES + 1, CRADILY
-	tr_mon LEVEL_FROM_BADGES + 1, MARILL
+	tr_mon 25, CRADILY
+	tr_mon 25, MARILL
 	end_trainer
 
 	def_trainer CRAIG, "Craig"
@@ -2758,13 +2758,13 @@ TwinsGroup:
 	end_trainer
 
 	def_trainer DAYANDDANI1, "Day & Dani"
-	tr_mon 23, PIKACHU
-	tr_mon 23, EEVEE
+	tr_mon 24, PIKACHU
+	tr_mon 24, EEVEE
 	end_trainer
 
 	def_trainer DAYANDDANI2, "Day & Dani"
-	tr_mon 23, EEVEE
-	tr_mon 23, PIKACHU
+	tr_mon 24, EEVEE
+	tr_mon 24, PIKACHU
 	end_trainer
 
 	def_trainer KAYANDTIA1, "Kay & Tia"
@@ -3665,13 +3665,13 @@ PokefanMGroup:
 	end_trainer
 
 	def_trainer REX, "Rex"
-	tr_mon 23, PHANPY @ SITRUS_BERRY
-	tr_mon 23, AZUMARILL @ SITRUS_BERRY
+	tr_mon 24, PHANPY @ SITRUS_BERRY
+	tr_mon 24, AZUMARILL @ SITRUS_BERRY
 	end_trainer
 
 	def_trainer ALLAN, "Allan"
-	tr_mon 23, TEDDIURSA @ SITRUS_BERRY
-	tr_mon 23, TOGETIC @ SITRUS_BERRY
+	tr_mon 24, TEDDIURSA @ SITRUS_BERRY
+	tr_mon 24, TOGETIC @ SITRUS_BERRY
 	end_trainer
 
 
@@ -5287,8 +5287,8 @@ CowgirlGroup:
 	end_trainer
 
 	def_trainer DANIELA, "Daniela"
-	tr_mon LEVEL_FROM_BADGES + 3, TAUROS
-	tr_mon LEVEL_FROM_BADGES + 3, MILTANK
+	tr_mon 25, TAUROS
+	tr_mon 25, MILTANK
 	end_trainer
 
 
@@ -6312,9 +6312,9 @@ GuitaristFGroup:
 	end_trainer
 
 	def_trainer WANDA, "Wanda"
-	tr_mon 23, VOLTORB
-	tr_mon 23, JOLTIK
-	tr_mon 23, MAGNETON
+	tr_mon 24, VOLTORB
+	tr_mon 24, JOLTIK
+	tr_mon 24, MAGNETON
 	end_trainer
 
 	def_trainer JACLYN, "Jaclyn"
@@ -7032,13 +7032,13 @@ AceDuoGroup:
 	end_trainer
 
 	def_trainer THOMANDKAE1, "Thom & Kae"
-	tr_mon LEVEL_FROM_BADGES + 2, MAGMAR, MALE
-	tr_mon LEVEL_FROM_BADGES + 2, ELECTABUZZ, FEMALE
+	tr_mon 25, MAGMAR, MALE
+	tr_mon 25, ELECTABUZZ, FEMALE
 	end_trainer
 
 	def_trainer THOMANDKAE2, "Thom & Kae"
-	tr_mon LEVEL_FROM_BADGES + 2, ELECTABUZZ, FEMALE
-	tr_mon LEVEL_FROM_BADGES + 2, MAGMAR, MALE
+	tr_mon 25, ELECTABUZZ, FEMALE
+	tr_mon 25, MAGMAR, MALE
 	end_trainer
 
 	def_trainer ZACANDJEN1, "Zac & Jen"
