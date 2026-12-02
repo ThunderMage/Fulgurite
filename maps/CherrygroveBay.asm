@@ -15,9 +15,9 @@ CherrygroveBay_MapScriptHeader:
 
 	def_object_events
 	object_event  9, 32, SPRITE_HIKER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, 0, OBJECTTYPE_SCRIPT, 0, CherrygroveBayHikerScript, -1
-	object_event 23, 25, SPRITE_HIKER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, 0, OBJECTTYPE_GENERICTRAINER, 2, GenericTrainerHikerTony, -1
+	; object_event 23, 25, SPRITE_HIKER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, 0, OBJECTTYPE_GENERICTRAINER, 2, GenericTrainerHikerTony, -1
 	object_event 15, 43, SPRITE_FISHER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, 0, OBJECTTYPE_COMMAND, jumptextfaceplayer, CherrygroveBayFisherText, -1
-	object_event  7, 39, SPRITE_SWIMMER_GUY, SPRITEMOVEDATA_SPINCLOCKWISE, 0, 0, -1, 0, OBJECTTYPE_GENERICTRAINER, 2, GenericTrainerSwimmermThomas, -1
+	; object_event  7, 39, SPRITE_SWIMMER_GUY, SPRITEMOVEDATA_SPINCLOCKWISE, 0, 0, -1, 0, OBJECTTYPE_GENERICTRAINER, 2, GenericTrainerSwimmermThomas, -1
 	object_event  7, 22, SPRITE_SWIMMER_GIRL, SPRITEMOVEDATA_SPINCOUNTERCLOCKWISE, 0, 0, -1, 0, OBJECTTYPE_GENERICTRAINER, 4, GenericTrainerSwimmerfSally, -1
 	object_event 22, 39, SPRITE_SWIMMER_GIRL, SPRITEMOVEDATA_SPINRANDOM_SLOW, 0, 0, -1, PAL_NPC_DARK_GREEN, OBJECTTYPE_TRAINER, 4, TrainerSwimmerfTara, -1
 	itemball_event 22, 23, SHINY_STONE, 1, EVENT_CHERRYGROVE_BAY_SHINY_STONE
@@ -182,23 +182,23 @@ CherrygroveBayTutorEarthPowerScript:
 	cont "Earth Power."
 	done
 
-GenericTrainerSwimmermThomas:
-	generictrainer SWIMMERM, THOMAS, EVENT_BEAT_SWIMMERM_THOMAS, .SeenText, .BeatenText
+; GenericTrainerSwimmermThomas:
+	; generictrainer SWIMMERM, THOMAS, EVENT_BEAT_SWIMMERM_THOMAS, .SeenText, .BeatenText
 
-	text "My #mon knows"
-	line "how to Surf, but"
-	cont "I prefer swimming."
-	done
+	; text "My #mon knows"
+	; line "how to Surf, but"
+	; cont "I prefer swimming."
+	; done
 
-.SeenText:
-	text "Do you know how to"
-	line "swim? I can teach"
-	cont "you, if you want."
-	done
+; .SeenText:
+	; text "Do you know how to"
+	; line "swim? I can teach"
+	; cont "you, if you want."
+	; done
 
-.BeatenText:
-	text "Glub, glub, glub…"
-	done
+; .BeatenText:
+	; text "Glub, glub, glub…"
+	; done
 
 GenericTrainerSwimmerfSally:
 	generictrainer SWIMMERF, SALLY, EVENT_BEAT_SWIMMERF_SALLY, .SeenText, .BeatenText
@@ -250,31 +250,31 @@ TrainerSwimmerfTara:
 	line "losing…"
 	done
 
-GenericTrainerHikerTony:
-	generictrainer HIKER, TONY, EVENT_BEAT_HIKER_TONY, .SeenText, .BeatenText
+; GenericTrainerHikerTony:
+	; generictrainer HIKER, TONY, EVENT_BEAT_HIKER_TONY, .SeenText, .BeatenText
 
-	text "After a long hike,"
-	line "I saw what looked"
+	; text "After a long hike,"
+	; line "I saw what looked"
 
-	para "like a big bird"
-	line "flying this way!"
+	; para "like a big bird"
+	; line "flying this way!"
 
-	para "Where was it head-"
-	line "ing to and why?"
-	done
+	; para "Where was it head-"
+	; line "ing to and why?"
+	; done
 
-.SeenText:
-	text "I hiked through"
-	line "miles of woods"
+; .SeenText:
+	; text "I hiked through"
+	; line "miles of woods"
 
-	para "just to see the"
-	line "legendary bird"
-	cont "#mon!"
-	done
+	; para "just to see the"
+	; line "legendary bird"
+	; cont "#mon!"
+	; done
 
-.BeatenText:
-	text "I'm exhausted…"
-	done
+; .BeatenText:
+	; text "I'm exhausted…"
+	; done
 
 CherrygroveBayFisherText:
 	text "I can watch"

@@ -17,13 +17,13 @@ Route45_MapScriptHeader:
 	def_object_events
 	object_event 19, 75, SPRITE_DRAGON_TAMER, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 0, 2, -1, 0, OBJECTTYPE_SCRIPT, 0, Route45Dragon_tamerScript, -1
 	; object_event  5, 59, SPRITE_BATTLE_GIRL, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, 0, OBJECTTYPE_GENERICTRAINER, 1, GenericTrainerBattleGirlNozomi, -1
-	object_event 12, 18, SPRITE_HIKER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, 0, OBJECTTYPE_GENERICTRAINER, 1, GenericTrainerHikerErik, -1
+	; object_event 12, 18, SPRITE_HIKER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, 0, OBJECTTYPE_GENERICTRAINER, 1, GenericTrainerHikerErik, -1
 	object_event 19, 65, SPRITE_HIKER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, 0, OBJECTTYPE_GENERICTRAINER, 2, GenericTrainerHikerMichael, -1
 	object_event  7, 28, SPRITE_HIKER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, 0, OBJECTTYPE_TRAINER, 2, TrainerHikerParry, -1
 	object_event 13, 65, SPRITE_HIKER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, 0, OBJECTTYPE_GENERICTRAINER, 1, GenericTrainerHikerTimothy, -1
 	object_event 16, 50, SPRITE_BLACK_BELT, SPRITEMOVEDATA_SPINRANDOM_FAST, 0, 0, -1, 0, OBJECTTYPE_TRAINER, 2, TrainerBlackbeltKenji, -1
-	object_event 21, 18, SPRITE_ACE_TRAINER_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, 0, OBJECTTYPE_GENERICTRAINER, 1, GenericTrainerCooltrainermRyan, -1
-	object_event  6, 33, SPRITE_ACE_TRAINER_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, 0, OBJECTTYPE_GENERICTRAINER, 3, GenericTrainerCooltrainerfKelly, -1
+	; object_event 21, 18, SPRITE_ACE_TRAINER_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, 0, OBJECTTYPE_GENERICTRAINER, 1, GenericTrainerCooltrainermRyan, -1
+	; object_event  6, 33, SPRITE_ACE_TRAINER_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, 0, OBJECTTYPE_GENERICTRAINER, 3, GenericTrainerCooltrainerfKelly, -1
 	fruittree_event 20, 80, FRUITTREE_ROUTE_45, LEPPA_BERRY, PAL_NPC_RED
 	itemball_event  8, 51, NUGGET, 1, EVENT_ROUTE_45_NUGGET
 	itemball_event  5, 66, REVIVE, 1, EVENT_ROUTE_45_REVIVE
@@ -256,15 +256,15 @@ HikerParryHasIron:
 Route45RematchGiftM:
 	jumpstd rematchgiftm
 
-GenericTrainerHikerErik:
-	generictrainer HIKER, ERIK, EVENT_BEAT_HIKER_ERIK, HikerErikSeenText, HikerErikBeatenText
+; GenericTrainerHikerErik:
+	; generictrainer HIKER, ERIK, EVENT_BEAT_HIKER_ERIK, HikerErikSeenText, HikerErikBeatenText
 
-	text "I'll head back to"
-	line "Blackthorn's Ice"
+	; text "I'll head back to"
+	; line "Blackthorn's Ice"
 
-	para "Path and train"
-	line "some more."
-	done
+	; para "Path and train"
+	; line "some more."
+	; done
 
 GenericTrainerHikerMichael:
 	generictrainer HIKER, MICHAEL, EVENT_BEAT_HIKER_MICHAEL, HikerMichaelSeenText, HikerMichaelBeatenText
@@ -373,29 +373,29 @@ GenericTrainerHikerTimothy:
 	line "#mon."
 	done
 
-GenericTrainerCooltrainermRyan:
-	generictrainer COOLTRAINERM, RYAN, EVENT_BEAT_COOLTRAINERM_RYAN, CooltrainermRyanSeenText, CooltrainermRyanBeatenText
+; GenericTrainerCooltrainermRyan:
+	; generictrainer COOLTRAINERM, RYAN, EVENT_BEAT_COOLTRAINERM_RYAN, CooltrainermRyanSeenText, CooltrainermRyanBeatenText
 
-	text "I see you're rais-"
-	line "ing your #mon"
-	cont "with care."
+	; text "I see you're rais-"
+	; line "ing your #mon"
+	; cont "with care."
 
-	para "The bond you build"
-	line "will save you in"
-	cont "tough situations."
-	done
+	; para "The bond you build"
+	; line "will save you in"
+	; cont "tough situations."
+	; done
 
-GenericTrainerCooltrainerfKelly:
-	generictrainer COOLTRAINERF, KELLY, EVENT_BEAT_COOLTRAINERF_KELLY, CooltrainerfKellySeenText, CooltrainerfKellyBeatenText
+; GenericTrainerCooltrainerfKelly:
+	; generictrainer COOLTRAINERF, KELLY, EVENT_BEAT_COOLTRAINERF_KELLY, CooltrainerfKellySeenText, CooltrainerfKellyBeatenText
 
-	text "I'm not in favor"
-	line "of overly power-"
-	cont "ful moves."
+	; text "I'm not in favor"
+	; line "of overly power-"
+	; cont "ful moves."
 
-	para "I want to win, but"
-	line "I also don't want"
-	cont "to harm #mon."
-	done
+	; para "I want to win, but"
+	; line "I also don't want"
+	; cont "to harm #mon."
+	; done
 
 GenericTrainerCamperQuentin:
 	generictrainer CAMPER, QUENTIN, EVENT_BEAT_CAMPER_QUENTIN, CamperQuentinSeenText, CamperQuentinBeatenText
@@ -416,18 +416,18 @@ GenericTrainerCamperQuentin:
 	; text "What a fight!"
 	; done
 
-HikerErikSeenText:
-	text "Be prepared for"
-	line "anything!"
+; HikerErikSeenText:
+	; text "Be prepared for"
+	; line "anything!"
 
-	para "Let me see if your"
-	line "#mon have been"
-	cont "raised properly!"
-	done
+	; para "Let me see if your"
+	; line "#mon have been"
+	; cont "raised properly!"
+	; done
 
-HikerErikBeatenText:
-	text "Oh, I lost that!"
-	done
+; HikerErikBeatenText:
+	; text "Oh, I lost that!"
+	; done
 
 HikerMichaelSeenText:
 	text "Yo! You're spunky!"
@@ -516,29 +516,29 @@ BlackbeltKenjiAfterBattleText:
 
 
 
-CooltrainermRyanSeenText:
-	text "What are your"
-	line "thoughts on rais-"
-	cont "ing #mon?"
-	done
+; CooltrainermRyanSeenText:
+	; text "What are your"
+	; line "thoughts on rais-"
+	; cont "ing #mon?"
+	; done
 
-CooltrainermRyanBeatenText:
-	text "You've won my"
-	line "respect."
-	done
+; CooltrainermRyanBeatenText:
+	; text "You've won my"
+	; line "respect."
+	; done
 
-CooltrainerfKellySeenText:
-	text "What is your"
-	line "battle strategy?"
+; CooltrainerfKellySeenText:
+	; text "What is your"
+	; line "battle strategy?"
 
-	para "It is foolish to"
-	line "use strong moves"
-	cont "indiscriminately."
-	done
+	; para "It is foolish to"
+	; line "use strong moves"
+	; cont "indiscriminately."
+	; done
 
-CooltrainerfKellyBeatenText:
-	text "Fine. I lost."
-	done
+; CooltrainerfKellyBeatenText:
+	; text "Fine. I lost."
+	; done
 
 CamperQuentinSeenText:
 	text "I'm really, really"

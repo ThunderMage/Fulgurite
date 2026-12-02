@@ -36,6 +36,11 @@ Route10North_MapScriptHeader:
 	object_event 12, 16, SPRITE_ACE_TRAINER_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, 0, OBJECTTYPE_GENERICTRAINER, 1, GenericTrainerAceDuoThomandkae1, -1
 	object_event 13, 16, SPRITE_ACE_TRAINER_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, 0, OBJECTTYPE_GENERICTRAINER, 1, GenericTrainerAceDuoThomandkae2, -1
 	object_event  9, 24, SPRITE_COWGIRL, SPRITEMOVEDATA_SPINRANDOM_FAST, 0, 0, -1, 0, OBJECTTYPE_GENERICTRAINER, 2, GenericTrainerCowgirlDaniela, -1
+	object_event 20, 26, SPRITE_HIKER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, 0, OBJECTTYPE_GENERICTRAINER, 1, GenericTrainerHikerTony, -1
+	object_event 14,  2, SPRITE_SWIMMER_GUY, SPRITEMOVEDATA_SPINCLOCKWISE, 0, 0, -1, 0, OBJECTTYPE_GENERICTRAINER, 2, GenericTrainerSwimmermThomas, -1
+	object_event 21, 14, SPRITE_HIKER, SPRITEMOVEDATA_SPINRANDOM_FAST, 0, 0, -1, 0, OBJECTTYPE_GENERICTRAINER, 3, GenericTrainerHikerErik, -1
+	object_event 19,  8, SPRITE_ACE_TRAINER_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, 0, OBJECTTYPE_GENERICTRAINER, 3, GenericTrainerCooltrainerfKelly, -1
+	object_event 12, 33, SPRITE_ACE_TRAINER_M, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, 0, OBJECTTYPE_GENERICTRAINER, 1, GenericTrainerCooltrainermRyan, -1
 
 	object_const_def
 	; const ROUTE10_ZAPDOS
@@ -77,6 +82,86 @@ GenericTrainerCowgirlDaniela:
 	line "tried to ride a"
 	cont "Tauros?"
 	done
+
+GenericTrainerHikerTony:
+	generictrainer HIKER, TONY, EVENT_BEAT_HIKER_TONY, .SeenText, .BeatenText
+
+	text "After a long hike,"
+	line "I saw what looked"
+
+	para "like a big bird"
+	line "flying this way!"
+
+	para "Where was it head-"
+	line "ing to and why?"
+	done
+
+.SeenText:
+	text "I hiked through"
+	line "miles of woods"
+
+	para "just to see the"
+	line "legendary bird"
+	cont "#mon!"
+	done
+
+.BeatenText:
+	text "I'm exhausted…"
+	done
+
+GenericTrainerSwimmermThomas:
+	generictrainer SWIMMERM, THOMAS, EVENT_BEAT_SWIMMERM_THOMAS, .SeenText, .BeatenText
+
+	text "My #mon knows"
+	line "how to Surf, but"
+	cont "I prefer swimming."
+	done
+
+.SeenText:
+	text "Do you know how to"
+	line "swim? I can teach"
+	cont "you, if you want."
+	done
+
+.BeatenText:
+	text "Glub, glub, glub…"
+	done
+
+GenericTrainerHikerErik:
+	generictrainer HIKER, ERIK, EVENT_BEAT_HIKER_ERIK, HikerErikSeenText, HikerErikBeatenText
+
+	text "I'll head back to"
+	line "Blackthorn's Ice"
+
+	para "Path and train"
+	line "some more."
+	done
+
+GenericTrainerCooltrainerfKelly:
+	generictrainer COOLTRAINERF, KELLY, EVENT_BEAT_COOLTRAINERF_KELLY, CooltrainerfKellySeenText, CooltrainerfKellyBeatenText
+
+	text "I'm not in favor"
+	line "of overly power-"
+	cont "ful moves."
+
+	para "I want to win, but"
+	line "I also don't want"
+	cont "to harm #mon."
+	done
+	
+GenericTrainerCooltrainermRyan:
+	generictrainer COOLTRAINERM, RYAN, EVENT_BEAT_COOLTRAINERM_RYAN, CooltrainermRyanSeenText, CooltrainermRyanBeatenText
+
+	text "I see you're rais-"
+	line "ing your #mon"
+	cont "with care."
+
+	para "The bond you build"
+	line "will save you in"
+	cont "tough situations."
+	done
+	
+	
 
 CamperGrantSeenText:
 	text "I'm not good with"
@@ -122,6 +207,43 @@ CowgirlDanielaSeenText:
 CowgirlDanielaBeatenText:
 	text "Well aren't you a"
 	line "feisty one?"
+	done
+	
+HikerErikSeenText:
+	text "Be prepared for"
+	line "anything!"
+
+	para "Let me see if your"
+	line "#mon have been"
+	cont "raised properly!"
+	done
+
+HikerErikBeatenText:
+	text "Oh, I lost that!"
+	done
+
+CooltrainerfKellySeenText:
+	text "What is your"
+	line "battle strategy?"
+
+	para "It is foolish to"
+	line "use strong moves"
+	cont "indiscriminately."
+	done
+
+CooltrainerfKellyBeatenText:
+	text "Fine. I lost."
+	done
+	
+CooltrainermRyanSeenText:
+	text "What are your"
+	line "thoughts on rais-"
+	cont "ing #mon?"
+	done
+
+CooltrainermRyanBeatenText:
+	text "You've won my"
+	line "respect."
 	done
 
 ; Route10NorthLawrenceScene:

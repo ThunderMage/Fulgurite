@@ -3112,11 +3112,8 @@ BirdKeeperGroup:
 
 	def_trainer BIRD_KEEPER_TONY, "Tony"
 	tr_mon LEVEL_FROM_BADGES + 4, MURKROW
-		tr_moves GUST, QUICK_ATTACK, RAGE, MUD_SLAP
 	tr_mon LEVEL_FROM_BADGES + 4, MURKROW
-		tr_moves GUST, QUICK_ATTACK, RAGE, DOUBLE_TEAM
 	tr_mon LEVEL_FROM_BADGES + 7, PILOSWINE
-		tr_moves ICE_SHARD
 	end_trainer
 
 	def_trainer JULIAN, "Julian"
@@ -3250,9 +3247,9 @@ HikerGroup:
 	end_trainer
 
 	def_trainer ERIK, "Erik"
-	tr_mon 35, GRAVELER
-	tr_mon 37, DONPHAN
-	tr_mon 37, GLIGAR
+	tr_mon 25, GRAVELER
+	tr_mon 25, DONPHAN
+	tr_mon 25, GLIGAR
 	end_trainer
 
 	def_trainer MICHAEL, "Michael"
@@ -3323,9 +3320,9 @@ HikerGroup:
 	end_trainer
 
 	def_trainer TONY, "Tony"
-	tr_mon LEVEL_FROM_BADGES + 2, DUNSPARCE
-	tr_mon LEVEL_FROM_BADGES + 3, ONIX
-	tr_mon LEVEL_FROM_BADGES + 2, DUNSPARCE
+	tr_mon 25, DUNSPARCE
+	tr_mon 25, ONIX
+	tr_mon 25, DUNSPARCE
 	end_trainer
 
 	def_trainer MARCOS, "Marcos"
@@ -6679,10 +6676,8 @@ CooltrainerMGroup:
 	end_trainer
 
 	def_trainer RYAN, "Ryan"
-	tr_mon 35, XATU
-		tr_moves MUD_SLAP, QUICK_ATTACK, ROAR, AERIAL_ACE
-	tr_mon 37, ELECTABUZZ
-		tr_moves THUNDERPUNCH, LIGHT_SCREEN, SWIFT, SCREECH
+	tr_mon 25, XATU
+	tr_mon 25, ELECTABUZZ
 	end_trainer
 
 	def_trainer BLAKE, "Blake"
@@ -6913,9 +6908,9 @@ endc
 	end_trainer
 
 	def_trainer KELLY, "Kelly"
-	tr_mon 37, MARILL
-	tr_mon 35, WARTORTLE
-	tr_mon 35, CROCONAW
+	tr_mon 25, MARILL
+	tr_mon 25, WARTORTLE
+	tr_mon 25, CROCONAW
 	end_trainer
 
 	def_trainer JOYCE, "Joyce"
