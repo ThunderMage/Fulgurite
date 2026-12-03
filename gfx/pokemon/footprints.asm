@@ -21,6 +21,7 @@ CorsolaFootprint::
 CursolaFootprint:: INCBIN "gfx/footprints/corsola_cursola.1bpp.lzp"
 
 BlankFootprint::
+AraquanidFootprint::
 ArbokFootprint::
 ArmarougeFootprint::
 BellossomFootprint::
@@ -30,7 +31,8 @@ ChinchouFootprint::
 CloysterFootprint::
 CradilyFootprint::
 CrobatFootprint::
-DewgongFootprint::
+; DewgongFootprint::
+DewpiderFootprint::
 DiglettFootprint::
 DittoFootprint::
 DragonairFootprint::
@@ -42,8 +44,9 @@ DuosionFootprint::
 EkansFootprint::
 ElectrodeFootprint::
 ExeggcuteFootprint::
-FeebasFootprint::
+; FeebasFootprint::
 ForretressFootprint::
+FrosmothFootprint::
 GalvantulaFootprint:: 
 GastlyFootprint::
 GeodudeFootprint::
@@ -52,6 +55,7 @@ GrimerFootprint::
 GyaradosFootprint::
 HaunterFootprint::
 HorseaFootprint::
+IronMothFootprint::
 JoltikFootprint:: 
 JynxFootprint::
 KakunaFootprint::
@@ -59,6 +63,7 @@ KingdraFootprint::
 KoffingFootprint::
 LanturnFootprint::
 LaprasFootprint::
+LarvestaFootprint::
 LileepFootprint::
 MagcargoFootprint::
 MagikarpFootprint::
@@ -66,7 +71,7 @@ MagnezoneFootprint::
 MantineFootprint::
 MantykeFootprint::
 ; MetapodFootprint::
-MiloticFootprint::
+; MiloticFootprint::
 MisdreavusFootprint::
 MismagiusFootprint::
 MukFootprint::
@@ -80,9 +85,11 @@ RemoraidFootprint::
 ReuniclusFootprint::
 SeadraFootprint::
 SeakingFootprint::
-SeelFootprint::
+; SeelFootprint::
 ShellderFootprint::
+SlitherWingFootprint::
 SlugmaFootprint::
+SnomFootprint::
 SolosisFootprint::
 SteelixFootprint::
 ; SunkernFootprint::
@@ -91,6 +98,7 @@ TentacruelFootprint::
 TrevenantFootprint::
 UnownFootprint::
 VictreebelFootprint::
+VolcaronaFootprint::
 VoltorbFootprint::
 WeepinbellFootprint::
 WeezingFootprint::
@@ -162,8 +170,8 @@ SlowbroFootprint:: INCBIN "gfx/footprints/slowbro.1bpp.lzp"
 MagnemiteFootprint:: INCBIN "gfx/footprints/magnemite.1bpp.lzp"
 MagnetonFootprint:: INCBIN "gfx/footprints/magneton.1bpp.lzp"
 FarfetchDFootprint:: INCBIN "gfx/footprints/farfetch_d.1bpp.lzp"
-DoduoFootprint:: INCBIN "gfx/footprints/doduo.1bpp.lzp"
-DodrioFootprint:: INCBIN "gfx/footprints/dodrio.1bpp.lzp"
+; DoduoFootprint:: INCBIN "gfx/footprints/doduo.1bpp.lzp"
+; DodrioFootprint:: INCBIN "gfx/footprints/dodrio.1bpp.lzp"
 GengarFootprint:: INCBIN "gfx/footprints/gengar.1bpp.lzp"
 DrowzeeFootprint:: INCBIN "gfx/footprints/drowzee.1bpp.lzp"
 HypnoFootprint:: INCBIN "gfx/footprints/hypno.1bpp.lzp"
@@ -215,8 +223,8 @@ SentretFootprint:: INCBIN "gfx/footprints/sentret.1bpp.lzp"
 FurretFootprint:: INCBIN "gfx/footprints/furret.1bpp.lzp"
 HoothootFootprint:: INCBIN "gfx/footprints/hoothoot.1bpp.lzp"
 NoctowlFootprint:: INCBIN "gfx/footprints/noctowl.1bpp.lzp"
-LedybaFootprint:: INCBIN "gfx/footprints/ledyba.1bpp.lzp"
-LedianFootprint:: INCBIN "gfx/footprints/ledian.1bpp.lzp"
+; LedybaFootprint:: INCBIN "gfx/footprints/ledyba.1bpp.lzp"
+; LedianFootprint:: INCBIN "gfx/footprints/ledian.1bpp.lzp"
 AriadosFootprint:: INCBIN "gfx/footprints/ariados.1bpp.lzp"
 PichuFootprint:: INCBIN "gfx/footprints/pichu.1bpp.lzp"
 CleffaFootprint:: INCBIN "gfx/footprints/cleffa.1bpp.lzp"

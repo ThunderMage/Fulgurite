@@ -65,8 +65,10 @@ FootprintPointers::
 	dw PersianFootprint
 	; dw PsyduckFootprint
 	; dw GolduckFootprint
-	dw FeebasFootprint
-	dw MiloticFootprint
+	; dw FeebasFootprint
+	; dw MiloticFootprint
+	dw DewpiderFootprint
+	dw AraquanidFootprint
 	dw MankeyFootprint
 	dw PrimeapeFootprint
 	dw GrowlitheFootprint
@@ -95,10 +97,16 @@ FootprintPointers::
 	dw MagnemiteFootprint
 	dw MagnetonFootprint
 	dw FarfetchDFootprint
-	dw DoduoFootprint
-	dw DodrioFootprint
-	dw SeelFootprint
-	dw DewgongFootprint
+	; dw DoduoFootprint
+	; dw DodrioFootprint
+	dw SnomFootprint
+	dw FrosmothFootprint
+	; dw SeelFootprint
+	; dw DewgongFootprint
+	dw LarvestaFootprint
+	dw VolcaronaFootprint
+	dw SlitherWingFootprint
+	dw IronMothFootprint
 	dw GrimerFootprint
 	dw MukFootprint
 	dw ShellderFootprint
@@ -176,8 +184,8 @@ FootprintPointers::
 	dw FurretFootprint
 	dw HoothootFootprint
 	dw NoctowlFootprint
-	dw LedybaFootprint
-	dw LedianFootprint
+	; dw LedybaFootprint
+	; dw LedianFootprint
 	dw SpinarakFootprint
 	dw AriadosFootprint
 	dw CrobatFootprint

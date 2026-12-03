@@ -369,7 +369,7 @@
 	; morn
 	wildmon 12, NIDORAN_M
 	wildmon 13, NIDORAN_F
-	wildmon 14, LEDYBA
+	wildmon 14, SNOM
 	wildmon 14, NATU
 	wildmon 10, SPINARAK
 	wildmon 12, WEEDLE
@@ -957,7 +957,7 @@
 	; morn
 	wildmon 32, KRABBY
 	wildmon 33, ZUBAT
-	wildmon 32, SEEL
+	wildmon 32, STARYU
 	wildmon 34, KRABBY
 	wildmon 35, GOLBAT
 	wildmon 34, SHELLDER
@@ -965,7 +965,7 @@
 	; day
 	wildmon 32, KRABBY
 	wildmon 33, ZUBAT
-	wildmon 32, SEEL
+	wildmon 32, STARYU
 	wildmon 34, KRABBY
 	wildmon 35, GOLBAT
 	wildmon 34, SHELLDER
@@ -985,7 +985,7 @@
 	; morn
 	wildmon 32, KRABBY
 	wildmon 33, ZUBAT
-	wildmon 32, SEEL
+	wildmon 32, STARYU
 	wildmon 34, KRABBY
 	wildmon 35, GOLBAT
 	wildmon 34, SHELLDER
@@ -993,7 +993,7 @@
 	; day
 	wildmon 32, KRABBY
 	wildmon 33, ZUBAT
-	wildmon 32, SEEL
+	wildmon 32, STARYU
 	wildmon 34, KRABBY
 	wildmon 35, GOLBAT
 	wildmon 34, SHELLDER
@@ -1013,7 +1013,7 @@
 	; morn
 	wildmon 32, KRABBY
 	wildmon 33, ZUBAT
-	wildmon 32, SEEL
+	wildmon 32, STARYU
 	wildmon 34, KRABBY
 	wildmon 35, GOLBAT
 	wildmon 34, SHELLDER
@@ -1021,7 +1021,7 @@
 	; day
 	wildmon 32, KRABBY
 	wildmon 33, ZUBAT
-	wildmon 32, SEEL
+	wildmon 32, STARYU
 	wildmon 34, KRABBY
 	wildmon 35, GOLBAT
 	wildmon 34, SHELLDER
@@ -1041,7 +1041,7 @@
 	; morn
 	wildmon 32, KRABBY
 	wildmon 33, ZUBAT
-	wildmon 32, SEEL
+	wildmon 32, STARYU
 	wildmon 34, KRABBY
 	wildmon 35, GOLBAT
 	wildmon 34, SHELLDER
@@ -1049,7 +1049,7 @@
 	; day
 	wildmon 32, KRABBY
 	wildmon 33, ZUBAT
-	wildmon 32, SEEL
+	wildmon 32, STARYU
 	wildmon 34, KRABBY
 	wildmon 35, GOLBAT
 	wildmon 34, SHELLDER
@@ -1069,7 +1069,7 @@
 	; morn
 	wildmon 32, KRABBY
 	wildmon 33, ZUBAT
-	wildmon 32, SEEL
+	wildmon 32, STARYU
 	wildmon 34, KRABBY
 	wildmon 35, GOLBAT
 	wildmon 34, SHELLDER
@@ -1077,7 +1077,7 @@
 	; day
 	wildmon 32, KRABBY
 	wildmon 33, ZUBAT
-	wildmon 32, SEEL
+	wildmon 32, STARYU
 	wildmon 34, KRABBY
 	wildmon 35, GOLBAT
 	wildmon 34, SHELLDER
@@ -1097,7 +1097,7 @@
 	; morn
 	wildmon 33, KRABBY
 	wildmon 34, ZUBAT
-	wildmon 33, SEEL
+	wildmon 33, STARYU
 	wildmon 35, KRABBY
 	wildmon 36, GOLBAT
 	wildmon 35, SHELLDER
@@ -1105,7 +1105,7 @@
 	; day
 	wildmon 33, KRABBY
 	wildmon 34, ZUBAT
-	wildmon 33, SEEL
+	wildmon 33, STARYU
 	wildmon 35, KRABBY
 	wildmon 36, GOLBAT
 	wildmon 35, SHELLDER
@@ -1125,7 +1125,7 @@
 	; morn
 	wildmon 34, KRABBY
 	wildmon 35, ZUBAT
-	wildmon 34, SEEL
+	wildmon 34, STARYU
 	wildmon 36, KRABBY
 	wildmon 37, GOLBAT
 	wildmon 36, SHELLDER
@@ -1133,7 +1133,7 @@
 	; day
 	wildmon 34, KRABBY
 	wildmon 35, ZUBAT
-	wildmon 34, SEEL
+	wildmon 34, STARYU
 	wildmon 36, KRABBY
 	wildmon 37, GOLBAT
 	wildmon 36, SHELLDER
@@ -1153,7 +1153,7 @@
 	; morn
 	wildmon 35, KRABBY
 	wildmon 36, ZUBAT
-	wildmon 35, SEEL
+	wildmon 35, STARYU
 	wildmon 37, KRABBY
 	wildmon 38, GOLBAT
 	wildmon 37, SHELLDER
@@ -1161,7 +1161,7 @@
 	; day
 	wildmon 35, KRABBY
 	wildmon 36, ZUBAT
-	wildmon 35, SEEL
+	wildmon 35, STARYU
 	wildmon 37, KRABBY
 	wildmon 38, GOLBAT
 	wildmon 37, SHELLDER
@@ -1460,7 +1460,7 @@
 	db 20 percent ; encounter rate
 	; morn
 	wildmon 15, MEOWTH, GALARIAN_FORM
-	wildmon 15, SPINARAK ; CHANGE TO SNOM
+	wildmon 15, SNOM 
 	wildmon 15, SANDSHREW
 	wildmon 15, ODDISH ; CHANGE TO SNOVER
 	wildmon 15, KOFFING
@@ -1468,7 +1468,7 @@
 	wildmon 15, KOFFING
 	; day
 	wildmon 15, MEOWTH, GALARIAN_FORM
-	wildmon 15, SPINARAK
+	wildmon 15, SNOM
 	wildmon 15, SANDSHREW
 	wildmon 15, ODDISH ; CHANGE TO SNOVER
 	wildmon 15, KOFFING
@@ -1476,7 +1476,7 @@
 	wildmon 15, KOFFING
 	; nite
 	wildmon 15, MEOWTH, GALARIAN_FORM
-	wildmon 15, SPINARAK
+	wildmon 15, SNOM
 	wildmon 15, SANDSHREW
 	wildmon 15, ODDISH ; CHANGE TO SNOVER
 	wildmon 15, KOFFING
@@ -1571,7 +1571,7 @@
 	def_grass_wildmons ROUTE_31
 	db 12 percent ; encounter rate
 	; morn
-	wildmon 4, LEDYBA
+	wildmon 4, SNOM
 	wildmon 4, SPINARAK
 	wildmon 5, BELLSPROUT
 	wildmon 5, NATU
@@ -1711,7 +1711,7 @@
 	def_grass_wildmons ROUTE_36
 	db 12 percent ; encounter rate
 	; morn
-	wildmon 5, LEDYBA
+	wildmon 5, SNOM
 	wildmon 5, NATU
 	wildmon 6, BELLSPROUT
 	wildmon 7, GROWLITHE
@@ -1739,12 +1739,12 @@
 	def_grass_wildmons ROUTE_37
 	db 12 percent ; encounter rate
 	; morn
-	wildmon 13, LEDYBA
+	wildmon 13, SNOM
 	wildmon 14, NATU
 	wildmon 15, MURKROW
 	wildmon 16, GROWLITHE
 	wildmon 14, SMEARGLE
-	wildmon 15, LEDIAN
+	wildmon 15, FROSMOTH
 	wildmon 16, MURKROW
 	; day
 	wildmon 14, NATU
@@ -2051,7 +2051,7 @@
 	wildmon 70, PONYTA
 	wildmon 71, ARBOK ; randomly Kanto or Johto form
 	wildmon 74, RAPIDASH
-	wildmon 73, DODRIO
+	wildmon 73, TOGETIC
 	wildmon 75, SKARMORY
 	wildmon 75, URSARING
 	; day
@@ -2059,7 +2059,7 @@
 	wildmon 70, PONYTA
 	wildmon 71, ARBOK ; randomly Kanto or Johto form
 	wildmon 74, RAPIDASH
-	wildmon 73, DODRIO
+	wildmon 73, TOGETIC
 	wildmon 75, SKARMORY
 	wildmon 75, URSARING
 	; nite
@@ -2162,7 +2162,7 @@
 	wildmon LEVEL_FROM_BADGES - 2, SENTRET
 	wildmon LEVEL_FROM_BADGES + 0, SNUBBULL
 	wildmon LEVEL_FROM_BADGES - 4, PIKACHU
-	wildmon LEVEL_FROM_BADGES - 2, LEDYBA
+	wildmon LEVEL_FROM_BADGES - 2, SNOM
 	wildmon LEVEL_FROM_BADGES - 4, MARILL
 	wildmon LEVEL_FROM_BADGES - 3, MARILL
 	wildmon LEVEL_FROM_BADGES - 14, PICHU

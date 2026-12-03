@@ -220,7 +220,7 @@
 	def_water_wildmons ROUTE_47
 	db 3 percent ; encounter rate
 	wildmon 20, TENTACOOL
-	wildmon 20, SEEL
+	wildmon 20, REMORAID
 	wildmon 25, STARYU
 	end_water_wildmons
 

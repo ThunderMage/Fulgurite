@@ -31,8 +31,8 @@ NewPokedexOrder:
 	dp WEEDLE
 	dp KAKUNA
 	dp BEEDRILL
-	dp LEDYBA
-	dp LEDIAN
+	; dp LEDYBA
+	; dp LEDIAN
 	dp SPINARAK
 	dp ARIADOS
 	dp GEODUDE
@@ -156,8 +156,10 @@ NewPokedexOrder:
 	dp PERRSERKER
 	; dp PSYDUCK
 	; dp GOLDUCK
-	dp FEEBAS
-	dp MILOTIC
+	; dp FEEBAS
+	; dp MILOTIC
+	dp DEWPIDER
+	dp ARAQUANID
 	dp MACHOP
 	dp MACHOKE
 	dp MACHAMP
@@ -202,8 +204,8 @@ NewPokedexOrder:
 	dp OCTILLERY
 	dp CHINCHOU
 	dp LANTURN
-	dp SEEL
-	dp DEWGONG
+	; dp SEEL
+	; dp DEWGONG
 	dp LICKITUNG
 	dp LICKILICKY
 	dp TANGELA
@@ -234,8 +236,14 @@ NewPokedexOrder:
 	dp MANTYKE
 	dp MANTINE
 	dp SKARMORY
-	dp DODUO
-	dp DODRIO
+	; dp DODUO
+	; dp DODRIO
+	dp SNOM
+	dp FROSMOTH
+	dp LARVESTA
+	dp VOLCARONA
+	dp SLITHERWING
+	dp IRONMOTH
 	dp PONYTA
 	dp RAPIDASH
 	dp CUBONE

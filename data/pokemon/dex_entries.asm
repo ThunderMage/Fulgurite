@@ -652,24 +652,43 @@ PersianPlainPokedexEntry::
 	; next "of which it is so"
 	; next "fond.@"
 	
-SECTION "FeebasPokedexEntry", ROMX
-FeebasPokedexEntry::
-	db "Fish@"
-	db 	 "While unpopular,"
-	next "its marvelous"
-	next "vitality has made"
-	page "it a subject of"
-	next "research."
+; SECTION "FeebasPokedexEntry", ROMX
+; FeebasPokedexEntry::
+	; db "Fish@"
+	; db 	 "While unpopular,"
+	; next "its marvelous"
+	; next "vitality has made"
+	; page "it a subject of"
+	; next "research."
 
-SECTION "MiloticPokedexEntry", ROMX
-MiloticPokedexEntry::
-	db "Tender@"
-	db	 "It is often called"
-	next "the most beautiful"
-	next "of all #mon."
-	page "Milotic has provi-"
-	next "ded inspiration to"
-	next "many artists."
+; SECTION "MiloticPokedexEntry", ROMX
+; MiloticPokedexEntry::
+	; db "Tender@"
+	; db	 "It is often called"
+	; next "the most beautiful"
+	; next "of all #mon."
+	; page "Milotic has provi-"
+	; next "ded inspiration to"
+	; next "many artists."
+	
+SECTION "DewpiderPokedexEntry", ROMX
+DewpiderPokedexEntry::
+	db "Water Bubble@"
+	db 	 "The water bubble"
+	next "allows it to"
+	next "breathe and"
+	page "protects its soft"
+	next "head from harm.@"
+
+SECTION "AraquanidPokedexEntry", ROMX
+AraquanidPokedexEntry::
+	db "Water Bubble@"
+	db	 "It catches small"
+	next "prey and drowns"
+	next "them in its"
+	page "bubble. It also"
+	next "uses it to protect"
+	next "weak #mon.@"
 
 SECTION "MankeyPokedexEntry", ROMX
 MankeyPokedexEntry::
@@ -955,45 +974,102 @@ FarfetchDPlainPokedexEntry::
 	next "an effort to breed"
 	next "these #mon.@"
 
-SECTION "DoduoPokedexEntry", ROMX
-DoduoPokedexEntry::
-	db "Twin Bird@"
-	db   "By alternately"
-	next "raising and lower-"
-	next "ing its two heads,"
-	page "it balances itself"
-	next "to be more stable"
-	next "while running.@"
+; SECTION "DoduoPokedexEntry", ROMX
+; DoduoPokedexEntry::
+	; db "Twin Bird@"
+	; db   "By alternately"
+	; next "raising and lower-"
+	; next "ing its two heads,"
+	; page "it balances itself"
+	; next "to be more stable"
+	; next "while running.@"
 
-SECTION "DodrioPokedexEntry", ROMX
-DodrioPokedexEntry::
-	db "Triple Bird@"
-	db   "An enemy that"
-	next "takes its eyes off"
-	next "any of the three"
-	page "heads--even for a"
-	next "second--will get"
-	next "pecked severely.@"
+; SECTION "DodrioPokedexEntry", ROMX
+; DodrioPokedexEntry::
+	; db "Triple Bird@"
+	; db   "An enemy that"
+	; next "takes its eyes off"
+	; next "any of the three"
+	; page "heads--even for a"
+	; next "second--will get"
+	; next "pecked severely.@"
+	
+SECTION "SnomPokedexEntry", ROMX
+SnomPokedexEntry::
+	db "Worm@"
+	db   "It eats snow that"
+	next "piles up on the"
+	next "ground, which"
+	page "causes its spikes"
+	next "to grow larger and"
+	next "more impressive.@"
 
-SECTION "SeelPokedexEntry", ROMX
-SeelPokedexEntry::
-	db "Sea Lion@"
-	db   "The light blue fur"
-	next "that covers it"
-	next "keeps it protected"
-	page "against the cold."
-	next "It loves iceberg-"
-	next "filled oceans.@"
+SECTION "FrosmothPokedexEntry", ROMX
+FrosmothPokedexEntry::
+	db "Frost Moth@"
+	db   "Icy scales fall"
+	next "from its wings"
+	next "like snow as it"
+	page "flies over fields"
+	next "and mountains.@"
 
-SECTION "DewgongPokedexEntry", ROMX
-DewgongPokedexEntry::
-	db "Sea Lion@"
-	db   "It sleeps under"
-	next "shallow ocean"
-	next "waters during the"
-	page "day, then looks"
-	next "for food at night"
-	next "when it's cold.@"
+; SECTION "SeelPokedexEntry", ROMX
+; SeelPokedexEntry::
+	; db "Sea Lion@"
+	; db   "The light blue fur"
+	; next "that covers it"
+	; next "keeps it protected"
+	; page "against the cold."
+	; next "It loves iceberg-"
+	; next "filled oceans.@"
+
+; SECTION "DewgongPokedexEntry", ROMX
+; DewgongPokedexEntry::
+	; db "Sea Lion@"
+	; db   "It sleeps under"
+	; next "shallow ocean"
+	; next "waters during the"
+	; page "day, then looks"
+	; next "for food at night"
+	; next "when it's cold.@"
+	
+SECTION "LarvestaPokedexEntry", ROMX
+LarvestaPokedexEntry::
+	db "Torch@"
+	db	 "The people of"
+	next "ancient times"
+	next "believed that"
+	page "Larvesta fell"
+	next "from the sun.@"
+	
+SECTION "VolcaronaPokedexEntry", ROMX
+VolcaronaPokedexEntry::
+	db "Sun@"
+	db	 "Volcarona scatters"
+	next "burning scales."
+	next "Ancient murals"
+	page "depict it as a"
+	next "deity of fire.@"
+	
+SECTION "SlitherWingPokedexEntry", ROMX
+SlitherWingPokedexEntry::
+	db "Paradox@"
+	db	 "This #mon"
+	next "somewhat resembles"
+	next "an ancient form of"
+	page "Volcarona proposed"
+	next "by a dubious"
+	next "magazine.@"
+	
+SECTION "IronMothPokedexEntry", ROMX
+IronMothPokedexEntry::
+	db "Paradox@"
+	db	 "This #mon"
+	next "resembles a UFO"
+	next "sent to observe"
+	page "humanity,"
+	next "according to a"
+	next "dubious magazine.@"
 
 SECTION "GrimerPlainPokedexEntry", ROMX
 GrimerPlainPokedexEntry::
@@ -1765,25 +1841,25 @@ NoctowlPokedexEntry::
 	next "up on prey without"
 	next "being detected.@"
 
-SECTION "LedybaPokedexEntry", ROMX
-LedybaPokedexEntry::
-	db "Five Star@"
-	db   "It is timid and"
-	next "clusters together"
-	next "with others. The"
-	page "fluid secreted by"
-	next "its feet indicates"
-	next "its location.@"
+; SECTION "LedybaPokedexEntry", ROMX
+; LedybaPokedexEntry::
+	; db "Five Star@"
+	; db   "It is timid and"
+	; next "clusters together"
+	; next "with others. The"
+	; page "fluid secreted by"
+	; next "its feet indicates"
+	; next "its location.@"
 
-SECTION "LedianPokedexEntry", ROMX
-LedianPokedexEntry::
-	db "Five Star@"
-	db   "In the daytime"
-	next "when it gets warm,"
-	next "it curls up inside"
-	page "a big leaf and"
-	next "drifts off into"
-	next "a deep slumber.@"
+; SECTION "LedianPokedexEntry", ROMX
+; LedianPokedexEntry::
+	; db "Five Star@"
+	; db   "In the daytime"
+	; next "when it gets warm,"
+	; next "it curls up inside"
+	; page "a big leaf and"
+	; next "drifts off into"
+	; next "a deep slumber.@"
 
 SECTION "SpinarakPokedexEntry", ROMX
 SpinarakPokedexEntry::

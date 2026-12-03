@@ -65,8 +65,10 @@ EvolutionMoves::
 	db SWIFT        ; PERSIAN
 	; db NO_MOVE      ; PSYDUCK
 	; db NO_MOVE      ; GOLDUCK
-	db NO_MOVE		; FEEBAS
-	db WATER_PULSE	; MILOTIC
+	; db NO_MOVE		; FEEBAS
+	; db WATER_PULSE	; MILOTIC
+	db NO_MOVE		; DEWPIDER
+	db WATER_PULSE	; ARAQUANID
 	db NO_MOVE      ; MANKEY
 	db RAGE         ; PRIMEAPE
 	db NO_MOVE      ; GROWLITHE
@@ -95,10 +97,16 @@ EvolutionMoves::
 	db NO_MOVE      ; MAGNEMITE
 	db TRI_ATTACK   ; MAGNETON
 	db NO_MOVE      ; FARFETCH_D
-	db NO_MOVE      ; DODUO
-	db TRI_ATTACK   ; DODRIO
-	db NO_MOVE      ; SEEL
-	db ICICLE_SPEAR ; DEWGONG
+	; db NO_MOVE      ; DODUO
+	; db TRI_ATTACK   ; DODRIO
+	db NO_MOVE      ; SNOM
+	db ICY_WIND     ; FROSMOTH
+	; db NO_MOVE      ; SEEL
+	; db ICICLE_SPEAR ; DEWGONG
+	db NO_MOVE      ; LARVESTA
+	db FLAMETHROWER ; VOLCARONA
+	db ACROBATICS   ; SLITHER WING
+	db ACID			; IRON MOTH
 	db NO_MOVE      ; GRIMER
 	db NO_MOVE      ; MUK
 	db NO_MOVE      ; SHELLDER
@@ -176,8 +184,8 @@ EvolutionMoves::
 	db AGILITY      ; FURRET
 	db NO_MOVE      ; HOOTHOOT
 	db NO_MOVE      ; NOCTOWL
-	db NO_MOVE      ; LEDYBA
-	db SWORDS_DANCE ; LEDIAN
+	; db NO_MOVE      ; LEDYBA
+	; db SWORDS_DANCE ; LEDIAN
 	db NO_MOVE      ; SPINARAK
 	db NIGHT_SLASH     ; ARIADOS
 	db X_SCISSOR    ; CROBAT

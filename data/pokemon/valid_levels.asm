@@ -60,8 +60,10 @@ ValidPokemonLevels: ; for Wonder Trade
 	db  28, 100 ; Persian
 	; db   1,  32 ; Psyduck
 	; db  33, 100 ; Golduck
-	db   1,  20 ; Feebas
-	db  21, 100 ; Milotic
+	; db   1,  20 ; Feebas
+	; db  21, 100 ; Milotic
+	db   1,  24 ; Dewpider
+	db  25, 100 ; Araquanid
 	db   1,  27 ; Mankey
 	db  28,  55 ; Primeape
 	db   1,  19 ; Growlithe
@@ -90,10 +92,16 @@ ValidPokemonLevels: ; for Wonder Trade
 	db   1,  29 ; Magnemite
 	db  30,  49 ; Magneton
 	db   1,  20 ; Farfetch'd
-	db   1,  30 ; Doduo
-	db  31, 100 ; Dodrio
-	db   1,  33 ; Seel
-	db  34, 100 ; Dewgong
+	; db   1,  30 ; Doduo
+	; db  31, 100 ; Dodrio
+	db   1,  24 ; Snom
+	db  25, 100 ; Frosmoth
+	; db   1,  33 ; Seel
+	; db  34, 100 ; Dewgong
+	db   1,  37 ; Larvesta
+	db  38, 100 ; Volcarona
+	db   1, 100 ; Slither Wing
+	db   1, 100 ; Iron Moth
 	db   1,  37 ; Grimer
 	db  38, 100 ; Muk
 	db   1,  33 ; Shellder
@@ -171,8 +179,8 @@ ValidPokemonLevels: ; for Wonder Trade
 	db  15, 100 ; Furret
 	db   1,  19 ; Hoothoot
 	db  20, 100 ; Noctowl
-	db   1,  17 ; Ledyba
-	db  18, 100 ; Ledian
+	; db   1,  17 ; Ledyba
+	; db  18, 100 ; Ledian
 	db   1,  21 ; Spinarak
 	db  22, 100 ; Ariados
 	db  32, 100 ; Crobat

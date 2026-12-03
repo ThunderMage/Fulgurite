@@ -18,7 +18,7 @@ AsleepTreeMons:
 	dp MURKROW
 	dp EKANS
 	dp EXEGGCUTE
-	dp LEDYBA
+	dp SNOM
 	db 0 ; end
 
 .Morn

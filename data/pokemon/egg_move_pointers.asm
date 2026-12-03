@@ -65,8 +65,10 @@ EggSpeciesMovesPointers::
 	dw MeowthPlainEggSpeciesMoves       ; Persian
 	; dw PsyduckEggSpeciesMoves           ; Psyduck
 	; dw PsyduckEggSpeciesMoves           ; Golduck
-	dw FeebasEggSpeciesMoves            ; Feebas
-	dw FeebasEggSpeciesMoves            ; Milotic
+	; dw FeebasEggSpeciesMoves            ; Feebas
+	; dw FeebasEggSpeciesMoves            ; Milotic
+	dw DewpiderEggSpeciesMoves          ; Dewpider
+	dw DewpiderEggSpeciesMoves          ; Araquanid
 	dw MankeyEggSpeciesMoves            ; Mankey
 	dw MankeyEggSpeciesMoves            ; Primeape
 	dw GrowlithePlainEggSpeciesMoves    ; Growlithe
@@ -95,10 +97,16 @@ EggSpeciesMovesPointers::
 	dw MagnemiteEggSpeciesMoves         ; Magnemite
 	dw MagnemiteEggSpeciesMoves         ; Magneton
 	dw FarfetchDPlainEggSpeciesMoves    ; FarfetchD
-	dw DoduoEggSpeciesMoves             ; Doduo
-	dw DoduoEggSpeciesMoves             ; Dodrio
-	dw SeelEggSpeciesMoves              ; Seel
-	dw SeelEggSpeciesMoves              ; Dewgong
+	; dw DoduoEggSpeciesMoves             ; Doduo
+	; dw DoduoEggSpeciesMoves             ; Dodrio
+	dw SnomEggSpeciesMoves              ; Snom
+	dw SnomEggSpeciesMoves              ; Frosmoth
+	; dw SeelEggSpeciesMoves              ; Seel
+	; dw SeelEggSpeciesMoves              ; Dewgong
+	dw LarvestaEggSpeciesMoves          ; Larvesta
+	dw LarvestaEggSpeciesMoves          ; Volcarona
+	dw LarvestaEggSpeciesMoves          ; Slither Wing
+	dw LarvestaEggSpeciesMoves          ; Iron Moth
 	dw GrimerPlainEggSpeciesMoves       ; Grimer
 	dw GrimerPlainEggSpeciesMoves       ; Muk
 	dw ShellderEggSpeciesMoves          ; Shellder
@@ -176,8 +184,8 @@ EggSpeciesMovesPointers::
 	dw SentretEggSpeciesMoves           ; Furret
 	dw HoothootEggSpeciesMoves          ; Hoothoot
 	dw HoothootEggSpeciesMoves          ; Noctowl
-	dw LedybaEggSpeciesMoves            ; Ledyba
-	dw LedybaEggSpeciesMoves            ; Ledian
+	; dw LedybaEggSpeciesMoves            ; Ledyba
+	; dw LedybaEggSpeciesMoves            ; Ledian
 	dw SpinarakEggSpeciesMoves          ; Spinarak
 	dw SpinarakEggSpeciesMoves          ; Ariados
 	dw ZubatEggSpeciesMoves             ; Crobat

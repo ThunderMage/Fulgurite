@@ -9,6 +9,7 @@ AlphabeticalPokedexOrder:
 	dp AMBIPOM
 	dp AMPHAROS
 	dp ANNIHILAPE
+	dp ARAQUANID
 	dp ARBOK
 	dp ARCANINE
 	dp ARIADOS
@@ -48,11 +49,12 @@ AlphabeticalPokedexOrder:
 	dp CURSOLA
 	dp CYNDAQUIL
 	dp DELIBIRD
-	dp DEWGONG
+	; dp DEWGONG
+	dp DEWPIDER
 	dp DIGLETT
 	dp DITTO
-	dp DODRIO
-	dp DODUO
+	; dp DODRIO
+	; dp DODUO
 	dp DONPHAN
 	dp DRAGONAIR
 	dp DRAGONITE
@@ -75,11 +77,12 @@ AlphabeticalPokedexOrder:
 	dp FARIGIRAF
 	dp FARFETCH_D
 	; dp FEAROW
-	dp FEEBAS
+	; dp FEEBAS
 	dp FERALIGATR
 	dp FLAAFFY
 	dp FLAREON
 	dp FORRETRESS
+	dp FROSMOTH
 	dp FURRET
 	dp GALVANTULA
 	dp GASTLY
@@ -114,6 +117,7 @@ AlphabeticalPokedexOrder:
 	dp HOUNDOUR
 	dp HYPNO
 	dp IGGLYBUFF
+	dp IRONMOTH
 	dp IVYSAUR
 	dp JIGGLYPUFF
 	dp JOLTEON
@@ -132,10 +136,11 @@ AlphabeticalPokedexOrder:
 	dp KRABBY
 	dp LANTURN
 	dp LAPRAS
+	dp LARVESTA
 	dp LARVITAR
 	dp LEAFEON
-	dp LEDIAN
-	dp LEDYBA
+	; dp LEDIAN
+	; dp LEDYBA
 	dp LICKILICKY
 	dp LICKITUNG
 	dp LILEEP
@@ -163,7 +168,7 @@ AlphabeticalPokedexOrder:
 	; dp METAPOD
 	dp MEW
 	dp MEWTWO
-	dp MILOTIC
+	; dp MILOTIC
 	dp MILTANK
 	dp MIME_JR_
 	dp MISDREAVUS
@@ -233,13 +238,14 @@ AlphabeticalPokedexOrder:
 	dp SCYTHER
 	dp SEADRA
 	dp SEAKING
-	dp SEEL
+	; dp SEEL
 	dp SENTRET
 	dp SHELLDER
 	dp SHUCKLE
 	dp SIRFETCH_D
 	dp SKARMORY
 	dp SKIPLOOM
+	dp SLITHERWING
 	dp SLOWBRO
 	dp SLOWKING
 	dp SLOWPOKE
@@ -248,6 +254,7 @@ AlphabeticalPokedexOrder:
 	dp SMOOCHUM
 	dp SNEASEL
 	dp SNEASLER
+	dp SNOM
 	dp SNORLAX
 	dp SNUBBULL
 	dp SOLOSIS
@@ -288,6 +295,7 @@ AlphabeticalPokedexOrder:
 	dp VENUSAUR
 	dp VICTREEBEL
 	dp VILEPLUME
+	dp VOLCARONA
 	dp VOLTORB
 	dp VULPIX
 	dp WARTORTLE

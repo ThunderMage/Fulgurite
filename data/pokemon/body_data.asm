@@ -72,8 +72,10 @@ PokemonBodyData:
 	body_data  10,  320, QUADRUPED,    YELLOW ; PERSIAN
 	; body_data   8,  196, BIPEDAL_TAIL, YELLOW ; PSYDUCK
 	; body_data  17,  766, BIPEDAL_TAIL, BLUE   ; GOLDUCK
-	body_data   6,   74, FINS,         BROWN  ; FEEBAS
-	body_data  62, 1620, SERPENTINE,   YELLOW ; MILOTIC
+	; body_data   6,   74, FINS,         BROWN  ; FEEBAS
+	; body_data  62, 1620, SERPENTINE,   YELLOW ; MILOTIC
+	body_data   3,    4, INSECTOID,    BLUE   ; DEWPIDER
+	body_data  18, 2175, INSECTOID,    BLUE   ; ARAQUANID
 	body_data   5,  280, BIPEDAL_TAIL, BROWN  ; MANKEY
 	body_data  10,  320, BIPEDAL_TAIL, BROWN  ; PRIMEAPE
 	body_data   7,  190, QUADRUPED,    BROWN  ; GROWLITHE
@@ -102,10 +104,16 @@ PokemonBodyData:
 	body_data   3,   60, HEAD_ARMS,    GRAY   ; MAGNEMITE
 	body_data  10,  600, MULTIBODY,    GRAY   ; MAGNETON
 	body_data   8,  150, WINGS,        BROWN  ; FARFETCH_D
-	body_data  14,  392, HEAD_LEGS,    BROWN  ; DODUO
-	body_data  18,  852, HEAD_LEGS,    BROWN  ; DODRIO
-	body_data  11,  900, FINS,         WHITE  ; SEEL
-	body_data  17, 1200, FINS,         WHITE  ; DEWGONG
+	; body_data  14,  392, HEAD_LEGS,    BROWN  ; DODUO
+	; body_data  18,  852, HEAD_LEGS,    BROWN  ; DODRIO
+	body_data   3,   38, HEAD_LEGS,    BROWN  ; SNOM
+	body_data  13,  420, HEAD_LEGS,    BROWN  ; FROSMOTH
+	; body_data  11,  900, FINS,         WHITE  ; SEEL
+	; body_data  17, 1200, FINS,         WHITE  ; DEWGONG
+	body_data  11,  288, INSECTOID,    RED    ; LARVESTA
+	body_data  16,  460, WINGS,        RED    ; VOLCARONA
+	body_data  32,  920, WINGS,        RED    ; SLITHER WING
+	body_data  12,  360, WINGS,        RED    ; IRON MOTH
 	body_data   9,  300, HEAD_ARMS,    PURPLE ; GRIMER
 	body_data  12,  300, HEAD_ARMS,    PURPLE ; MUK
 	body_data   3,   40, HEAD,         PURPLE ; SHELLDER
@@ -183,8 +191,8 @@ PokemonBodyData:
 	body_data  18,  325, QUADRUPED,    BROWN  ; FURRET
 	body_data   7,  212, WINGS,        BROWN  ; HOOTHOOT
 	body_data  16,  408, WINGS,        BROWN  ; NOCTOWL
-	body_data  10,  108, WINGS,        RED    ; LEDYBA
-	body_data  14,  356, WINGS,        RED    ; LEDIAN
+	; body_data  10,  108, WINGS,        RED    ; LEDYBA
+	; body_data  14,  356, WINGS,        RED    ; LEDIAN
 	body_data   5,   85, INSECTOID,    GREEN  ; SPINARAK
 	body_data  11,  335, INSECTOID,    RED    ; ARIADOS
 	body_data  18,  750, MULTIWINGS,   PURPLE ; CROBAT

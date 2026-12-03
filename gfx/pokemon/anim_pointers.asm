@@ -65,8 +65,10 @@ AnimationPointers:
 	dw PersianPlainAnimation
 	; dw PsyduckAnimation
 	; dw GolduckAnimation
-	dw FeebasAnimation
-	dw MiloticAnimation
+	; dw FeebasAnimation
+	; dw MiloticAnimation
+	dw DewpiderAnimation
+	dw AraquanidAnimation
 	dw MankeyAnimation
 	dw PrimeapeAnimation
 	dw GrowlithePlainAnimation
@@ -95,10 +97,16 @@ AnimationPointers:
 	dw MagnemiteAnimation
 	dw MagnetonAnimation
 	dw FarfetchDPlainAnimation
-	dw DoduoAnimation
-	dw DodrioAnimation
-	dw SeelAnimation
-	dw DewgongAnimation
+	; dw DoduoAnimation
+	; dw DodrioAnimation
+	dw SnomAnimation
+	dw FrosmothAnimation
+	; dw SeelAnimation
+	; dw DewgongAnimation
+	dw LarvestaAnimation
+	dw VolcaronaAnimation
+	dw SlitherWingAnimation
+	dw IronMothAnimation
 	dw GrimerPlainAnimation
 	dw MukPlainAnimation
 	dw ShellderAnimation
@@ -176,8 +184,8 @@ AnimationPointers:
 	dw FurretAnimation
 	dw HoothootAnimation
 	dw NoctowlAnimation
-	dw LedybaAnimation
-	dw LedianAnimation
+	; dw LedybaAnimation
+	; dw LedianAnimation
 	dw SpinarakAnimation
 	dw AriadosAnimation
 	dw CrobatAnimation

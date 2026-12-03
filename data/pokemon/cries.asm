@@ -71,8 +71,10 @@ PokemonCries::
 	mon_cry CRY_CLEFAIRY,    $099,  $17f ; Persian
 	; mon_cry CRY_PSYDUCK,     $020,  $0e0 ; Psyduck
 	; mon_cry CRY_PSYDUCK,     $0ff,  $0c0 ; Golduck
-	mon_cry CRY_EKANS,       $080,  $080 ; Feebas
-	mon_cry CRY_BULBASAUR,   $040,  $100 ; Milotic
+	; mon_cry CRY_EKANS,       $080,  $080 ; Feebas
+	; mon_cry CRY_BULBASAUR,   $040,  $100 ; Milotic
+	mon_cry CRY_SPINARAK,    $011,  $200 ; Dewpider
+	mon_cry CRY_SPINARAK,   -$0ae,  $1e2 ; Araquanid
 	mon_cry CRY_NIDOQUEEN,   $0dd,  $0e0 ; Mankey
 	mon_cry CRY_NIDOQUEEN,   $0af,  $0c0 ; Primeape
 	mon_cry CRY_GROWLITHE,   $020,  $0c0 ; Growlithe
@@ -101,10 +103,16 @@ PokemonCries::
 	mon_cry CRY_METAPOD,     $080,  $0e0 ; Magnemite
 	mon_cry CRY_METAPOD,     $020,  $140 ; Magneton
 	mon_cry CRY_FARFETCH_D,  $0dd,  $081 ; FarfetchD
-	mon_cry CRY_DIGLETT,     $0bb,  $081 ; Doduo
-	mon_cry CRY_DIGLETT,     $099,  $0a0 ; Dodrio
-	mon_cry CRY_SEEL,        $088,  $140 ; Seel
-	mon_cry CRY_SEEL,        $023,  $17f ; Dewgong
+	; mon_cry CRY_DIGLETT,     $0bb,  $081 ; Doduo
+	; mon_cry CRY_DIGLETT,     $099,  $0a0 ; Dodrio
+	mon_cry CRY_VENONAT,     $044,  $0c0 ; Snom
+	mon_cry CRY_VENONAT,     $029,  $100 ; Frosmoth
+	; mon_cry CRY_SEEL,        $088,  $140 ; Seel
+	; mon_cry CRY_SEEL,        $023,  $17f ; Dewgong
+	mon_cry CRY_VENONAT,     $044,  $0c0 ; Larvesta
+	mon_cry CRY_VENONAT,     $029,  $100 ; Volcarona
+	mon_cry CRY_VENONAT,     $029,  $100 ; Slither Wing
+	mon_cry CRY_VENONAT,     $029,  $100 ; Iron Moth
 	mon_cry CRY_GRIMER,      $000,  $100 ; Grimer
 	mon_cry CRY_MUK,         $0ef,  $17f ; Muk
 	mon_cry CRY_SHELLDER,    $000,  $100 ; Shellder
@@ -182,8 +190,8 @@ PokemonCries::
 	mon_cry CRY_SENTRET,     $06b,  $102 ; Furret
 	mon_cry CRY_HOOTHOOT,    $091,  $0d8 ; Hoothoot
 	mon_cry CRY_HOOTHOOT,    $000,  $1a0 ; Noctowl
-	mon_cry CRY_LEDYBA,      $000,  $0de ; Ledyba
-	mon_cry CRY_LEDYBA,     -$096,  $138 ; Ledian
+	; mon_cry CRY_LEDYBA,      $000,  $0de ; Ledyba
+	; mon_cry CRY_LEDYBA,     -$096,  $138 ; Ledian
 	mon_cry CRY_SPINARAK,    $011,  $200 ; Spinarak
 	mon_cry CRY_SPINARAK,   -$0ae,  $1e2 ; Ariados
 	mon_cry CRY_SQUIRTLE,   -$010,  $140 ; Crobat

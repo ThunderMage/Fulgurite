@@ -303,7 +303,7 @@
 
 	def_water_wildmons SEAFOAM_ISLANDS_B4F
 	db 6 percent ; encounter rate
-	wildmon  55, SEEL
+	wildmon  55, REMORAID
 	wildmon  55, HORSEA
 	wildmon  60, SLOWBRO
 	end_water_wildmons

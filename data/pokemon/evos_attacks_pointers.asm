@@ -69,8 +69,10 @@ EvosAttacksPointers::
 	dw PersianPlainEvosAttacks
 	; dw PsyduckEvosAttacks
 	; dw GolduckEvosAttacks
-	dw FeebasEvosAttacks
-	dw MiloticEvosAttacks
+	; dw FeebasEvosAttacks
+	; dw MiloticEvosAttacks
+	dw DewpiderEvosAttacks
+	dw AraquanidEvosAttacks
 	dw MankeyEvosAttacks
 	dw PrimeapeEvosAttacks
 	dw GrowlithePlainEvosAttacks
@@ -99,10 +101,16 @@ EvosAttacksPointers::
 	dw MagnemiteEvosAttacks
 	dw MagnetonEvosAttacks
 	dw FarfetchDPlainEvosAttacks
-	dw DoduoEvosAttacks
-	dw DodrioEvosAttacks
-	dw SeelEvosAttacks
-	dw DewgongEvosAttacks
+	; dw DoduoEvosAttacks
+	; dw DodrioEvosAttacks
+	dw SnomEvosAttacks
+	dw FrosmothEvosAttacks
+	; dw SeelEvosAttacks
+	; dw DewgongEvosAttacks
+	dw LarvestaEvosAttacks
+	dw VolcaronaEvosAttacks
+	dw SlitherWingEvosAttacks
+	dw IronMothEvosAttacks
 	dw GrimerPlainEvosAttacks
 	dw MukPlainEvosAttacks
 	dw ShellderEvosAttacks
@@ -180,8 +188,8 @@ EvosAttacksPointers::
 	dw FurretEvosAttacks
 	dw HoothootEvosAttacks
 	dw NoctowlEvosAttacks
-	dw LedybaEvosAttacks
-	dw LedianEvosAttacks
+	; dw LedybaEvosAttacks
+	; dw LedianEvosAttacks
 	dw SpinarakEvosAttacks
 	dw AriadosEvosAttacks
 	dw CrobatEvosAttacks

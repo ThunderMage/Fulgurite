@@ -65,8 +65,10 @@ AnimationExtraPointers:
 	dw PersianPlainAnimationExtra
 	; dw PsyduckAnimationExtra
 	; dw GolduckAnimationExtra
-	dw FeebasAnimationExtra
-	dw MiloticAnimationExtra
+	; dw FeebasAnimationExtra
+	; dw MiloticAnimationExtra
+	dw DewpiderAnimationExtra
+	dw AraquanidAnimationExtra
 	dw MankeyAnimationExtra
 	dw PrimeapeAnimationExtra
 	dw GrowlithePlainAnimationExtra
@@ -95,10 +97,16 @@ AnimationExtraPointers:
 	dw MagnemiteAnimationExtra
 	dw MagnetonAnimationExtra
 	dw FarfetchDPlainAnimationExtra
-	dw DoduoAnimationExtra
-	dw DodrioAnimationExtra
-	dw SeelAnimationExtra
-	dw DewgongAnimationExtra
+	; dw DoduoAnimationExtra
+	; dw DodrioAnimationExtra
+	dw SnomAnimationExtra
+	dw FrosmothAnimationExtra
+	; dw SeelAnimationExtra
+	; dw DewgongAnimationExtra
+	dw LarvestaAnimationExtra
+	dw VolcaronaAnimationExtra
+	dw SlitherWingAnimationExtra
+	dw IronMothAnimationExtra
 	dw GrimerPlainAnimationExtra
 	dw MukPlainAnimationExtra
 	dw ShellderAnimationExtra
@@ -176,8 +184,8 @@ AnimationExtraPointers:
 	dw FurretAnimationExtra
 	dw HoothootAnimationExtra
 	dw NoctowlAnimationExtra
-	dw LedybaAnimationExtra
-	dw LedianAnimationExtra
+	; dw LedybaAnimationExtra
+	; dw LedianAnimationExtra
 	dw SpinarakAnimationExtra
 	dw AriadosAnimationExtra
 	dw CrobatAnimationExtra

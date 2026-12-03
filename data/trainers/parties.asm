@@ -127,10 +127,6 @@ endc
 		tr_extra POISON_HEAL, DEF_UP_SATK_DOWN
 		tr_evs 252 HP, 252 Def, 4 SDf
 		tr_moves KNOCK_OFF, EARTHQUAKE, TOXIC, U_TURN
-	tr_mon 72, DODRIO @ CHOICE_BAND, MALE
-		tr_extra TANGLED_FEET, ATK_UP_SATK_DOWN
-		tr_evs 4 HP, 252 Atk, 252 Spe
-		tr_moves THRASH, HI_JUMP_KICK, PURSUIT, BRAVE_BIRD
 	tr_mon 70, TOGEKISS @ LEFTOVERS, MALE
 		tr_extra SERENE_GRACE, DEF_UP_ATK_DOWN
 		tr_evs 252 HP, 252 Def, 4 SDf
@@ -162,10 +158,7 @@ BugsyGroup:
 	end_trainer
 
 	def_trainer 2, "Bugsy"
-	tr_mon 71, LEDIAN @ LIGHT_CLAY, FEMALE
-		tr_extra IRON_FIST, DEF_UP_SATK_DOWN
-		tr_evs 252 HP, 252 Def, 4 SDf
-		tr_moves REFLECT, LIGHT_SCREEN, U_TURN, DRAIN_PUNCH
+	
 	tr_mon 73, HERACROSS @ CHOICE_SCARF, MALE
 		tr_extra SKILL_LINK, ATK_UP_SATK_DOWN
 		tr_evs 4 HP, 252 Atk, 252 Spe
@@ -376,10 +369,10 @@ PryceGroup:
 
 	def_trainer_class PRYCE
 	def_trainer 1, "Pryce"
-	tr_mon 39, DEWGONG @ CHESTO_BERRY, MALE
-		tr_extra HYDRATION
-		tr_evs 224 HP
-		tr_moves WATERFALL, REST, RAIN_DANCE, AURORA_BEAM
+	; tr_mon 39, DEWGONG @ CHESTO_BERRY, MALE
+		; tr_extra HYDRATION
+		; tr_evs 224 HP
+		; tr_moves WATERFALL, REST, RAIN_DANCE, AURORA_BEAM
 	tr_mon 38, SNEASEL, MALE
 		tr_extra INNER_FOCUS
 		tr_evs 224 Atk
@@ -2392,7 +2385,7 @@ BugCatcherGroup:
 	end_trainer
 
 	def_trainer OSCAR, "Oscar"
-	tr_mon LEVEL_FROM_BADGES + 4, LEDIAN
+	tr_mon LEVEL_FROM_BADGES + 4, FROSMOTH
 	tr_mon LEVEL_FROM_BADGES + 5, SCYTHER
 	end_trainer
 
@@ -2519,7 +2512,6 @@ CamperGroup:
 	end_trainer
 
 	def_trainer AMOS, "Amos"
-	tr_mon LEVEL_FROM_BADGES + 8, DODRIO
 	tr_mon LEVEL_FROM_BADGES + 7, NIDORINO
 	tr_mon LEVEL_FROM_BADGES + 7, NIDORINA
 	tr_mon LEVEL_FROM_BADGES + 9, TAUROS
@@ -2701,11 +2693,11 @@ TwinsGroup:
 	def_trainer_class TWINS
 	def_trainer AMYANDMIMI1, "Amy & Mimi"
 	tr_mon 13, SPINARAK
-	tr_mon 13, LEDYBA
+	tr_mon 13, SNOM
 	end_trainer
 
 	def_trainer AMYANDMIMI2, "Amy & Mimi"
-	tr_mon 13, LEDYBA
+	tr_mon 13, SNOM
 	tr_mon 13, SPINARAK
 	end_trainer
 
@@ -3054,9 +3046,9 @@ BirdKeeperGroup:
 	end_trainer
 
 	def_trainer TOBY, "Toby"
-	tr_mon 16, DODUO
-	tr_mon 17, DODUO
-	tr_mon 18, DODUO
+	tr_mon 16, SKARMORY
+	tr_mon 17, GLIGAR
+	tr_mon 18, DELIBIRD
 	end_trainer
 
 	def_trainer DENIS, "Denis"
@@ -3133,12 +3125,12 @@ BirdKeeperGroup:
 	end_trainer
 
 	def_trainer BIRD_KEEPER_JOSH, "Josh"
-	tr_mon 55, DODRIO
+	tr_mon 55, GLISCOR
 	end_trainer
 
 	def_trainer BERT, "Bert"
 	tr_mon 60, SKARMORY
-	tr_mon 57, DODRIO
+	tr_mon 57, GLISCOR
 	end_trainer
 
 	def_trainer ERNIE, "Ernie"
@@ -3147,15 +3139,15 @@ BirdKeeperGroup:
 
 	def_trainer KINSLEY, "Kinsey" ; MISMATCH
 	tr_mon 58, FARFETCH_D
-	tr_mon 58, DODRIO
+	tr_mon 58, GLISCOR
 	tr_mon 58, MURKROW
 	end_trainer
 
 	def_trainer EASTON, "Easton"
-	tr_mon 57, DODUO
-	tr_mon 57, DODUO
-	tr_mon 59, DODRIO
-	tr_mon 59, DODRIO
+	tr_mon 57, SKARMORY
+	tr_mon 57, GLIGAR
+	tr_mon 59, SKARMORY
+	tr_mon 59, GLIGAR
 	end_trainer
 
 	def_trainer BRYAN, "Bryan"
@@ -4332,7 +4324,7 @@ BugManiacGroup:
 	end_trainer
 
 	def_trainer DYLAN, "Dylan"
-	tr_mon 55, LEDIAN
+	tr_mon 55, FROSMOTH
 	tr_mon 55, VENOMOTH
 	end_trainer
 
@@ -4616,7 +4608,7 @@ SchoolboyGroup:
 	end_trainer
 
 	def_trainer NATE, "Nate"
-	tr_mon 46, LEDIAN
+	tr_mon 46, FROSMOTH
 	tr_mon 48, EXEGGUTOR
 	end_trainer
 
@@ -4654,7 +4646,7 @@ SchoolgirlGroup:
 
 	def_trainer ELIZA, "Eliza"
 	tr_mon 18, "Silver", ODDISH @ SILVER_LEAF
-	tr_mon 16, "Lady", LEDYBA
+	tr_mon 16, "Lady", SNOM
 	tr_mon 17, "Tret", SENTRET @ ORAN_BERRY
 	end_trainer
 
@@ -5430,9 +5422,9 @@ SwimmerMGroup:
 	end_trainer
 
 	def_trainer HAL, "Hal"
-	tr_mon 24, SEEL
-	tr_mon 25, DEWGONG
-	tr_mon 24, SEEL
+	tr_mon 24, STARYU
+	tr_mon 25, STARMIE
+	tr_mon 24, STARYU
 	end_trainer
 
 	def_trainer JEROME, "Jerome"
@@ -5511,7 +5503,7 @@ SwimmerMGroup:
 
 	def_trainer MALCOLM, "Malcolm"
 	tr_mon 54, CLOYSTER
-	tr_mon 55, DEWGONG
+	tr_mon 55, STARMIE
 	tr_mon 54, CLOYSTER
 	end_trainer
 
@@ -5581,7 +5573,7 @@ SwimmerFGroup:
 	end_trainer
 
 	def_trainer DENISE, "Denise"
-	tr_mon 22, SEEL
+	tr_mon 22, KRABBY
 	end_trainer
 
 	def_trainer KARA, "Kara"
@@ -5617,10 +5609,10 @@ SwimmerFGroup:
 	end_trainer
 
 	def_trainer NIKKI, "Nikki"
-	tr_mon 58, SEEL
-	tr_mon 58, SEEL
-	tr_mon 58, SEEL
-	tr_mon 62, DEWGONG
+	tr_mon 58, SHELLDER
+	tr_mon 58, SHELLDER
+	tr_mon 58, SHELLDER
+	tr_mon 62, CLOYSTER
 	end_trainer
 
 	def_trainer DIANA, "Diana"
@@ -5646,17 +5638,17 @@ SwimmerFGroup:
 	end_trainer
 
 	def_trainer JILL, "Jill"
-	tr_mon LEVEL_FROM_BADGES + 3, DEWGONG
+	tr_mon LEVEL_FROM_BADGES + 3, STARMIE
 	end_trainer
 
 	def_trainer LISA, "Katie" ; MISMATCH
-	tr_mon LEVEL_FROM_BADGES + 0, SEEL
-	tr_mon LEVEL_FROM_BADGES + 2, DEWGONG
+	tr_mon LEVEL_FROM_BADGES + 0, SHELLDER
+	tr_mon LEVEL_FROM_BADGES + 2, CLOYSTER
 	end_trainer
 
 	def_trainer ALISON, "Alison"
 	tr_mon LEVEL_FROM_BADGES + 4, CORSOLA
-	tr_mon LEVEL_FROM_BADGES + 4, SEEL
+	tr_mon LEVEL_FROM_BADGES + 4, TENTACOOL
 	end_trainer
 
 	def_trainer STEPHANIE, "Stephanie"
@@ -5868,8 +5860,8 @@ BoarderGroup:
 
 	def_trainer_class BOARDER
 	def_trainer RONALD, "Ronald"
-	tr_mon 33, SEEL
-	tr_mon 35, DEWGONG
+	tr_mon 33, SHELLDER
+	tr_mon 35, STARMIE
 	tr_mon 33, SNEASEL
 	end_trainer
 
@@ -5886,11 +5878,11 @@ BoarderGroup:
 
 	def_trainer SHAUN, "Shaun"
 	tr_mon 65, CLOYSTER
-	tr_mon 60, DEWGONG
+	tr_mon 60, TENTACRUEL
 	end_trainer
 
 	def_trainer BRYCE, "Bryce"
-	tr_mon 65, DEWGONG
+	tr_mon 65, TENTACRUEL
 	tr_mon 60, LAPRAS
 	end_trainer
 
@@ -6972,7 +6964,7 @@ endc
 	end_trainer
 
 	def_trainer NEESHA, "Neesha"
-	tr_mon 62, DEWGONG @ FOCUS_BAND
+	tr_mon 62, STARMIE @ FOCUS_BAND
 		tr_evs 192 HP, 192 SDf
 	tr_mon 62, WIGGLYTUFF @ FAIRYFEATHER
 		tr_evs 192 HP, 192 Def
@@ -7446,10 +7438,6 @@ ProfOakGroup:
 		tr_extra ATK_UP_SATK_DOWN
 		tr_evs 252 Atk, 4 Def, 252 Spe
 		tr_moves DOUBLE_EDGE, EARTHQUAKE, ZEN_HEADBUTT, STONE_EDGE
-	tr_mon 76, DODRIO @ BERSERK_GENE, FEMALE
-		tr_extra TANGLED_FEET, SPE_UP_SATK_DOWN
-		tr_evs 252 Atk, 4 Def, 252 Spe
-		tr_moves BRAVE_BIRD, HI_JUMP_KICK, KNOCK_OFF, BODY_SLAM
 	tr_mon 80, VENUSAUR @ BIG_ROOT, FEMALE
 		tr_extra DEF_UP_ATK_DOWN
 		tr_evs 252 HP, 4 SDf, 252 Def
@@ -7665,10 +7653,10 @@ LoreleiGroup:
 		tr_extra ICE_BODY
 		tr_evs 240 SAt
 		tr_moves ICE_BEAM, HAIL, WATER_PULSE, MIRROR_COAT
-	tr_mon 41, DEWGONG, FEMALE
-		tr_extra THICK_FAT
-		tr_evs 240 HP
-		tr_moves WATERFALL, AURORA_BEAM, SLEEP_TALK, REST
+	; tr_mon 41, DEWGONG, FEMALE
+		; tr_extra THICK_FAT
+		; tr_evs 240 HP
+		; tr_moves WATERFALL, AURORA_BEAM, SLEEP_TALK, REST
 	tr_mon 40, CLOYSTER, FEMALE
 		tr_extra SHELL_ARMOR
 		tr_evs 240 Atk
@@ -7688,10 +7676,10 @@ LoreleiGroup:
 	end_trainer
 
 	def_trainer 2, "Lorelei"
-	tr_mon 73, DEWGONG @ LEFTOVERS, FEMALE
-		tr_extra THICK_FAT, DEF_UP_ATK_DOWN
-		tr_evs 252 HP, 4 SDf, 252 Def
-		tr_moves SURF, ICE_BEAM, REST, SLEEP_TALK
+	; tr_mon 73, DEWGONG @ LEFTOVERS, FEMALE
+		; tr_extra THICK_FAT, DEF_UP_ATK_DOWN
+		; tr_evs 252 HP, 4 SDf, 252 Def
+		; tr_moves SURF, ICE_BEAM, REST, SLEEP_TALK
 	tr_mon 72, CLOYSTER @ ASSAULT_VEST, FEMALE
 		tr_extra SKILL_LINK, SPE_UP_SATK_DOWN
 		tr_evs 252 Atk, 4 SDf, 252 Spe
@@ -7722,10 +7710,10 @@ endc
 	end_trainer
 
 	def_trainer 3, "Lorelei"
-	tr_mon 58, DEWGONG @ LEFTOVERS, FEMALE
-		tr_extra THICK_FAT, SDEF_UP_SPE_DOWN
-		tr_evs 160 HP, 160 SDf
-		tr_moves AQUA_TAIL, ICE_BEAM, REST, SLEEP_TALK
+	; tr_mon 58, DEWGONG @ LEFTOVERS, FEMALE
+		; tr_extra THICK_FAT, SDEF_UP_SPE_DOWN
+		; tr_evs 160 HP, 160 SDf
+		; tr_moves AQUA_TAIL, ICE_BEAM, REST, SLEEP_TALK
 	tr_mon 57, CLOYSTER @ SILK_SCARF, FEMALE
 		tr_extra SHELL_ARMOR, SPE_UP_SATK_DOWN
 		tr_evs 252 Atk, 68 Spe
@@ -9053,10 +9041,6 @@ YellowGroup:
 		tr_extra TINTED_LENS, SPE_UP_ATK_DOWN
 		tr_evs 240 Spe
 		tr_moves BUG_BUZZ, SUPERSONIC, STUN_SPORE, PSYCHIC_M
-	tr_mon LEVEL_FROM_BADGES + 6, "Dody", DODUO, FEMALE
-		tr_extra TANGLED_FEET, SPE_UP_SDEF_DOWN
-		tr_evs 240 Spe
-		tr_moves SWORDS_DANCE, ACROBATICS, RETURN, MUD_SLAP
 	tr_mon LEVEL_FROM_BADGES + 5, "Gravvy", GRAVELER @ EVIOLITE, FEMALE
 		tr_extra STURDY, ATK_UP_SATK_DOWN
 		tr_evs 240 HP
@@ -9084,10 +9068,6 @@ YellowGroup:
 		tr_extra TINTED_LENS, SPE_UP_ATK_DOWN
 		tr_evs 252 SAt, 4 SDf, 252 Spe
 		tr_moves PSYCHIC_M, BUG_BUZZ, SLEEP_POWDER, AIR_SLASH
-	tr_mon 74, "Dody", DODRIO @ SHARP_BEAK, FEMALE
-		tr_extra TANGLED_FEET, SPE_UP_SATK_DOWN
-		tr_evs 252 Atk, 4 Def, 252 Spe
-		tr_moves DRILL_PECK, THRASH, DOUBLE_TEAM, BODY_SLAM
 	tr_mon 73, "Gravvy", GOLEM @ CUSTAP_BERRY, FEMALE
 		tr_extra STURDY, ATK_UP_SATK_DOWN
 		tr_evs 252 HP, 4 SDf, 252 Atk
@@ -9163,7 +9143,7 @@ ImakuniGroup:
 	tr_mon 62, SLOWBRO @ TWISTEDSPOON
 	tr_mon 63, HYPNO @ QUICK_CLAW
 	tr_mon 61, FARFETCH_D @ LEEK
-	tr_mon 61, DODRIO @ SHARP_BEAK
+	tr_mon 61, SKARMORY @ SHARP_BEAK
 	tr_mon 64, WOBBUFFET @ LEFTOVERS
 	end_trainer
 

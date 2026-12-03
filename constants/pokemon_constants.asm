@@ -88,8 +88,10 @@
 	const PERSIAN    ; 35
 	; const PSYDUCK    ; 36 ;
 	; const GOLDUCK    ; 37 ; 2
-	const FEEBAS
-	const MILOTIC
+	; const FEEBAS
+	; const MILOTIC
+	const DEWPIDER
+	const ARAQUANID
 	const MANKEY     ; 38
 	const PRIMEAPE   ; 39
 	const GROWLITHE  ; 3a
@@ -118,10 +120,16 @@
 	const MAGNEMITE  ; 51
 	const MAGNETON   ; 52
 	const FARFETCH_D ; 53
-	const DODUO      ; 54 ;
-	const DODRIO     ; 55 ; 2
-	const SEEL       ; 56 ;
-	const DEWGONG    ; 57 ; 2
+	; const DODUO      ; 54 ;
+	; const DODRIO     ; 55 ; 2
+	const SNOM
+	const FROSMOTH
+	; const SEEL       ; 56 ;
+	; const DEWGONG    ; 57 ; 2
+	const LARVESTA
+	const VOLCARONA
+	const SLITHERWING
+	const IRONMOTH
 	const GRIMER     ; 58
 	const MUK        ; 59
 	const SHELLDER   ; 5a
@@ -199,8 +207,8 @@
 	const FURRET     ; a2
 	const HOOTHOOT   ; a3
 	const NOCTOWL    ; a4
-	const LEDYBA     ; a5 ;
-	const LEDIAN     ; a6 ; 2
+	; const LEDYBA     ; a5 ;
+	; const LEDIAN     ; a6 ; 2
 	const SPINARAK   ; a7
 	const ARIADOS    ; a8
 	const CROBAT     ; a9

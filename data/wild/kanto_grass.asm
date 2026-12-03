@@ -340,10 +340,10 @@
 	db 12 percent ; encounter rate
 	; morn
 	wildmon 55, VENOMOTH
-	wildmon 54, LEDIAN
+	wildmon 54, FROSMOTH
 	wildmon 57, XATU
 	wildmon 57, VENOMOTH
-	wildmon 56, LEDIAN
+	wildmon 56, FROSMOTH
 	wildmon 58, XATU
 	wildmon 59, PIKACHU
 	; day
@@ -621,7 +621,7 @@
 	; morn
 	wildmon 20, SNEASEL ; CHANGE TO LARVESTA
 	wildmon 20, GRIMER
-	wildmon 20, HERACROSS ; CHANGE
+	wildmon 20, DEWPIDER
 	wildmon 20, TAUROS
 	wildmon 20, MILTANK
 	wildmon 20, MILTANK
@@ -629,7 +629,7 @@
 	; day
 	wildmon 20, SNEASEL
 	wildmon 20, GRIMER
-	wildmon 20, HERACROSS ; CHANGE
+	wildmon 20, DEWPIDER
 	wildmon 20, TAUROS
 	wildmon 20, MILTANK
 	wildmon 20, MILTANK
@@ -637,7 +637,7 @@
 	; nite
 	wildmon 20, SNEASEL
 	wildmon 20, GRIMER
-	wildmon 20, HERACROSS ; CHANGE
+	wildmon 20, DEWPIDER
 	wildmon 20, TAUROS
 	wildmon 20, MILTANK
 	wildmon 20, MILTANK
@@ -872,17 +872,17 @@
 	db 12 percent ; encounter rate
 	; morn
 	wildmon 52, HONCHKROW
-	wildmon 56, DODUO
+	wildmon 56, TOGETIC
 	wildmon 53, HONCHKROW
-	wildmon 54, DODRIO
+	wildmon 54, XATU
 	wildmon 54, MAGCARGO
 	wildmon 55, MUK
 	wildmon 57, MUK
 	; day
 	wildmon 52, HONCHKROW
-	wildmon 56, DODUO
+	wildmon 56, TOGETIC
 	wildmon 53, HONCHKROW
-	wildmon 54, DODRIO
+	wildmon 54, XATU
 	wildmon 54, MAGCARGO
 	wildmon 55, MUK
 	wildmon 57, MUK
@@ -900,17 +900,17 @@
 	db 12 percent ; encounter rate
 	; morn
 	wildmon 52, HONCHKROW
-	wildmon 56, DODUO
+	wildmon 56, TOGETIC
 	wildmon 53, HONCHKROW
-	wildmon 54, DODRIO
+	wildmon 54, XATU
 	wildmon 54, MAGCARGO
 	wildmon 55, MUK
 	wildmon 57, MUK
 	; day
 	wildmon 52, HONCHKROW
-	wildmon 56, DODUO
+	wildmon 56, TOGETIC
 	wildmon 53, HONCHKROW
-	wildmon 54, DODRIO
+	wildmon 54, XATU
 	wildmon 54, MAGCARGO
 	wildmon 55, MUK
 	wildmon 57, MUK
@@ -983,7 +983,7 @@
 	def_grass_wildmons ROUTE_23_NORTH
 	db 12 percent ; encounter rate
 	; morn
-	wildmon 37, DODRIO
+	wildmon 37, XATU
 	wildmon 38, SANDSLASH
 	wildmon 38, ARBOK, ARBOK_KANTO_FORM
 	wildmon 39, PRIMEAPE
@@ -991,7 +991,7 @@
 	wildmon 40, SANDSLASH
 	wildmon 42, DITTO
 	; day
-	wildmon 37, DODRIO
+	wildmon 37, XATU
 	wildmon 38, SANDSLASH
 	wildmon 38, ARBOK, ARBOK_KANTO_FORM
 	wildmon 39, PRIMEAPE
@@ -1067,19 +1067,19 @@
 	def_grass_wildmons ROUTE_26
 	db 12 percent ; encounter rate
 	; morn
-	wildmon 38, DODUO
+	wildmon 38, TOGETIC
 	wildmon 38, SANDSLASH
 	wildmon 41, PONYTA
 	wildmon 40, FURRET
-	wildmon 39, DODUO
+	wildmon 39, GLIGAR
 	wildmon 40, ARBOK, ARBOK_KANTO_FORM
 	wildmon 41, ARBOK, ARBOK_KANTO_FORM
 	; day
-	wildmon 38, DODUO
+	wildmon 38, TOGETIC
 	wildmon 38, SANDSLASH
 	wildmon 41, PONYTA
 	wildmon 40, FURRET
-	wildmon 39, DODUO
+	wildmon 39, TOGETIC
 	wildmon 40, ARBOK, ARBOK_KANTO_FORM
 	wildmon 41, ARBOK, ARBOK_KANTO_FORM
 	; nite
@@ -1095,21 +1095,21 @@
 	def_grass_wildmons ROUTE_27
 	db 12 percent ; encounter rate
 	; morn
-	wildmon 37, DODUO
+	wildmon 37, GLIGAR
 	wildmon 37, ARBOK, ARBOK_KANTO_FORM
 	wildmon 39, FURRET
-	wildmon 39, DODUO
+	wildmon 39, GLIGAR
 	wildmon 41, PONYTA
-	wildmon 39, DODRIO
-	wildmon 40, DODRIO
+	wildmon 39, GLISCOR
+	wildmon 40, GLISCOR
 	; day
-	wildmon 37, DODUO
+	wildmon 37, GLIGAR
 	wildmon 37, ARBOK, ARBOK_KANTO_FORM
 	wildmon 39, FURRET
-	wildmon 39, DODUO
+	wildmon 39, GLIGAR
 	wildmon 41, PONYTA
-	wildmon 39, DODRIO
-	wildmon 40, DODRIO
+	wildmon 39, GLISCOR
+	wildmon 40, GLISCOR
 	; nite
 	wildmon 37, QUAGSIRE
 	wildmon 37, NOCTOWL
@@ -1127,7 +1127,7 @@
 	wildmon 67, PONYTA
 	wildmon 67, ARBOK ; randomly Kanto or Johto form
 	wildmon 70, RAPIDASH
-	wildmon 68, DODRIO
+	wildmon 68, XATU
 	wildmon 71, SKARMORY
 	wildmon 71, URSARING
 	; day
@@ -1135,7 +1135,7 @@
 	wildmon 67, PONYTA
 	wildmon 67, ARBOK ; randomly Kanto or Johto form
 	wildmon 70, RAPIDASH
-	wildmon 68, DODRIO
+	wildmon 68, XATU
 	wildmon 71, SKARMORY
 	wildmon 71, URSARING
 	; nite
@@ -1487,24 +1487,24 @@
 	def_grass_wildmons SAFARI_ZONE_HUB
 	db 12 percent ; encounter rate
 	; morn
-	wildmon 55, DODUO
-	wildmon 58, DODRIO
+	wildmon 55, GLIGAR
+	wildmon 58, SKARMORY
 	wildmon 55, EXEGGCUTE
 	wildmon 59, TAUROS
 	wildmon 59, EXEGGUTOR
 	wildmon 60, TANGELA
 	wildmon 50, SCYTHER
 	; day
-	wildmon 55, DODUO
-	wildmon 58, DODRIO
+	wildmon 55, GLIGAR
+	wildmon 58, SKARMORY
 	wildmon 55, EXEGGCUTE
 	wildmon 59, TAUROS
 	wildmon 59, EXEGGUTOR
 	wildmon 60, TANGELA
 	wildmon 50, SCYTHER
 	; nite
-	wildmon 55, DODUO
-	wildmon 58, DODRIO
+	wildmon 55, GLIGAR
+	wildmon 58, SKARMORY
 	wildmon 55, EXEGGCUTE
 	wildmon 59, TAUROS
 	wildmon 59, EXEGGUTOR
@@ -1711,7 +1711,7 @@
 	def_grass_wildmons SEAFOAM_ISLANDS_B1F
 	db 6 percent ; encounter rate
 	; morn
-	wildmon 57, SEEL
+	wildmon 57, SHELLDER
 	wildmon 60, GOLBAT
 	wildmon 58, SANDSHREW, ALOLAN_FORM
 	wildmon 59, SANDSLASH, ALOLAN_FORM
@@ -1719,7 +1719,7 @@
 	wildmon 62, GOLBAT
 	wildmon 63, GOLBAT
 	; day
-	wildmon 57, SEEL
+	wildmon 57, SHELLDER
 	wildmon 60, GOLBAT
 	wildmon 58, SANDSHREW, ALOLAN_FORM
 	wildmon 59, SANDSLASH, ALOLAN_FORM
@@ -1727,7 +1727,7 @@
 	wildmon 62, GOLBAT
 	wildmon 63, GOLBAT
 	; nite
-	wildmon 57, SEEL
+	wildmon 57, SHELLDER
 	wildmon 60, GOLBAT
 	wildmon 58, SANDSHREW, ALOLAN_FORM
 	wildmon 59, SANDSLASH, ALOLAN_FORM
@@ -1739,7 +1739,7 @@
 	def_grass_wildmons SEAFOAM_ISLANDS_B2F
 	db 6 percent ; encounter rate
 	; morn
-	wildmon 58, SEEL
+	wildmon 58, SHELLDER
 	wildmon 61, GOLBAT
 	wildmon 59, SWINUB
 	wildmon 60, PILOSWINE
@@ -1747,7 +1747,7 @@
 	wildmon 63, GOLBAT
 	wildmon 64, GOLBAT
 	; day
-	wildmon 58, SEEL
+	wildmon 58, SHELLDER
 	wildmon 61, GOLBAT
 	wildmon 59, SWINUB
 	wildmon 60, PILOSWINE
@@ -1755,7 +1755,7 @@
 	wildmon 63, GOLBAT
 	wildmon 64, GOLBAT
 	; nite
-	wildmon 58, SEEL
+	wildmon 58, SHELLDER
 	wildmon 61, GOLBAT
 	wildmon 59, SWINUB
 	wildmon 60, PILOSWINE
@@ -1768,56 +1768,56 @@
 	db 6 percent ; encounter rate
 	; morn
 	wildmon 59, GOLBAT
-	wildmon 62, DEWGONG
+	wildmon 62, CLOYSTER
 	wildmon 60, PILOSWINE
 	wildmon 61, SWINUB
 	wildmon 63, ZUBAT
-	wildmon 64, SEEL
-	wildmon 65, DEWGONG
+	wildmon 64, SHELLDER
+	wildmon 65, CLOYSTER
 	; day
 	wildmon 59, GOLBAT
-	wildmon 62, DEWGONG
+	wildmon 62, CLOYSTER
 	wildmon 60, PILOSWINE
 	wildmon 61, SWINUB
 	wildmon 63, ZUBAT
-	wildmon 64, SEEL
-	wildmon 65, SEEL
+	wildmon 64, SHELLDER
+	wildmon 65, SHELLDER
 	; nite
 	wildmon 59, GOLBAT
-	wildmon 62, DEWGONG
+	wildmon 62, CLOYSTER
 	wildmon 60, PILOSWINE
 	wildmon 61, SWINUB
 	wildmon 63, ZUBAT
-	wildmon 64, SEEL
-	wildmon 65, SEEL
+	wildmon 64, SHELLDER
+	wildmon 65, SHELLDER
 	end_grass_wildmons
 
 	def_grass_wildmons SEAFOAM_ISLANDS_B4F
 	db 6 percent ; encounter rate
 	; morn
 	wildmon 60, GOLBAT
-	wildmon 63, DEWGONG
+	wildmon 63, CLOYSTER
 	wildmon 61, PILOSWINE
 	wildmon 62, JYNX
 	wildmon 64, SWINUB
-	wildmon 65, SEEL
-	wildmon 66, DEWGONG
+	wildmon 65, SHELLDER
+	wildmon 66, CLOYSTER
 	; day
 	wildmon 60, GOLBAT
-	wildmon 63, DEWGONG
+	wildmon 63, CLOYSTER
 	wildmon 61, PILOSWINE
 	wildmon 62, JYNX
 	wildmon 64, SWINUB
-	wildmon 65, SEEL
-	wildmon 66, DEWGONG
+	wildmon 65, SHELLDER
+	wildmon 66, CLOYSTER
 	; nite
 	wildmon 60, GOLBAT
-	wildmon 63, DEWGONG
+	wildmon 63, CLOYSTER
 	wildmon 61, PILOSWINE
 	wildmon 62, JYNX
 	wildmon 64, SWINUB
-	wildmon 65, SEEL
-	wildmon 66, DEWGONG
+	wildmon 65, SHELLDER
+	wildmon 66, CLOYSTER
 	end_grass_wildmons
 
 	def_grass_wildmons POKEMON_MANSION_1F

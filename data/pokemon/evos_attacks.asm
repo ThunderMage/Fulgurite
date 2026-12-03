@@ -1329,30 +1329,62 @@ endc
 	; learnset 51, NASTY_PLOT ; Wonder Room → SV TM move
 	; learnset 56, PSYCHIC_M ; TM move
 	
-	evos_attacks Feebas
-	evo_data EVOLVE_ITEM, WATER_STONE, MILOTIC
-	learnset 1, SPLASH
-	learnset 1, TACKLE
-	learnset 4, WATER_GUN
+	; evos_attacks Feebas
+	; evo_data EVOLVE_ITEM, WATER_STONE, MILOTIC
+	; learnset 1, SPLASH
+	; learnset 1, TACKLE
+	; learnset 4, WATER_GUN
 	
-	evos_attacks Milotic
-	learnset 1, SPLASH
-	learnset 1, TACKLE
+	; evos_attacks Milotic
+	; learnset 1, SPLASH
+	; learnset 1, TACKLE
+	; learnset 1, WATER_GUN
+	; learnset 1, WRAP
+	; learnset 4, DISARM_VOICE
+	; learnset 8, DRAGONBREATH
+	; learnset 12, WHIRLPOOL
+	; learnset 16, ATTRACT
+	; learnset 20, WATER_PULSE
+	; learnset 24, DRAGON_PULSE
+	; learnset 28, RECOVER
+	; learnset 32, AQUA_TAIL
+	; learnset 36, SAFEGUARD
+	; learnset 40, SURF
+	; learnset 44, RAIN_DANCE
+	; learnset 48, DAZZLINGLEAM
+	; learnset 52, HYDRO_PUMP
+	
+	evos_attacks Dewpider
+	evo_data EVOLVE_LEVEL, 25, ARAQUANID
 	learnset 1, WATER_GUN
-	learnset 1, WRAP
-	learnset 4, DISARM_VOICE
-	learnset 8, DRAGONBREATH
-	learnset 12, WHIRLPOOL
-	learnset 16, ATTRACT
-	learnset 20, WATER_PULSE
-	learnset 24, DRAGON_PULSE
-	learnset 28, RECOVER
-	learnset 32, AQUA_TAIL
-	learnset 36, SAFEGUARD
-	learnset 40, SURF
-	learnset 44, RAIN_DANCE
-	learnset 48, DAZZLINGLEAM
-	learnset 52, HYDRO_PUMP
+	learnset 5, PIN_MISSILE
+	learnset 8, STRING_SHOT
+	learnset 13, BUG_BITE
+	learnset 16, BUBBLE_BEAM
+	learnset 21, BITE
+	learnset 24, AQUA_JET 
+	learnset 29, LEECH_LIFE
+	learnset 32, CRUNCH
+	learnset 37, U_TURN
+	learnset 40, MIRROR_COAT
+	learnset 45, WATERFALL
+	learnset 48, BUG_BUZZ
+	
+	evos_attacks Araquanid
+	learnset 1, WATER_PULSE
+	learnset 1, WATER_GUN
+	learnset 5, PIN_MISSILE
+	learnset 8, STRING_SHOT
+	learnset 13, BUG_BITE
+	learnset 16, BUBBLE_BEAM
+	learnset 21, BITE
+	learnset 24, AQUA_JET 
+	learnset 29, LEECH_LIFE
+	learnset 32, CRUNCH
+	learnset 37, U_TURN
+	learnset 40, MIRROR_COAT
+	learnset 45, WATERFALL
+	learnset 48, BUG_BUZZ
 
 	evos_attacks Mankey
 	evo_data EVOLVE_LEVEL, 27, PRIMEAPE
@@ -2032,84 +2064,175 @@ endc
 	learnset 60, CLOSE_COMBAT ; Final Gambit → TR move
 	learnset 65, BRAVE_BIRD
 
-	evos_attacks Doduo
-	evo_data EVOLVE_LEVEL, 31, DODRIO
-	learnset 1, PECK
-	learnset 1, GROWL
-	learnset 5, QUICK_ATTACK
-	learnset 8, RAGE
-	learnset 12, FURY_STRIKES ; Fury Attack → similar move
-	learnset 15, PURSUIT
-	learnset 19, BATON_PASS ; Pluck → XD move
-	learnset 22, DOUBLE_KICK ; Double Hit → new move
-	learnset 26, AGILITY
-	learnset 29, DOUBLE_TEAM ; Uproar → TM move
-	learnset 33, TRI_ATTACK ; Acupressure → Crystal move
-	learnset 36, SWORDS_DANCE
-	learnset 40, HI_JUMP_KICK ; Jump Kick → similar move
-	learnset 43, DRILL_PECK
-	learnset 47, REVERSAL ; Endeavor → new move
-	learnset 50, THRASH
+	; evos_attacks Doduo
+	; evo_data EVOLVE_LEVEL, 31, DODRIO
+	; learnset 1, PECK
+	; learnset 1, GROWL
+	; learnset 5, QUICK_ATTACK
+	; learnset 8, RAGE
+	; learnset 12, FURY_STRIKES ; Fury Attack → similar move
+	; learnset 15, PURSUIT
+	; learnset 19, BATON_PASS ; Pluck → XD move
+	; learnset 22, DOUBLE_KICK ; Double Hit → new move
+	; learnset 26, AGILITY
+	; learnset 29, DOUBLE_TEAM ; Uproar → TM move
+	; learnset 33, TRI_ATTACK ; Acupressure → Crystal move
+	; learnset 36, SWORDS_DANCE
+	; learnset 40, HI_JUMP_KICK ; Jump Kick → similar move
+	; learnset 43, DRILL_PECK
+	; learnset 47, REVERSAL ; Endeavor → new move
+	; learnset 50, THRASH
 
-	evos_attacks Dodrio
-	learnset 1, TRI_ATTACK ; evolution move
-	learnset 1, PECK
-	learnset 1, GROWL
-	learnset 5, QUICK_ATTACK
-	learnset 8, RAGE
-	learnset 12, FURY_STRIKES ; Fury Attack → similar move
-	learnset 15, PURSUIT
-	learnset 19, BATON_PASS ; Pluck → XD move
-	learnset 22, DOUBLE_KICK ; Double Hit → new move
-	learnset 26, AGILITY
-	learnset 29, DOUBLE_TEAM ; Uproar → TM move
-	learnset 34, BULLDOZE ; Acupressure → TM move
-	learnset 38, SWORDS_DANCE
-	learnset 43, HI_JUMP_KICK ; Jump Kick → similar move
-	learnset 47, DRILL_PECK
-	learnset 52, REVERSAL ; Endeavor → new move
-	learnset 56, THRASH
+	; evos_attacks Dodrio
+	; learnset 1, TRI_ATTACK ; evolution move
+	; learnset 1, PECK
+	; learnset 1, GROWL
+	; learnset 5, QUICK_ATTACK
+	; learnset 8, RAGE
+	; learnset 12, FURY_STRIKES ; Fury Attack → similar move
+	; learnset 15, PURSUIT
+	; learnset 19, BATON_PASS ; Pluck → XD move
+	; learnset 22, DOUBLE_KICK ; Double Hit → new move
+	; learnset 26, AGILITY
+	; learnset 29, DOUBLE_TEAM ; Uproar → TM move
+	; learnset 34, BULLDOZE ; Acupressure → TM move
+	; learnset 38, SWORDS_DANCE
+	; learnset 43, HI_JUMP_KICK ; Jump Kick → similar move
+	; learnset 47, DRILL_PECK
+	; learnset 52, REVERSAL ; Endeavor → new move
+	; learnset 56, THRASH
+	
+	evos_attacks Snom
+	evo_data EVOLVE_LEVEL, 25, FROSMOTH
+	learnset 1, ICE_SHARD
+	learnset 1, BUG_BITE
+	
+	evos_attacks Frosmoth
+	learnset 1, ICY_WIND
+	learnset 1, ICE_SHARD
+	learnset 1, BUG_BITE
+	learnset 1, ATTRACT
+	learnset 4, STUN_SPORE
+	learnset 8, PIN_MISSILE
+	learnset 12, HAZE
+	learnset 16, CHARM
+	learnset 20, AURORA_BEAM
+	learnset 24, HAIL
+	learnset 28, BUG_BUZZ
+	learnset 32, LIGHT_SCREEN
+	learnset 32, REFLECT
+	learnset 36, ICE_BEAM
+	learnset 40, PROTECT
+	learnset 44, GROWTH
+	learnset 48, BLIZZARD
 
-	evos_attacks Seel
-	evo_data EVOLVE_LEVEL, 30, DEWGONG
-	learnset 1, HEADBUTT
-	learnset 3, GROWL
-	learnset 7, WATER_GUN ; Water Sport → RBY TM move
-	learnset 11, ICY_WIND
-	learnset 13, ENCORE
-	learnset 17, ICE_SHARD
-	learnset 21, REST
-	learnset 23, SLEEP_TALK ; Aqua Ring → TM move
-	learnset 27, AURORA_BEAM
-	learnset 31, AQUA_JET
-	learnset 33, BUBBLE_BEAM ; Brine → RBY TM move
-	learnset 37, TAKE_DOWN
-	learnset 41, PERISH_SONG ; Dive →  new move
-	learnset 43, AQUA_TAIL
-	learnset 47, ICE_BEAM
-	learnset 51, SAFEGUARD
-	learnset 53, HAIL
+	; evos_attacks Seel
+	; evo_data EVOLVE_LEVEL, 30, DEWGONG
+	; learnset 1, HEADBUTT
+	; learnset 3, GROWL
+	; learnset 7, WATER_GUN ; Water Sport → RBY TM move
+	; learnset 11, ICY_WIND
+	; learnset 13, ENCORE
+	; learnset 17, ICE_SHARD
+	; learnset 21, REST
+	; learnset 23, SLEEP_TALK ; Aqua Ring → TM move
+	; learnset 27, AURORA_BEAM
+	; learnset 31, AQUA_JET
+	; learnset 33, BUBBLE_BEAM ; Brine → RBY TM move
+	; learnset 37, TAKE_DOWN
+	; learnset 41, PERISH_SONG ; Dive →  new move
+	; learnset 43, AQUA_TAIL
+	; learnset 47, ICE_BEAM
+	; learnset 51, SAFEGUARD
+	; learnset 53, HAIL
 
-	evos_attacks Dewgong
-	learnset 1, ICICLE_SPEAR ; Sheer Cold → egg move ; evolution move
-	learnset 1, HEADBUTT
-	learnset 3, GROWL
-	learnset 7, WATER_GUN ; Signal Beam → RBY TM move
-	learnset 11, ICY_WIND
-	learnset 13, ENCORE
-	learnset 17, ICE_SHARD
-	learnset 21, REST
-	learnset 23, SLEEP_TALK ; Aqua Ring → TM move
-	learnset 27, AURORA_BEAM
-	learnset 31, AQUA_JET
-	learnset 33, BUBBLE_BEAM ; Brine → RBY TM move
-	learnset 39, TAKE_DOWN
-	learnset 45, PERISH_SONG ; Dive → new move
-	learnset 49, AQUA_TAIL
-	learnset 55, ICE_BEAM
-	learnset 61, SAFEGUARD
-	learnset 65, HAIL
-	learnset 69, MEGAHORN ; LGPE move
+	; evos_attacks Dewgong
+	; learnset 1, ICICLE_SPEAR ; Sheer Cold → egg move ; evolution move
+	; learnset 1, HEADBUTT
+	; learnset 3, GROWL
+	; learnset 7, WATER_GUN ; Signal Beam → RBY TM move
+	; learnset 11, ICY_WIND
+	; learnset 13, ENCORE
+	; learnset 17, ICE_SHARD
+	; learnset 21, REST
+	; learnset 23, SLEEP_TALK ; Aqua Ring → TM move
+	; learnset 27, AURORA_BEAM
+	; learnset 31, AQUA_JET
+	; learnset 33, BUBBLE_BEAM ; Brine → RBY TM move
+	; learnset 39, TAKE_DOWN
+	; learnset 45, PERISH_SONG ; Dive → new move
+	; learnset 49, AQUA_TAIL
+	; learnset 55, ICE_BEAM
+	; learnset 61, SAFEGUARD
+	; learnset 65, HAIL
+	; learnset 69, MEGAHORN ; LGPE move
+	
+	evos_attacks Larvesta
+	evo_data EVOLVE_LEVEL, 38, VOLCARONA
+	evo_data EVOLVE_ITEM, SUN_STONE, SLITHERWING
+	evo_data EVOLVE_ITEM, SHINY_STONE, IRONMOTH
+	learnset 1, EMBER
+	learnset 1, STRING_SHOT
+	learnset 6, FIRE_SPIN
+	learnset 12, BUG_BITE
+	learnset 18, SCREECH
+	learnset 24, LEECH_LIFE
+	learnset 30, FLAME_CHARGE
+	learnset 36, BUG_BUZZ
+	learnset 42, AMNESIA
+	learnset 48, DOUBLE_EDGE
+	learnset 54, FLARE_BLITZ
+	learnset 60, GROWTH 
+	
+	evos_attacks Volcarona
+	learnset 1, GROWTH
+	learnset 1, EMBER
+	learnset 1, STRING_SHOT
+	learnset 1, FLAME_CHARGE
+	learnset 1, DOUBLE_EDGE
+	learnset 1, FIRE_SPIN
+	learnset 1, AIR_SLASH
+	learnset 1, BUG_BITE
+	learnset 1, SCREECH
+	learnset 1, LEECH_LIFE
+	learnset 1, BUG_BUZZ
+	learnset 1, FLAMETHROWER
+	learnset 42, CALM_MIND	
+	learnset 48, HURRICANE
+	learnset 54, HEALINGLIGHT
+	learnset 60, FIRE_BLAST
+	
+	
+	evos_attacks SlitherWing
+	learnset 1, ACROBATICS
+	learnset 1, EMBER
+	learnset 1, BUG_BITE
+	learnset 6, POISONPOWDER
+	learnset 6, STUN_SPORE
+	learnset 12, STOMP
+	learnset 18, DOUBLE_KICK
+	learnset 24, U_TURN
+	learnset 30, FLAME_CHARGE 
+	learnset 36, LEECH_LIFE
+	learnset 42, LOW_KICK
+	learnset 48, BULK_UP
+	learnset 54, HEALINGLIGHT
+	learnset 60, CLOSE_COMBAT
+	
+	evos_attacks IronMoth
+	learnset 1, AIR_SLASH
+	learnset 1, EMBER
+	learnset 1, ACID
+	learnset 6, BUG_BITE
+	learnset 12, FIRE_SPIN
+	learnset 18, PIN_MISSILE
+	learnset 24, SLUDGE_BOMB
+	learnset 30, FLAMETHROWER
+	learnset 36, BUG_BUZZ
+	learnset 42, THUNDERBOLT
+	learnset 48, HURRICANE
+	learnset 54, HEALINGLIGHT
+	learnset 60, FIRE_BLAST
 
 	evos_attacks GrimerPlain
 	evo_data EVOLVE_LEVEL, 30, MUK, PLAIN_FORM
@@ -3803,39 +3926,39 @@ endc
 	learnset 51, MOONBLAST ; Synchronoise → Moonblast
 	learnset 55, DREAM_EATER
 
-	evos_attacks Ledyba
-	evo_data EVOLVE_LEVEL, 18, LEDIAN
-	learnset 1, TACKLE
-	learnset 5, SUPERSONIC
-	learnset 8, SWIFT
-	learnset 12, LIGHT_SCREEN
-	learnset 12, REFLECT
-	learnset 12, SAFEGUARD
-	learnset 15, MACH_PUNCH
-	learnset 19, BARRIER ; Silver Wind → event move
-	learnset 22, DIZZY_PUNCH ; Comet Punch → new move
-	learnset 26, BATON_PASS
-	learnset 29, AGILITY
-	learnset 33, BUG_BUZZ
-	learnset 36, AIR_SLASH
-	learnset 40, DOUBLE_EDGE
+	; evos_attacks Ledyba
+	; evo_data EVOLVE_LEVEL, 18, LEDIAN
+	; learnset 1, TACKLE
+	; learnset 5, SUPERSONIC
+	; learnset 8, SWIFT
+	; learnset 12, LIGHT_SCREEN
+	; learnset 12, REFLECT
+	; learnset 12, SAFEGUARD
+	; learnset 15, MACH_PUNCH
+	; learnset 19, BARRIER ; Silver Wind → event move
+	; learnset 22, DIZZY_PUNCH ; Comet Punch → new move
+	; learnset 26, BATON_PASS
+	; learnset 29, AGILITY
+	; learnset 33, BUG_BUZZ
+	; learnset 36, AIR_SLASH
+	; learnset 40, DOUBLE_EDGE
 
-	evos_attacks Ledian
-	learnset 1, SWORDS_DANCE ; evolution move
-	learnset 1, TACKLE
-	learnset 5, SUPERSONIC
-	learnset 8, SWIFT
-	learnset 12, LIGHT_SCREEN
-	learnset 12, REFLECT
-	learnset 12, SAFEGUARD
-	learnset 15, MACH_PUNCH
-	learnset 20, BARRIER ; Silver Wind → event move
-	learnset 24, DIZZY_PUNCH ; Comet Punch → new move
-	learnset 29, BATON_PASS
-	learnset 33, AGILITY
-	learnset 38, BUG_BUZZ
-	learnset 42, AIR_SLASH
-	learnset 47, DOUBLE_EDGE
+	; evos_attacks Ledian
+	; learnset 1, SWORDS_DANCE ; evolution move
+	; learnset 1, TACKLE
+	; learnset 5, SUPERSONIC
+	; learnset 8, SWIFT
+	; learnset 12, LIGHT_SCREEN
+	; learnset 12, REFLECT
+	; learnset 12, SAFEGUARD
+	; learnset 15, MACH_PUNCH
+	; learnset 20, BARRIER ; Silver Wind → event move
+	; learnset 24, DIZZY_PUNCH ; Comet Punch → new move
+	; learnset 29, BATON_PASS
+	; learnset 33, AGILITY
+	; learnset 38, BUG_BUZZ
+	; learnset 42, AIR_SLASH
+	; learnset 47, DOUBLE_EDGE
 
 	evos_attacks Spinarak
 	evo_data EVOLVE_LEVEL, 26, ARIADOS

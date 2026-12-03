@@ -69,8 +69,10 @@ MiniIconPointers:
 	mini_icon Persian
 	; mini_icon Psyduck
 	; mini_icon Golduck
-	mini_icon Feebas
-	mini_icon Milotic
+	; mini_icon Feebas
+	; mini_icon Milotic
+	mini_icon Dewpider
+	mini_icon Araquanid
 	mini_icon Mankey
 	mini_icon Primeape
 	mini_icon Growlithe
@@ -99,10 +101,16 @@ MiniIconPointers:
 	mini_icon Magnemite
 	mini_icon Magneton
 	mini_icon FarfetchD
-	mini_icon Doduo
-	mini_icon Dodrio
-	mini_icon Seel
-	mini_icon Dewgong
+	; mini_icon Doduo
+	; mini_icon Dodrio
+	mini_icon Snom
+	mini_icon Frosmoth
+	; mini_icon Seel
+	; mini_icon Dewgong
+	mini_icon Larvesta
+	mini_icon Volcarona
+	mini_icon SlitherWing
+	mini_icon IronMoth
 	mini_icon Grimer
 	mini_icon Muk
 	mini_icon Shellder
@@ -180,8 +188,8 @@ MiniIconPointers:
 	mini_icon Furret
 	mini_icon Hoothoot
 	mini_icon Noctowl
-	mini_icon Ledyba
-	mini_icon Ledian
+	; mini_icon Ledyba
+	; mini_icon Ledian
 	mini_icon Spinarak
 	mini_icon Ariados
 	mini_icon Crobat

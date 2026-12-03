@@ -13,7 +13,7 @@ CopycatsHouse2F_MapScriptHeader:
 
 	def_object_events
 	object_event  4,  3, SPRITE_COPYCAT, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, PAL_NPC_TEAL, OBJECTTYPE_SCRIPT, 0, CopycatScript, -1
-	object_event  6,  4, SPRITE_MON_ICON, SPRITEMOVEDATA_POKEMON, 0, DODRIO, -1, PAL_MON_BROWN, OBJECTTYPE_SCRIPT, NO_FORM, CopycatsDodrioScript, -1
+	; object_event  6,  4, SPRITE_MON_ICON, SPRITEMOVEDATA_POKEMON, 0, DODRIO, -1, PAL_MON_BROWN, OBJECTTYPE_SCRIPT, NO_FORM, CopycatsDodrioScript, -1
 	object_event  6,  1, SPRITE_MON_ICON, SPRITEMOVEDATA_STILL, 0, CLEFAIRY, -1, PAL_MON_PINK, OBJECTTYPE_SCRIPT, NO_FORM, CopycatsHouse2FDollScript, EVENT_COPYCATS_HOUSE_2F_DOLL
 	object_event  2,  1, SPRITE_MON_ICON, SPRITEMOVEDATA_STILL, 0, GENGAR, -1, PAL_MON_PURPLE, OBJECTTYPE_SCRIPT, NO_FORM, CopycatsHouse2FDollScript, -1
 	object_event  7,  1, SPRITE_MON_ICON, SPRITEMOVEDATA_STILL, 0, MURKROW, -1, PAL_MON_BLUE, OBJECTTYPE_SCRIPT, NO_FORM, CopycatsHouse2FDollScript, -1
@@ -357,23 +357,23 @@ endr
 	turn_head_down
 	step_end
 
-CopycatsDodrioScript:
-	opentext
-	writetext .Text1
-	cry DODRIO
-	promptbutton
-	jumpthisopenedtext
+; CopycatsDodrioScript:
+	; opentext
+	; writetext .Text1
+	; cry DODRIO
+	; promptbutton
+	; jumpthisopenedtext
 
-	text "Mirror, mirror on"
-	line "the wall, who's"
+	; text "Mirror, mirror on"
+	; line "the wall, who's"
 
-	para "the fairest one of"
-	line "all?"
-	done
+	; para "the fairest one of"
+	; line "all?"
+	; done
 
-.Text1:
-	text "Dodrio: Gii giii!"
-	done
+; .Text1:
+	; text "Dodrio: Gii giii!"
+	; done
 
 CopycatsHouse2FDollScript:
 	jumpthistext

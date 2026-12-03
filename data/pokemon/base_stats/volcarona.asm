@@ -4,7 +4,7 @@
 	db BUG, FIRE ; type
 	db 15 ; catch rate
 	db 248 ; base exp
-	db NO_ITEM, SILVERPOWER ; held items
+	db NO_ITEM, SILVERPOWDER ; held items
 	dn GENDER_F50, HATCH_SLOW ; gender ratio, step cycles to hatch
 
 	abilities_for VOLCARONA, FLAME_BODY, FLAME_BODY, SWARM

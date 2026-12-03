@@ -65,8 +65,10 @@ BitmasksPointers:
 	dw PersianPlainBitmasks
 	; dw PsyduckBitmasks
 	; dw GolduckBitmasks
-	dw FeebasBitmasks
-	dw MiloticBitmasks
+	; dw FeebasBitmasks
+	; dw MiloticBitmasks
+	dw DewpiderBitmasks
+	dw AraquanidBitmasks
 	dw MankeyBitmasks
 	dw PrimeapeBitmasks
 	dw GrowlithePlainBitmasks
@@ -95,10 +97,16 @@ BitmasksPointers:
 	dw MagnemiteBitmasks
 	dw MagnetonBitmasks
 	dw FarfetchDPlainBitmasks
-	dw DoduoBitmasks
-	dw DodrioBitmasks
-	dw SeelBitmasks
-	dw DewgongBitmasks
+	; dw DoduoBitmasks
+	; dw DodrioBitmasks
+	dw SnomBitmasks
+	dw FrosmothBitmasks
+	; dw SeelBitmasks
+	; dw DewgongBitmasks
+	dw LarvestaBitmasks
+	dw VolcaronaBitmasks
+	dw SlitherWingBitmasks
+	dw IronMothBitmasks
 	dw GrimerPlainBitmasks
 	dw MukPlainBitmasks
 	dw ShellderBitmasks
@@ -176,8 +184,8 @@ BitmasksPointers:
 	dw FurretBitmasks
 	dw HoothootBitmasks
 	dw NoctowlBitmasks
-	dw LedybaBitmasks
-	dw LedianBitmasks
+	; dw LedybaBitmasks
+	; dw LedianBitmasks
 	dw SpinarakBitmasks
 	dw AriadosBitmasks
 	dw CrobatBitmasks

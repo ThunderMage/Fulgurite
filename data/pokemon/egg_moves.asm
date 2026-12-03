@@ -281,12 +281,18 @@ MeowthGalarianEggSpeciesMoves:
 	; db PSYCHIC_M
 	; db $ff
 	
-FeebasEggSpeciesMoves:
-	dp FEEBAS, PLAIN_FORM
-	db CONFUSE_RAY
-	db DRAGONBREATH
-	db HAZE
-	db HYPNOSIS
+; FeebasEggSpeciesMoves:
+	; dp FEEBAS, PLAIN_FORM
+	; db CONFUSE_RAY
+	; db DRAGONBREATH
+	; db HAZE
+	; db HYPNOSIS
+	; db MIRROR_COAT
+	; db $ff
+
+DewpiderEggSpeciesMoves:
+	dp DEWPIDER, PLAIN_FORM
+	db AURORA_BEAM
 	db MIRROR_COAT
 	db $ff
 
@@ -458,24 +464,37 @@ FarfetchDPlainEggSpeciesMoves:
 	db ROOST
 	db $ff
 
-DoduoEggSpeciesMoves:
-	dp DODUO, PLAIN_FORM
-	db FEINT_ATTACK
+; DoduoEggSpeciesMoves:
+	; dp DODUO, PLAIN_FORM
+	; db FEINT_ATTACK
+	; db HAZE
+	; db SUPERSONIC
+	; db QUICK_ATTACK
+	; db BRAVE_BIRD
+	; db $ff
+	
+SnomEggSpeciesMoves:
+	dp SNOM, PLAIN_FORM
+	db MIRROR_COAT
 	db HAZE
-	db SUPERSONIC
-	db QUICK_ATTACK
-	db BRAVE_BIRD
 	db $ff
 
-SeelEggSpeciesMoves:
-	dp SEEL, PLAIN_FORM
-	db DISABLE
-	db LICK
-	db PECK
-	db PERISH_SONG
-	db ENCORE
-	db WATER_PULSE
-	db ICICLE_SPEAR
+; SeelEggSpeciesMoves:
+	; dp SEEL, PLAIN_FORM
+	; db DISABLE
+	; db LICK
+	; db PECK
+	; db PERISH_SONG
+	; db ENCORE
+	; db WATER_PULSE
+	; db ICICLE_SPEAR
+	; db $ff
+	
+LarvestaEggSpeciesMoves:
+	dp LARVESTA, PLAIN_FORM
+	db DEFENSE_CURL
+	db ABSORB
+	db THRASH
 	db $ff
 
 GrimerPlainEggSpeciesMoves:
@@ -778,16 +797,16 @@ HoothootEggSpeciesMoves:
 	db HURRICANE
 	db $ff
 
-LedybaEggSpeciesMoves:
-	dp LEDYBA, PLAIN_FORM
-	db DIZZY_PUNCH
-	db ENCORE
-	db PSYBEAM
-	db SCREECH
-	db LIGHT_SCREEN
-	db KNOCK_OFF
-	db DRAIN_PUNCH
-	db $ff
+; LedybaEggSpeciesMoves:
+	; dp LEDYBA, PLAIN_FORM
+	; db DIZZY_PUNCH
+	; db ENCORE
+	; db PSYBEAM
+	; db SCREECH
+	; db LIGHT_SCREEN
+	; db KNOCK_OFF
+	; db DRAIN_PUNCH
+	; db $ff
 
 SpinarakEggSpeciesMoves:
 	dp SPINARAK, PLAIN_FORM

@@ -69,8 +69,10 @@ PokemonPicPointers::
 	pics PersianPlain
 	; pics Psyduck
 	; pics Golduck
-	pics Feebas
-	pics Milotic
+	; pics Feebas
+	; pics Milotic
+	pics Dewpider
+	pics Araquanid
 	pics Mankey
 	pics Primeape
 	pics GrowlithePlain
@@ -99,10 +101,16 @@ PokemonPicPointers::
 	pics Magnemite
 	pics Magneton
 	pics FarfetchDPlain
-	pics Doduo
-	pics Dodrio
-	pics Seel
-	pics Dewgong
+	; pics Doduo
+	; pics Dodrio
+	pics Snom
+	pics Frosmoth
+	; pics Seel
+	; pics Dewgong
+	pics Larvesta
+	pics Volcarona
+	pics SlitherWing
+	pics IronMoth
 	pics GrimerPlain
 	pics MukPlain
 	pics Shellder
@@ -180,8 +188,8 @@ PokemonPicPointers::
 	pics Furret
 	pics Hoothoot
 	pics Noctowl
-	pics Ledyba
-	pics Ledian
+	; pics Ledyba
+	; pics Ledian
 	pics Spinarak
 	pics Ariados
 	pics Crobat

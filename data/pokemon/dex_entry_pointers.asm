@@ -66,8 +66,10 @@ PokedexDataPointerTable:
 	dba PersianPlainPokedexEntry
 	; dba PsyduckPokedexEntry
 	; dba GolduckPokedexEntry
-	dba FeebasPokedexEntry
-	dba MiloticPokedexEntry
+	; dba FeebasPokedexEntry
+	; dba MiloticPokedexEntry
+	dba DewpiderPokedexEntry
+	dba AraquanidPokedexEntry
 	dba MankeyPokedexEntry
 	dba PrimeapePokedexEntry
 	dba GrowlithePokedexEntry
@@ -96,10 +98,16 @@ PokedexDataPointerTable:
 	dba MagnemitePokedexEntry
 	dba MagnetonPokedexEntry
 	dba FarfetchDPlainPokedexEntry
-	dba DoduoPokedexEntry
-	dba DodrioPokedexEntry
-	dba SeelPokedexEntry
-	dba DewgongPokedexEntry
+	; dba DoduoPokedexEntry
+	; dba DodrioPokedexEntry
+	dba SnomPokedexEntry
+	dba FrosmothPokedexEntry
+	; dba SeelPokedexEntry
+	; dba DewgongPokedexEntry
+	dba LarvestaPokedexEntry
+	dba VolcaronaPokedexEntry
+	dba SlitherWingPokedexEntry
+	dba IronMothPokedexEntry
 	dba GrimerPlainPokedexEntry
 	dba MukPlainPokedexEntry
 	dba ShellderPokedexEntry
@@ -177,8 +185,8 @@ PokedexDataPointerTable:
 	dba FurretPokedexEntry
 	dba HoothootPokedexEntry
 	dba NoctowlPokedexEntry
-	dba LedybaPokedexEntry
-	dba LedianPokedexEntry
+	; dba LedybaPokedexEntry
+	; dba LedianPokedexEntry
 	dba SpinarakPokedexEntry
 	dba AriadosPokedexEntry
 	dba CrobatPokedexEntry
