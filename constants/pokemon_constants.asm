@@ -119,6 +119,7 @@
 	const SLOWBRO    ; 50
 	const MAGNEMITE  ; 51
 	const MAGNETON   ; 52
+	const SANDYSHOCKS
 	const FARFETCH_D ; 53
 	; const DODUO      ; 54 ;
 	; const DODRIO     ; 55 ; 2
@@ -140,6 +141,8 @@
 	const ONIX       ; 5f
 	const DROWZEE    ; 60 ;
 	const HYPNO      ; 61 ; 2
+	; const POIPOLE
+	; const NAGANADEL
 	const KRABBY     ; 62
 	const KINGLER    ; 63
 	const VOLTORB    ; 64
@@ -150,18 +153,21 @@
 	const MAROWAK    ; 69
 	const HITMONLEE  ; 6a
 	const HITMONCHAN ; 6b
-	const LICKITUNG  ; 6c ; 1
+	; const LICKITUNG  ; 6c ; 1
 	const KOFFING    ; 6d
 	const WEEZING    ; 6e
 	const RHYHORN    ; 6f
 	const RHYDON     ; 70
 	const CHANSEY    ; 71
 	const TANGELA    ; 72
-	const KANGASKHAN ; 73 ; 1
+	; const KANGASKHAN ; 73 ; 1
 	const HORSEA     ; 74
 	const SEADRA     ; 75
-	const GOLDEEN    ; 76 ;
-	const SEAKING    ; 77 ; 2
+	; const GOLDEEN    ; 76 ;
+	; const SEAKING    ; 77 ; 2
+	const MAKUHITA
+	const HARIYAMA
+	const IRONHANDS
 	const STARYU     ; 78
 	const STARMIE    ; 79
 	const MR__MIME   ; 7a 
@@ -270,7 +276,8 @@
 	const REMORAID   ; df
 	const OCTILLERY  ; e0
 	const DELIBIRD   ; e1
-	const MANTINE    ; e2 ; 
+	; const MANTINE    ; e2 ; 
+	const FLUTTERMANE
 	const SKARMORY   ; e3
 	const HOUNDOUR   ; e4
 	const HOUNDOOM   ; e5
@@ -307,10 +314,12 @@
 	const MIME_JR_   ; 104 
 	const HAPPINY    ; 105
 	const MUNCHLAX   ; 106
-	const MANTYKE    ; 107 ; 
+	; const MANTYKE    ; 107 ; 
+	const SPIRITOMB
 	const WEAVILE    ; 108
 	const MAGNEZONE  ; 109
-	const LICKILICKY ; 10a
+	; const LICKILICKY ; 10a
+	const MIMIKYU
 	const RHYPERIOR  ; 10b
 	const TANGROWTH  ; 10c
 	const ELECTIVIRE ; 10d
@@ -336,6 +345,18 @@
 	const FARIGIRAF  ; 121
 	const CLODSIRE   ; 122
 	const ANNIHILAPE ; 123
+	const ROTOM      ; 
+	const TYNAMO	 ; 
+	const EELEKTRIK  ; 
+	const EELEKTROSS ; 
+	const XURKITREE  ;
+	; const DREEPY     ; 
+	; const DRAKLOAK   ; 
+	; const DRAGAPULT  ; 
+	; const CYCLIZAR   ; 
+	; const KORAIDON   ; 
+	; const MIRAIDON   ; 
+	; const ARCEUS     ; 
 DEF NUM_SPECIES EQU const_value - 1 ; 123
 DEF NUM_POKEMON EQU NUM_SPECIES - (2 * HIGH(NUM_SPECIES)) ; 121
 

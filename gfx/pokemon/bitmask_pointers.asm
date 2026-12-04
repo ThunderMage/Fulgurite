@@ -96,6 +96,7 @@ BitmasksPointers:
 	dw SlowbroPlainBitmasks
 	dw MagnemiteBitmasks
 	dw MagnetonBitmasks
+	dw SandyShocksBitmasks
 	dw FarfetchDPlainBitmasks
 	; dw DoduoBitmasks
 	; dw DodrioBitmasks
@@ -127,18 +128,21 @@ BitmasksPointers:
 	dw MarowakPlainBitmasks
 	dw HitmonleeBitmasks
 	dw HitmonchanBitmasks
-	dw LickitungBitmasks
+	; dw LickitungBitmasks
 	dw KoffingBitmasks
 	dw WeezingPlainBitmasks
 	dw RhyhornBitmasks
 	dw RhydonBitmasks
 	dw ChanseyBitmasks
 	dw TangelaBitmasks
-	dw KangaskhanBitmasks
+	; dw KangaskhanBitmasks
 	dw HorseaBitmasks
 	dw SeadraBitmasks
-	dw GoldeenBitmasks
-	dw SeakingBitmasks
+	; dw GoldeenBitmasks
+	; dw SeakingBitmasks
+	dw MakuhitaBitmasks
+	dw HariyamaBitmasks
+	dw IronHandsBitmasks
 	dw StaryuBitmasks
 	dw StarmieBitmasks
 	dw MrMimePlainBitmasks
@@ -247,7 +251,8 @@ BitmasksPointers:
 	dw RemoraidBitmasks
 	dw OctilleryBitmasks
 	dw DelibirdBitmasks
-	dw MantineBitmasks
+	; dw MantineBitmasks
+	dw FlutterManeBitmasks
 	dw SkarmoryBitmasks
 	dw HoundourBitmasks
 	dw HoundoomBitmasks
@@ -284,10 +289,12 @@ BitmasksPointers:
 	dw MimeJrBitmasks
 	dw HappinyBitmasks
 	dw MunchlaxBitmasks
-	dw MantykeBitmasks
+	; dw MantykeBitmasks
+	dw SpiritombBitmasks
 	dw WeavileBitmasks
 	dw MagnezoneBitmasks
-	dw LickilickyBitmasks
+	; dw LickilickyBitmasks
+	dw MimikyuBitmasks
 	dw RhyperiorBitmasks
 	dw TangrowthBitmasks
 	dw ElectivireBitmasks
@@ -313,6 +320,18 @@ BitmasksPointers:
 	dw FarigirafBitmasks
 	dw ClodsireBitmasks
 	dw AnnihilapeBitmasks
+	dw RotomBitmasks
+	dw TynamoBitmasks
+	dw EelektrikBitmasks
+	dw EelektrossBitmasks
+	dw XurkitreeBitmasks
+	; dw DreepyBitmasks
+	; dw DrakloakBitmasks
+	; dw DragapultBitmasks
+	; dw CyclizarBitmasks
+	; dw KoraidonBitmasks
+	; dw MiraidonBitmasks
+	; dw ArceusBitmasks
 	assert_table_length NUM_SPECIES
 
 	dw UnownBBitmasks

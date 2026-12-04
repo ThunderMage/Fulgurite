@@ -100,6 +100,7 @@ MiniIconPointers:
 	mini_icon Slowbro
 	mini_icon Magnemite
 	mini_icon Magneton
+	mini_icon SandyShocks
 	mini_icon FarfetchD
 	; mini_icon Doduo
 	; mini_icon Dodrio
@@ -131,18 +132,21 @@ MiniIconPointers:
 	mini_icon Marowak
 	mini_icon Hitmonlee
 	mini_icon Hitmonchan
-	mini_icon Lickitung
+	; mini_icon Lickitung
 	mini_icon Koffing
 	mini_icon Weezing
 	mini_icon Rhyhorn
 	mini_icon Rhydon
 	mini_icon Chansey
 	mini_icon Tangela
-	mini_icon Kangaskhan
+	; mini_icon Kangaskhan
 	mini_icon Horsea
 	mini_icon Seadra
-	mini_icon Goldeen
-	mini_icon Seaking
+	; mini_icon Goldeen
+	; mini_icon Seaking
+	mini_icon Makuhita
+	mini_icon Hariyama
+	mini_icon IronHands
 	mini_icon Staryu
 	mini_icon Starmie
 	mini_icon MrMime
@@ -251,7 +255,8 @@ MiniIconPointers:
 	mini_icon Remoraid
 	mini_icon Octillery
 	mini_icon Delibird
-	mini_icon Mantine
+	; mini_icon Mantine
+	mini_icon FlutterMane
 	mini_icon Skarmory
 	mini_icon Houndour
 	mini_icon Houndoom
@@ -288,10 +293,12 @@ MiniIconPointers:
 	mini_icon MimeJr
 	mini_icon Happiny
 	mini_icon Munchlax
-	mini_icon Mantyke
+	; mini_icon Mantyke
+	mini_icon Spiritomb
 	mini_icon Weavile
 	mini_icon Magnezone
-	mini_icon Lickilicky
+	; mini_icon Lickilicky
+	mini_icon Mimikyu
 	mini_icon Rhyperior
 	mini_icon Tangrowth
 	mini_icon Electivire
@@ -317,6 +324,18 @@ MiniIconPointers:
 	mini_icon Farigiraf
 	mini_icon Clodsire
 	mini_icon Annihilape
+	mini_icon Rotom
+	mini_icon Tynamo
+	mini_icon Eelektrik
+	mini_icon Eelektross
+	mini_icon Xurkitree
+	; mini_icon Dreepy
+	; mini_icon Drakloak
+	; mini_icon Dragapult
+	; mini_icon Cyclizar
+	; mini_icon Koraidon
+	; mini_icon Miraidon
+	; mini_icon Arceus
 	assert_table_length NUM_SPECIES
 
 	mini_icon UnownB

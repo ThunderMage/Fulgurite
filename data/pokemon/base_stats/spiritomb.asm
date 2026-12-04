@@ -1,4 +1,4 @@
-	bst 570,  85, 117, 108, 117, 108,  35
+	bst 600,  95, 120, 110, 120, 110,  45
 	;   bst   hp  atk  def  sat  sdf  spe
 
 	db GHOST, DARK ; type
@@ -7,11 +7,7 @@
 	db NO_ITEM, SPELL_TAG ; held items
 	dn GENDER_UNKNOWN, HATCH_UNKNOWN ; gender ratio, step cycles to hatch
 
-if DEF(FAITHFUL)
 	abilities_for SPIRITOMB, PRESSURE, PRESSURE, INFILTRATOR
-else
-	abilities_for SPIRITOMB, PRESSURE, PRESSURE, INFILTRATOR
-endc
 	db GROWTH_MEDIUM_SLOW ; growth rate
 	dn EGG_NONE, EGG_NONE ; egg groups
 

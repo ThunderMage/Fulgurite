@@ -23,6 +23,7 @@ CursolaFootprint:: INCBIN "gfx/footprints/corsola_cursola.1bpp.lzp"
 BlankFootprint::
 AraquanidFootprint::
 ArbokFootprint::
+; ArceusFootprint::
 ArmarougeFootprint::
 BellossomFootprint::
 CeruledgeFootprint::
@@ -31,36 +32,46 @@ ChinchouFootprint::
 CloysterFootprint::
 CradilyFootprint::
 CrobatFootprint::
+; CyclizarFootprint::
 ; DewgongFootprint::
 DewpiderFootprint::
 DiglettFootprint::
 DittoFootprint::
+; DragapultFootprint::
 DragonairFootprint::
+; DrakloakFootprint::
 DratiniFootprint::
+; DreepyFootprint::
 DudunsparceFootprint::
 DugtrioFootprint::
 DunsparceFootprint::
 DuosionFootprint::
+EelektrikFootprint::
+EelektrossFootprint::
 EkansFootprint::
 ElectrodeFootprint::
 ExeggcuteFootprint::
 ; FeebasFootprint::
+FlutterManeFootprint::
 ForretressFootprint::
 FrosmothFootprint::
 GalvantulaFootprint:: 
 GastlyFootprint::
 GeodudeFootprint::
-GoldeenFootprint::
+; GoldeenFootprint::
 GrimerFootprint::
 GyaradosFootprint::
+HariyamaFootprint::
 HaunterFootprint::
 HorseaFootprint::
+IronHandsFootprint::
 IronMothFootprint::
 JoltikFootprint:: 
 JynxFootprint::
 KakunaFootprint::
 KingdraFootprint::
 KoffingFootprint::
+; KoraidonFootprint::
 LanturnFootprint::
 LaprasFootprint::
 LarvestaFootprint::
@@ -68,10 +79,13 @@ LileepFootprint::
 MagcargoFootprint::
 MagikarpFootprint::
 MagnezoneFootprint::
-MantineFootprint::
-MantykeFootprint::
+MakuhitaFootprint::
+; MantineFootprint::
+; MantykeFootprint::
 ; MetapodFootprint::
 ; MiloticFootprint::
+MimikyuFootprint::
+; MiraidonFootprint::
 MisdreavusFootprint::
 MismagiusFootprint::
 MukFootprint::
@@ -83,16 +97,20 @@ PupitarFootprint::
 QwilfishFootprint::
 RemoraidFootprint::
 ReuniclusFootprint::
+RotomFootprint::
+SandyShocksFootprint::
 SeadraFootprint::
-SeakingFootprint::
+; SeakingFootprint::
 ; SeelFootprint::
 ShellderFootprint::
 SlitherWingFootprint::
 SlugmaFootprint::
 SnomFootprint::
 SolosisFootprint::
+SpiritombFootprint::
 SteelixFootprint::
 ; SunkernFootprint::
+TynamoFootprint::
 TentacoolFootprint::
 TentacruelFootprint::
 TrevenantFootprint::
@@ -102,6 +120,7 @@ VolcaronaFootprint::
 VoltorbFootprint::
 WeepinbellFootprint::
 WeezingFootprint::
+XurkitreeFootprint::
 ZubatFootprint:: INCBIN "gfx/footprints/blank.1bpp.lzp"
 
 BulbasaurFootprint:: INCBIN "gfx/footprints/bulbasaur.1bpp.lzp"
@@ -182,12 +201,12 @@ CuboneFootprint:: INCBIN "gfx/footprints/cubone.1bpp.lzp"
 MarowakFootprint:: INCBIN "gfx/footprints/marowak.1bpp.lzp"
 HitmonleeFootprint:: INCBIN "gfx/footprints/hitmonlee.1bpp.lzp"
 HitmonchanFootprint:: INCBIN "gfx/footprints/hitmonchan.1bpp.lzp"
-LickitungFootprint:: INCBIN "gfx/footprints/lickitung.1bpp.lzp"
+; LickitungFootprint:: INCBIN "gfx/footprints/lickitung.1bpp.lzp"
 RhyhornFootprint:: INCBIN "gfx/footprints/rhyhorn.1bpp.lzp"
 RhydonFootprint:: INCBIN "gfx/footprints/rhydon.1bpp.lzp"
 ChanseyFootprint:: INCBIN "gfx/footprints/chansey.1bpp.lzp"
 TangelaFootprint:: INCBIN "gfx/footprints/tangela.1bpp.lzp"
-KangaskhanFootprint:: INCBIN "gfx/footprints/kangaskhan.1bpp.lzp"
+; KangaskhanFootprint:: INCBIN "gfx/footprints/kangaskhan.1bpp.lzp"
 MrMimeFootprint:: INCBIN "gfx/footprints/mr__mime.1bpp.lzp"
 ScytherFootprint:: INCBIN "gfx/footprints/scyther.1bpp.lzp"
 ElectabuzzFootprint:: INCBIN "gfx/footprints/electabuzz.1bpp.lzp"
@@ -299,7 +318,7 @@ MimeJrFootprint:: INCBIN "gfx/footprints/mime_jr_.1bpp.lzp"
 HappinyFootprint:: INCBIN "gfx/footprints/happiny.1bpp.lzp"
 MunchlaxFootprint:: INCBIN "gfx/footprints/munchlax.1bpp.lzp"
 WeavileFootprint:: INCBIN "gfx/footprints/weavile.1bpp.lzp"
-LickilickyFootprint:: INCBIN "gfx/footprints/lickilicky.1bpp.lzp"
+; LickilickyFootprint:: INCBIN "gfx/footprints/lickilicky.1bpp.lzp"
 RhyperiorFootprint:: INCBIN "gfx/footprints/rhyperior.1bpp.lzp"
 TangrowthFootprint:: INCBIN "gfx/footprints/tangrowth.1bpp.lzp"
 ElectivireFootprint:: INCBIN "gfx/footprints/electivire.1bpp.lzp"

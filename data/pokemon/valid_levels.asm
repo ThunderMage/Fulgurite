@@ -90,7 +90,8 @@ ValidPokemonLevels: ; for Wonder Trade
 	db   1,  36 ; Slowpoke
 	db  37, 100 ; Slowbro
 	db   1,  29 ; Magnemite
-	db  30,  49 ; Magneton
+	db  30, 100 ; Magneton
+	db  30, 100 ; Sandy Shocks
 	db   1,  20 ; Farfetch'd
 	; db   1,  30 ; Doduo
 	; db  31, 100 ; Dodrio
@@ -122,18 +123,21 @@ ValidPokemonLevels: ; for Wonder Trade
 	db  28, 100 ; Marowak
 	db  20, 100 ; Hitmonlee
 	db  20, 100 ; Hitmonchan
-	db  10, 100 ; Lickitung
+	; db  10, 100 ; Lickitung
 	db   1,  34 ; Koffing
 	db  35, 100 ; Weezing
 	db   1,  41 ; Rhyhorn
 	db  42,  54 ; Rhydon
 	db  20, 100 ; Chansey
 	db   1,  38 ; Tangela
-	db  20, 100 ; Kangaskhan
+	; db  20, 100 ; Kangaskhan
 	db   1,  31 ; Horsea
 	db  32,  54 ; Seadra
-	db   1,  32 ; Goldeen
-	db  33, 100 ; Seaking
+	; db   1,  32 ; Goldeen
+	; db  33, 100 ; Seaking
+	db   1,  23 ; Makuhita
+	db  24, 100 ; Hariyama
+	db  24, 100 ; Iron Hands
 	db   1,  32 ; Staryu
 	db  33, 100 ; Starmie
 	db  20, 100 ; Mr. Mime
@@ -246,7 +250,8 @@ endc
 	db   1,  24 ; Remoraid
 	db  25, 100 ; Octillery
 	db   1, 100 ; Delibird
-	db   1, 100 ; Mantine
+	; db   1, 100 ; Mantine
+	db   1, 100 ; Flutter Mane
 	db  10, 100 ; Skarmory
 	db   1,  23 ; Houndour
 	db  24, 100 ; Houndoom
@@ -283,10 +288,12 @@ endc
 	db   1,  19 ; Mime Jr.
 	db   1,  19 ; Happiny
 	db   1,  19 ; Munchlax
-	db   1,  19 ; Mantyke
+	; db   1,  19 ; Mantyke
+	db   1, 100 ; Spiritomb
 	db  40, 100 ; Weavile
-	db  50, 100 ; Magnezone
-	db  35, 100 ; Lickilicky
+	db  30, 100 ; Magnezone
+	; db  35, 100 ; Lickilicky
+	db   1, 100 ; Mimikyu
 	db  55, 100 ; Rhyperior
 	db  39, 100 ; Tangrowth
 	db  47, 100 ; Electivire
@@ -312,4 +319,16 @@ endc
 	db  32, 100 ; Farigiraf
 	db  20, 100 ; Clodsire
 	db  56, 100 ; Annihilape
+	db   1, 100 ; Rotom
+	db   1,  19 ; Tynamo
+	db  20,  44 ; Eelektrik
+	db  45, 100 ; Eelektross
+	db  40, 100 ; Xurkitree
+	; db   1,  29 ; Dreepy
+	; db  30,  49 ; Drakloak
+	; db  50, 100 ; Dragapult
+	; db  40, 100 ; Cyclizar
+	; db  40, 100 ; Koraidon
+	; db  40, 100 ; Miraidon
+	; db  80, 100 ; Arceus
 	assert_table_length NUM_SPECIES

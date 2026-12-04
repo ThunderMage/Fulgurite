@@ -12,6 +12,7 @@ AlphabeticalPokedexOrder:
 	dp ARAQUANID
 	dp ARBOK
 	dp ARCANINE
+	; dp ARCEUS
 	dp ARIADOS
 	dp ARMAROUGE
 	dp ARTICUNO
@@ -47,6 +48,7 @@ AlphabeticalPokedexOrder:
 	dp CROCONAW
 	dp CUBONE
 	dp CURSOLA
+	; dp CYCLIZAR
 	dp CYNDAQUIL
 	dp DELIBIRD
 	; dp DEWGONG
@@ -56,14 +58,19 @@ AlphabeticalPokedexOrder:
 	; dp DODRIO
 	; dp DODUO
 	dp DONPHAN
+	; dp DRAGAPULT
 	dp DRAGONAIR
 	dp DRAGONITE
+	; dp DRAKLOAK
 	dp DRATINI
+	; dp DREEPY
 	dp DROWZEE
 	dp DUDUNSPARCE
 	dp DUGTRIO
 	dp DUNSPARCE
 	dp DUOSION
+	dp EELEKTRIK
+	dp EELEKTROSS
 	dp EEVEE
 	dp EKANS
 	dp ELECTABUZZ
@@ -81,6 +88,7 @@ AlphabeticalPokedexOrder:
 	dp FERALIGATR
 	dp FLAAFFY
 	dp FLAREON
+	dp FLUTTERMANE
 	dp FORRETRESS
 	dp FROSMOTH
 	dp FURRET
@@ -94,7 +102,7 @@ AlphabeticalPokedexOrder:
 	dp GLISCOR
 	dp GLOOM
 	dp GOLBAT
-	dp GOLDEEN
+	; dp GOLDEEN
 	; dp GOLDUCK
 	dp GOLEM
 	dp GRANBULL
@@ -103,6 +111,7 @@ AlphabeticalPokedexOrder:
 	dp GROWLITHE
 	dp GYARADOS
 	dp HAPPINY
+	dp HARIYAMA
 	dp HAUNTER
 	dp HERACROSS
 	dp HITMONCHAN
@@ -117,6 +126,7 @@ AlphabeticalPokedexOrder:
 	dp HOUNDOUR
 	dp HYPNO
 	dp IGGLYBUFF
+	dp IRONHANDS
 	dp IRONMOTH
 	dp IVYSAUR
 	dp JIGGLYPUFF
@@ -128,11 +138,12 @@ AlphabeticalPokedexOrder:
 	dp KABUTOPS
 	dp KADABRA
 	dp KAKUNA
-	dp KANGASKHAN
+	; dp KANGASKHAN
 	dp KINGDRA
 	dp KINGLER
 	dp KLEAVOR
 	dp KOFFING
+	; dp KORAIDON
 	dp KRABBY
 	dp LANTURN
 	dp LAPRAS
@@ -141,8 +152,8 @@ AlphabeticalPokedexOrder:
 	dp LEAFEON
 	; dp LEDIAN
 	; dp LEDYBA
-	dp LICKILICKY
-	dp LICKITUNG
+	; dp LICKILICKY
+	; dp LICKITUNG
 	dp LILEEP
 	dp LUGIA
 	dp MACHAMP
@@ -156,10 +167,11 @@ AlphabeticalPokedexOrder:
 	dp MAGNEMITE
 	dp MAGNETON
 	dp MAGNEZONE
+	dp MAKUHITA
 	dp MAMOSWINE
 	dp MANKEY
-	dp MANTINE
-	dp MANTYKE
+	; dp MANTINE
+	; dp MANTYKE
 	dp MAREEP
 	dp MARILL
 	dp MAROWAK
@@ -171,6 +183,8 @@ AlphabeticalPokedexOrder:
 	; dp MILOTIC
 	dp MILTANK
 	dp MIME_JR_
+	dp MIMIKYU
+	; dp MIRAIDON
 	dp MISDREAVUS
 	dp MISMAGIUS
 	dp MOLTRES
@@ -232,12 +246,14 @@ AlphabeticalPokedexOrder:
 	dp RHYDON
 	dp RHYHORN
 	dp RHYPERIOR
+	dp ROTOM
 	dp SANDSHREW
 	dp SANDSLASH
+	dp SANDYSHOCKS
 	dp SCIZOR
 	dp SCYTHER
 	dp SEADRA
-	dp SEAKING
+	; dp SEAKING
 	; dp SEEL
 	dp SENTRET
 	dp SHELLDER
@@ -260,6 +276,7 @@ AlphabeticalPokedexOrder:
 	dp SOLOSIS
 	; dp SPEAROW
 	dp SPINARAK
+	dp SPIRITOMB
 	dp SQUIRTLE
 	dp STANTLER
 	dp STARMIE
@@ -283,6 +300,7 @@ AlphabeticalPokedexOrder:
 	dp TOTODILE
 	dp TREVENANT
 	dp TYPHLOSION
+	dp TYNAMO
 	dp TYRANITAR
 	dp TYROGUE
 	dp UMBREON
@@ -309,6 +327,7 @@ AlphabeticalPokedexOrder:
 	dp WYNAUT
 	dp WYRDEER
 	dp XATU
+	dp XURKITREE
 	dp YANMA
 	dp YANMEGA
 	dp ZAPDOS

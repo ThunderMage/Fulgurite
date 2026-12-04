@@ -1271,15 +1271,15 @@ HitmonchanPokedexEntry::
 	next "just before making"
 	next "contact.@"
 
-SECTION "LickitungPokedexEntry", ROMX
-LickitungPokedexEntry::
-	db "Licking@"
-	db   "Its tongue has"
-	next "well-developed"
-	next "nerves that run to"
-	page "the very tip, so"
-	next "it can be deftly"
-	next "manipulated.@"
+; SECTION "LickitungPokedexEntry", ROMX
+; LickitungPokedexEntry::
+	; db "Licking@"
+	; db   "Its tongue has"
+	; next "well-developed"
+	; next "nerves that run to"
+	; page "the very tip, so"
+	; next "it can be deftly"
+	; next "manipulated.@"
 
 SECTION "KoffingPokedexEntry", ROMX
 KoffingPokedexEntry::
@@ -1341,15 +1341,25 @@ TangelaPokedexEntry::
 	next "order to annoy its"
 	next "opponent.@"
 
-SECTION "KangaskhanPokedexEntry", ROMX
-KangaskhanPokedexEntry::
-	db "Parent@"
-	db   "To avoid"
-	next "crushing the"
-	next "baby it carries in"
-	page "its pouch, it"
-	next "always sleeps"
-	next "standing up.@"
+; SECTION "KangaskhanPokedexEntry", ROMX
+; KangaskhanPokedexEntry::
+	; db "Parent@"
+	; db   "To avoid"
+	; next "crushing the"
+	; next "baby it carries in"
+	; page "its pouch, it"
+	; next "always sleeps"
+	; next "standing up.@"
+	
+SECTION "SandyShocksPokedexEntry", ROMX
+SandyShocksPokedexEntry::
+	db "Paradox@"
+	db	 "It resembles a"
+	next "Magneton that"
+	next "lived for 10,000"
+	page "years according to"
+	next "a paranormal"
+	next "magazine.@"
 
 SECTION "HorseaPokedexEntry", ROMX
 HorseaPokedexEntry::
@@ -1371,25 +1381,55 @@ SeadraPokedexEntry::
 	next "spikes to fend off"
 	next "the intruder.@"
 
-SECTION "GoldeenPokedexEntry", ROMX
-GoldeenPokedexEntry::
-	db "Goldfish@"
-	db   "During spawning"
-	next "season, they swim"
-	next "gracefully in the"
-	page "water, searching"
-	next "for their perfect"
-	next "mate.@"
+; SECTION "GoldeenPokedexEntry", ROMX
+; GoldeenPokedexEntry::
+	; db "Goldfish@"
+	; db   "During spawning"
+	; next "season, they swim"
+	; next "gracefully in the"
+	; page "water, searching"
+	; next "for their perfect"
+	; next "mate.@"
 
-SECTION "SeakingPokedexEntry", ROMX
-SeakingPokedexEntry::
-	db "Goldfish@"
-	db   "When autumn comes,"
-	next "the males patrol"
-	next "the area around"
-	page "their nests in"
-	next "order to protect"
-	next "their offspring.@"
+; SECTION "SeakingPokedexEntry", ROMX
+; SeakingPokedexEntry::
+	; db "Goldfish@"
+	; db   "When autumn comes,"
+	; next "the males patrol"
+	; next "the area around"
+	; page "their nests in"
+	; next "order to protect"
+	; next "their offspring.@"
+
+SECTION "MakuhitaPokedexEntry", ROMX
+MakuhitaPokedexEntry::
+	db "Guts@"
+	db   "It grows stronger"
+	next "by enduring harsh"
+	next "training. Its"
+	page "dauntless spirit"
+	next "allows it to with-"
+	next "stand attacks.@"
+	
+SECTION "HariyamaPokedexEntry", ROMX
+HariyamaPokedexEntry::
+	db "Arm Thrust@"
+	db   "It stomps on the"
+	next "ground to build"
+	next "power. Its punches"
+	page "can launch trucks"
+	next "and snap telephone"
+	next "poles.@"
+	
+SECTION "IronHandsPokedexEntry", ROMX
+IronHandsPokedexEntry::
+	db "Paradox@"
+	db   "It is similar to"
+	next "a cynernetically"
+	next "modified sumo"
+	page "wrestler from a"
+	next "paranormal"
+	next "magazine.@"
 
 SECTION "StaryuPokedexEntry", ROMX
 StaryuPokedexEntry::
@@ -2470,15 +2510,25 @@ DelibirdPokedexEntry::
 	next "throws its food at"
 	next "the opponent.@"
 
-SECTION "MantinePokedexEntry", ROMX
-MantinePokedexEntry::
-	db "Kite@"
-	db   "It swims along"
-	next "freely, eating"
-	next "things that swim"
-	page "into its mouth."
-	next "Its whole body is"
-	next "very coarse.@"
+; SECTION "MantinePokedexEntry", ROMX
+; MantinePokedexEntry::
+	; db "Kite@"
+	; db   "It swims along"
+	; next "freely, eating"
+	; next "things that swim"
+	; page "into its mouth."
+	; next "Its whole body is"
+	; next "very coarse.@"
+	
+SECTION "SpiritombPokedexEntry", ROMX
+SpiritombPokedexEntry::
+	db "Forbidden@"
+	db   "A pokemon formed"
+	next "from 108 spirits,"
+	next "it was sealed away"
+	page "due to misdeeds it"
+	next "committed"
+	next "centuries ago.@"
 
 SECTION "SkarmoryPokedexEntry", ROMX
 SkarmoryPokedexEntry::
@@ -2820,15 +2870,25 @@ MunchlaxPokedexEntry::
 	next "hidden under its"
 	next "fur.@"
 
-SECTION "MantykePokedexEntry", ROMX
-MantykePokedexEntry::
-	db "Kite@"
-	db   "People organize"
-	next "tours to see this"
-	next "#mon frolic and"
-	page "skim the tops of"
-	next "the waves with"
-	next "Remoraid.@"
+; SECTION "MantykePokedexEntry", ROMX
+; MantykePokedexEntry::
+	; db "Kite@"
+	; db   "People organize"
+	; next "tours to see this"
+	; next "#mon frolic and"
+	; page "skim the tops of"
+	; next "the waves with"
+	; next "Remoraid.@"
+	
+SECTION "FlutterManePokedexEntry", ROMX
+FlutterManePokedexEntry::
+	db "Paradox@"
+	db   "It has similar"
+	next "features to a"
+	next "ghostly pterosaur"
+	page "that was covered"
+	next "in a paranormal"
+	next "magazine.@"
 
 SECTION "WeavilePokedexEntry", ROMX
 WeavilePokedexEntry::
@@ -2850,15 +2910,25 @@ MagnezonePokedexEntry::
 	next "units generate"
 	next "magnetism.@"
 
-SECTION "LickilickyPokedexEntry", ROMX
-LickilickyPokedexEntry::
-	db "Licking@"
-	db   "The long tongue is"
-	next "always soggy with"
-	next "slobber. The"
-	page "saliva contains a"
-	next "solvent that"
-	next "causes numbness.@"
+; SECTION "LickilickyPokedexEntry", ROMX
+; LickilickyPokedexEntry::
+	; db "Licking@"
+	; db   "The long tongue is"
+	; next "always soggy with"
+	; next "slobber. The"
+	; page "saliva contains a"
+	; next "solvent that"
+	; next "causes numbness.@"
+	
+SECTION "MimikyuPokedexEntry", ROMX
+MimikyuPokedexEntry::
+	db "Disguise@"
+	db   "Its real appear-"
+	next "ance is unknown."
+	next "Any attempts to"
+	page "look inside always"
+	next "end in tragedy for"
+	next "the inquirer.@"
 
 SECTION "RhyperiorPokedexEntry", ROMX
 RhyperiorPokedexEntry::
@@ -3560,3 +3630,122 @@ UrsalunaBloodmoonPokedexEntry::
 	page "itself with mud"
 	next "that is as hard as"
 	next "iron.@"
+	
+SECTION "RotomPokedexEntry", ROMX
+RotomPokedexEntry::
+	db "Plasma@"
+	db   "Its body is com-"
+	next "posed of plasma."
+	next "It is known to"
+	page "infiltrate devices"
+	next "and surprise"
+	next "others.@"
+
+SECTION "TynamoPokedexEntry", ROMX
+TynamoPokedexEntry::
+	db "EleFish@"
+	db   "While one doesn't"
+	next "have much power, a"
+	next "chain of many"
+	page "Tynamo can be as"
+	next "powerful as"
+	next "lightning.@"
+
+SECTION "EelektrikPokedexEntry", ROMX
+EelektrikPokedexEntry::
+	db "EleFish@"
+	db   "They coil around"
+	next "foes and shock"
+	next "them with elect-"
+	page "rical organs that"
+	next "seem to only be"
+	next "circular patterns.@"
+
+SECTION "EelektrossPokedexEntry", ROMX
+EelektrossPokedexEntry::
+	db "EleFish@"
+	db   "They crawl out of"
+	next "the water using"
+	next "their arms. They"
+	page "will attack prey"
+	next "on shore and drag"
+	next "it into the water.@"
+
+SECTION "XurkitreePokedexEntry", ROMX
+XurkitreePokedexEntry::
+	db "Glowing"
+	db   "Some of these"
+	next "Ultra Beasts"
+	next "stand unmoving,"
+	page "like trees, with"
+	next "their limbs stuck"
+	next "into the ground."
+	
+; SECTION "DreepyPokedexEntry", ROMX
+; DreepyPokedexEntry::
+	; db "Lingering@"
+	; db   "After being reborn"
+	; next "as a ghost,"
+	; next "Dreepy wanders"
+	; page "prehistoric sea"
+	; next "areas it used to"
+	; next "inhabit.@"
+	
+; SECTION "DrakloakPokedexEntry", ROMX
+; DrakloakPokedexEntry::
+	; db "Caretaker@"
+	; db   "Without a Dreepy"
+	; next "on its head to"
+	; next "care for, it gets"
+	; page "uneasy and seeks"
+	; next "another #mon as"
+	; next "a substitute.@"
+	
+; SECTION "DragapultPokedexEntry", ROMX
+; DragapultPokedexEntry::
+	; db "Stealth@"
+	; db   "Dragapult can make"
+	; next "its whole body"
+	; next "transparent by"
+	; page "clearing its mind"
+	; next "and focusing.@"
+
+; SECTION "CyclizarPokedexEntry", ROMX
+; CyclizarPokedexEntry::
+	; db "Mount@"
+	; db   "Cyclizar stores"
+	; next "energy in its"
+	; next "throat folds,"
+	; page "allowing it to"
+	; next "run very long"
+	; next "distances nonstop."
+	
+; SECTION "KoraidonPokedexEntry", ROMX
+; KoraidonPokedexEntry::
+	; db "Paradox@"
+	; db   "It has similar"
+	; next "characteristics to"
+	; next "a creature desc-"
+	; page "ribed in an old"
+	; next "book as the Winged"
+	; next "King."
+	
+; SECTION "MiraidonPokedexEntry", ROMX
+; MiraidonPokedexEntry::
+	; db "Paradox@"
+	; db   "Its features match"
+	; next "those of a strange"
+	; next "object recorded in"
+	; page "an old expedition"
+	; next "journal as the"
+	; next "Iron Serpent."
+	
+; SECTION "ArceusPokedexEntry", ROMX
+; ArceusPokedexEntry::
+	; db "Alpha@"
+	; db   "Arceus alone is"
+	; next "He who created all"
+	; next "from nothing,"
+	; page "light from"
+	; next "darkness, and"
+	; next "good from evil."

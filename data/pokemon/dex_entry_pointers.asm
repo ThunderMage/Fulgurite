@@ -97,6 +97,7 @@ PokedexDataPointerTable:
 	dba SlowbroPlainPokedexEntry
 	dba MagnemitePokedexEntry
 	dba MagnetonPokedexEntry
+	dba SandyShocksPokedexEntry
 	dba FarfetchDPlainPokedexEntry
 	; dba DoduoPokedexEntry
 	; dba DodrioPokedexEntry
@@ -128,18 +129,21 @@ PokedexDataPointerTable:
 	dba MarowakPlainPokedexEntry
 	dba HitmonleePokedexEntry
 	dba HitmonchanPokedexEntry
-	dba LickitungPokedexEntry
+	; dba LickitungPokedexEntry
 	dba KoffingPokedexEntry
 	dba WeezingPlainPokedexEntry
 	dba RhyhornPokedexEntry
 	dba RhydonPokedexEntry
 	dba ChanseyPokedexEntry
 	dba TangelaPokedexEntry
-	dba KangaskhanPokedexEntry
+	; dba KangaskhanPokedexEntry
 	dba HorseaPokedexEntry
 	dba SeadraPokedexEntry
-	dba GoldeenPokedexEntry
-	dba SeakingPokedexEntry
+	; dba GoldeenPokedexEntry
+	; dba SeakingPokedexEntry
+	dba MakuhitaPokedexEntry
+	dba HariyamaPokedexEntry
+	dba IronHandsPokedexEntry
 	dba StaryuPokedexEntry
 	dba StarmiePokedexEntry
 	dba MrMimePlainPokedexEntry
@@ -248,7 +252,8 @@ PokedexDataPointerTable:
 	dba RemoraidPokedexEntry
 	dba OctilleryPokedexEntry
 	dba DelibirdPokedexEntry
-	dba MantinePokedexEntry
+	; dba MantinePokedexEntry
+	dba FlutterManePokedexEntry
 	dba SkarmoryPokedexEntry
 	dba HoundourPokedexEntry
 	dba HoundoomPokedexEntry
@@ -285,10 +290,12 @@ PokedexDataPointerTable:
 	dba MimeJrPokedexEntry
 	dba HappinyPokedexEntry
 	dba MunchlaxPokedexEntry
-	dba MantykePokedexEntry
+	; dba MantykePokedexEntry
+	dba SpiritombPokedexEntry
 	dba WeavilePokedexEntry
 	dba MagnezonePokedexEntry
-	dba LickilickyPokedexEntry
+	; dba LickilickyPokedexEntry
+	dba MimikyuPokedexEntry
 	dba RhyperiorPokedexEntry
 	dba TangrowthPokedexEntry
 	dba ElectivirePokedexEntry
@@ -314,6 +321,18 @@ PokedexDataPointerTable:
 	dba FarigirafPokedexEntry
 	dba ClodsirePokedexEntry
 	dba AnnihilapePokedexEntry
+	dba RotomPokedexEntry
+	dba TynamoPokedexEntry
+	dba EelektrikPokedexEntry
+	dba EelektrossPokedexEntry
+	dba XurkitreePokedexEntry
+	; dba DreepyPokedexEntry
+	; dba DrakloakPokedexEntry
+	; dba DragapultPokedexEntry
+	; dba CyclizarPokedexEntry
+	; dba KoraidonPokedexEntry
+	; dba MiraidonPokedexEntry
+	; dba ArceusPokedexEntry
 	assert_table_length NUM_SPECIES
 
 	dba GyaradosRedPokedexEntry

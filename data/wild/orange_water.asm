@@ -24,7 +24,7 @@
 	def_water_wildmons SHAMOUTI_COAST
 	db 6 percent ; encounter rate
 	wildmon LEVEL_FROM_BADGES + 2, TENTACRUEL
-	wildmon LEVEL_FROM_BADGES + 0, MANTINE
+	wildmon LEVEL_FROM_BADGES + 0, STARYU
 	wildmon LEVEL_FROM_BADGES - 2, REMORAID
 	end_water_wildmons
 

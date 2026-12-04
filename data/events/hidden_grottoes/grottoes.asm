@@ -129,7 +129,7 @@ HiddenGrottoData:
 ; HIDDENGROTTO_ROUTE_44
 	db 2, LEAF_STONE, 34
 	dp TANGELA
-	dp LICKITUNG
+	dp HARIYAMA
 	dp GLIGAR
 	dp ONIX
 

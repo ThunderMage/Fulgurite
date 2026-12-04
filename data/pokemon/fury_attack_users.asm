@@ -11,8 +11,8 @@ FuryAttackUsers:
 	; dp DODRIO
 	dp RHYHORN
 	dp RHYDON
-	dp GOLDEEN
-	dp SEAKING
+	; dp GOLDEEN
+	; dp SEAKING
 	dp PINSIR
 	dp DUNSPARCE
 	dp HERACROSS

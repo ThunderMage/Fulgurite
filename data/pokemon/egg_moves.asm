@@ -591,10 +591,10 @@ CuboneEggSpeciesMoves:
 	db IRON_HEAD
 	db $ff
 
-LickitungEggSpeciesMoves:
-	dp LICKITUNG, PLAIN_FORM
-	db THRASH
-	db $ff
+; LickitungEggSpeciesMoves:
+	; dp LICKITUNG, PLAIN_FORM
+	; db THRASH
+	; db $ff
 
 KoffingEggSpeciesMoves:
 	dp KOFFING, PLAIN_FORM
@@ -622,14 +622,14 @@ TangelaEggSpeciesMoves:
 	db LEECH_SEED
 	db $ff
 
-KangaskhanEggSpeciesMoves:
-	dp KANGASKHAN, PLAIN_FORM
-	db DISABLE
-	db FOCUS_ENERGY
-	db FORESIGHT
-	db STOMP
-	db SAFEGUARD
-	db $ff
+; KangaskhanEggSpeciesMoves:
+	; dp KANGASKHAN, PLAIN_FORM
+	; db DISABLE
+	; db FOCUS_ENERGY
+	; db FORESIGHT
+	; db STOMP
+	; db SAFEGUARD
+	; db $ff
 
 HorseaEggSpeciesMoves:
 	dp HORSEA, PLAIN_FORM
@@ -643,12 +643,23 @@ HorseaEggSpeciesMoves:
 	db WATER_PULSE
 	db $ff
 
-GoldeenEggSpeciesMoves:
-	dp GOLDEEN, PLAIN_FORM
-	db AQUA_TAIL
-	db HYDRO_PUMP
-	db PSYBEAM
-	db QUICK_ATTACK
+; GoldeenEggSpeciesMoves:
+	; dp GOLDEEN, PLAIN_FORM
+	; db AQUA_TAIL
+	; db HYDRO_PUMP
+	; db PSYBEAM
+	; db QUICK_ATTACK
+	; db $ff
+	
+MakuhitaEggSpeciesMoves:
+	dp MAKUHITA, PLAIN_FORM
+	db BULLET_PUNCH
+	db COUNTER
+	db CROSS_CHOP
+	db PROTECT
+	db DYNAMICPUNCH
+	db FEINT_ATTACK
+	db FORESIGHT
 	db $ff
 
 StaryuEggSpeciesMoves:
@@ -1272,14 +1283,14 @@ HappinyEggSpeciesMoves:
 	db HEAL_BELL
 	db $ff
 
-MantykeEggSpeciesMoves:
-	dp MANTYKE, PLAIN_FORM
-	db HAZE
-	db MIRROR_COAT
-	db SPLASH
-	db HYDRO_PUMP
-	db GUNK_SHOT
-	db $ff
+; MantykeEggSpeciesMoves:
+	; dp MANTYKE, PLAIN_FORM
+	; db HAZE
+	; db MIRROR_COAT
+	; db SPLASH
+	; db HYDRO_PUMP
+	; db GUNK_SHOT
+	; db $ff
 
 MunchlaxEggSpeciesMoves:
 	dp MUNCHLAX, PLAIN_FORM
@@ -1290,6 +1301,30 @@ MunchlaxEggSpeciesMoves:
 	db LICK
 	db GUNK_SHOT
 	db $ff
+
+RotomEggSpeciesMoves:
+	dp ROTOM, PLAIN_FORM
+	db THUNDERBOLT
+	db $ff 
+
+TynamoEggSpeciesMoves:
+	dp TYNAMO, PLAIN_FORM
+	db AURA_SPHERE
+	db GIGA_DRAIN
+	db WILD_CHARGE
+	db ZAP_CANNON
+	db $ff
+
+MimikyuEggSpeciesMoves:
+	dp MIMIKYU, PLAIN_FORM
+	db DESTINY_BOND
+	db CURSE
+	db $ff
+
+; DreepyEggSpeciesMoves: 
+	; dp DREEPY, PLAIN_FORM
+	; db DRAGON_PULSE
+	; db $ff
 
 NoEggSpeciesMoves:
 	db $ff

@@ -2,9 +2,9 @@
 
 	def_water_wildmons TOHJO_FALLS
 	db 4 percent ; encounter rate
-	wildmon  20, GOLDEEN
+	wildmon  20, REMORAID
 	wildmon  20, SLOWPOKE
-	wildmon  20, SEAKING
+	wildmon  20, OCTILLERY
 	end_water_wildmons
 
 	def_water_wildmons VERMILION_PORT
@@ -16,16 +16,16 @@
 
 	def_water_wildmons ROUTE_2_SOUTH
 	db 6 percent ; encounter rate
-	wildmon  53, GOLDEEN
+	wildmon  53, REMORAID
 	wildmon  55, REMORAID
-	wildmon  57, SEAKING
+	wildmon  57, OCTILLERY
 	end_water_wildmons
 
 	def_water_wildmons ROUTE_4
 	db 4 percent ; encounter rate
-	wildmon  55, GOLDEEN
-	wildmon  60, SEAKING
-	wildmon  55, GOLDEEN
+	wildmon  55, REMORAID
+	wildmon  60, OCTILLERY
+	wildmon  55, REMORAID
 	end_water_wildmons
 
 	def_water_wildmons ROUTE_6
@@ -37,16 +37,16 @@
 
 	def_water_wildmons ROUTE_9
 	db 4 percent ; encounter rate
-	wildmon  47, GOLDEEN
-	wildmon  42, GOLDEEN
-	wildmon  47, SEAKING
+	wildmon  47, REMORAID
+	wildmon  42, REMORAID
+	wildmon  47, OCTILLERY
 	end_water_wildmons
 
 	def_water_wildmons ROUTE_10_NORTH
 	db 4 percent ; encounter rate
-	wildmon  47, GOLDEEN
-	wildmon  47, GOLDEEN
-	wildmon  52, SEAKING
+	wildmon  47, REMORAID
+	wildmon  47, REMORAID
+	wildmon  52, OCTILLERY
 	end_water_wildmons
 
 	def_water_wildmons ROUTE_12_NORTH
@@ -80,7 +80,7 @@
 	def_water_wildmons ROUTE_16_WEST
 	db 6 percent ; encounter rate
 	wildmon  53, TENTACOOL
-	wildmon  55, SEAKING
+	wildmon  55, OCTILLERY
 	wildmon  57, TENTACRUEL
 	end_water_wildmons
 
@@ -143,15 +143,15 @@
 	def_water_wildmons ROUTE_24
 	db 4 percent ; encounter rate
 	wildmon  48, MAGIKARP
-	wildmon  50, GOLDEEN
-	wildmon  52, SEAKING
+	wildmon  50, REMORAID
+	wildmon  52, OCTILLERY
 	end_water_wildmons
 
 	def_water_wildmons ROUTE_25
 	db 4 percent ; encounter rate
 	wildmon  48, MAGIKARP
-	wildmon  50, GOLDEEN
-	wildmon  52, SEAKING
+	wildmon  50, REMORAID
+	wildmon  52, OCTILLERY
 	end_water_wildmons
 
 	def_water_wildmons ROUTE_26
@@ -191,9 +191,9 @@
 
 	def_water_wildmons CERULEAN_CITY
 	db 4 percent ; encounter rate
-	wildmon  55, GOLDEEN
-	wildmon  50, GOLDEEN
-	wildmon  55, SEAKING
+	wildmon  55, REMORAID
+	wildmon  50, REMORAID
+	wildmon  55, OCTILLERY
 	end_water_wildmons
 
 	def_water_wildmons VERMILION_CITY

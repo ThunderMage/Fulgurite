@@ -205,9 +205,6 @@ WhitneyGroup:
 	end_trainer
 
 	def_trainer 2, "Whitney"
-	tr_mon 71, LICKILICKY @ LEFTOVERS, FEMALE
-		tr_extra OBLIVIOUS
-		tr_moves KNOCK_OFF, ATTRACT, BODY_SLAM, SWORDS_DANCE
 	tr_mon 72, GRANBULL @ ASSAULT_VEST, FEMALE
 		tr_extra INTIMIDATE
 		tr_moves PLAY_ROUGH, EARTHQUAKE, STONE_EDGE, BODY_SLAM
@@ -1394,14 +1391,6 @@ else
 endc
 		tr_evs 252 SAt, 4 Def, 252 Spe
 		tr_moves SHADOW_BALL, SLUDGE_BOMB, THUNDERBOLT, WILL_O_WISP
-	tr_mon 97, KANGASKHAN @ ASSAULT_VEST, FEMALE
-if DEF(FAITHFUL)
-		tr_extra SCRAPPY, ATK_UP_SATK_DOWN
-else
-		tr_extra PARENTAL_BOND, ATK_UP_SATK_DOWN
-endc
-		tr_evs 252 Atk, 4 Def, 252 Spe
-		tr_moves BODY_SLAM, CRUNCH, EARTHQUAKE, ICE_PUNCH
 if DEF(FAITHFUL)
 	tr_mon 98, MOLTRES @ LIFE_ORB
 		tr_extra FLAME_BODY, SPE_UP_ATK_DOWN
@@ -2642,7 +2631,7 @@ PicnickerGroup:
 	end_trainer
 
 	def_trainer DEBRA, "Debra"
-	tr_mon 50, SEAKING
+	tr_mon 50, OCTILLERY
 	end_trainer
 
 	def_trainer HEIDI, "Heidi"
@@ -2775,30 +2764,27 @@ FisherGroup:
 
 	def_trainer_class FISHER
 	def_trainer RALPH1, "Ralph"
-	tr_mon 11, GOLDEEN
+	tr_mon 11, REMORAID
 	end_trainer
 
 	def_trainer RALPH2, "Ralph"
-	tr_mon 17, GOLDEEN
+	tr_mon 17, REMORAID
 	end_trainer
 
 	def_trainer RALPH3, "Ralph"
 	tr_mon 17, QWILFISH
-	tr_mon 19, GOLDEEN
+	tr_mon 19, REMORAID
 	end_trainer
 
 	def_trainer RALPH4, "Ralph"
 	tr_mon 30, QWILFISH
-	tr_mon 32, SEAKING
+	tr_mon 32, OCTILLERY
 	end_trainer
 
 	def_trainer RALPH5, "Ralph"
 	tr_mon 36, QWILFISH
-		tr_moves TOXIC, MINIMIZE, SURF, PIN_MISSILE
 	tr_mon 36, LANTURN
-		tr_moves REVERSAL, WATERFALL, THUNDERBOLT, CONFUSE_RAY
-	tr_mon 39, SEAKING
-		tr_moves WATERFALL, AGILITY, FURY_STRIKES, POISON_JAB
+	tr_mon 39, OCTILLERY
 	end_trainer
 
 	def_trainer TULLY1, "Tully"
@@ -2806,44 +2792,38 @@ FisherGroup:
 	end_trainer
 
 	def_trainer TULLY2, "Tully"
-	tr_mon 35, GOLDEEN
+	tr_mon 35, REMORAID
 	tr_mon 35, QWILFISH
 	end_trainer
 
 	def_trainer TULLY3, "Tully"
 	tr_mon 40, POLIWHIRL
-	tr_mon 40, SEAKING
+	tr_mon 40, OCTILLERY
 	tr_mon 40, QWILFISH
 	end_trainer
 
 	def_trainer TULLY4, "Tully"
 	tr_mon 43, POLIWRATH
-		tr_moves RAIN_DANCE, HYPNOSIS, WATERFALL, CLOSE_COMBAT
-	tr_mon 43, SEAKING
-		tr_moves AGILITY, WATERFALL, BODY_SLAM, POISON_JAB
+	tr_mon 43, OCTILLERY
 	tr_mon 45, QWILFISH
-		tr_moves ROLLOUT, WATERFALL, PIN_MISSILE, TAKE_DOWN
 	end_trainer
 
 	def_trainer WILTON1, "Wilton"
-	tr_mon 34, GOLDEEN
+	tr_mon 34, REMORAID
 	tr_mon 36, REMORAID
-	tr_mon 36, SEAKING
+	tr_mon 36, OCTILLERY
 	end_trainer
 
 	def_trainer WILTON2, "Wilton"
-	tr_mon 36, GOLDEEN
+	tr_mon 36, REMORAID
 	tr_mon 38, REMORAID
-	tr_mon 38, SEAKING
+	tr_mon 38, OCTILLERY
 	end_trainer
 
 	def_trainer WILTON3, "Wilton"
-	tr_mon 38, GOLDEEN
-		tr_moves WATERFALL, FURY_STRIKES, POISON_JAB, RAIN_DANCE
-	tr_mon 40, SEAKING
-		tr_moves WATERFALL, BODY_SLAM, POISON_JAB, AGILITY
+	tr_mon 38, REMORAID
+	tr_mon 40, OCTILLERY
 	tr_mon 42, OCTILLERY
-		tr_moves PSYBEAM, AURORA_BEAM, OCTAZOOKA, HYPER_BEAM
 	end_trainer
 
 	def_trainer JUSTIN, "Justin"
@@ -2862,9 +2842,9 @@ FisherGroup:
 	end_trainer
 
 	def_trainer KYLE, "Kyle"
-	tr_mon 57, SEAKING
+	tr_mon 57, OCTILLERY
 	tr_mon 54, QWILFISH
-	tr_mon 57, SEAKING
+	tr_mon 57, OCTILLERY
 	end_trainer
 
 	def_trainer HENRY, "Henry"
@@ -2930,19 +2910,19 @@ FisherGroup:
 	def_trainer SCOTT, "Scott"
 	tr_mon 40, QWILFISH
 	tr_mon 40, QWILFISH
-	tr_mon 42, SEAKING
+	tr_mon 42, OCTILLERY
 	end_trainer
 
 	def_trainer PATON, "Paton"
-	tr_mon LEVEL_FROM_BADGES + 0, GOLDEEN
-	tr_mon LEVEL_FROM_BADGES + 2, MANTINE
+	tr_mon LEVEL_FROM_BADGES + 0, REMORAID
+	tr_mon LEVEL_FROM_BADGES + 2, TENTACRUEL
 	end_trainer
 
 	def_trainer KILEY, "Kiley"
 	tr_mon LEVEL_FROM_BADGES + 5, MAGIKARP, MALE | PLAIN_FORM
 	tr_mon LEVEL_FROM_BADGES + 5, MAGIKARP, MALE | MAGIKARP_DAPPLES_FORM
 	tr_mon LEVEL_FROM_BADGES + 5, MAGIKARP, MALE | MAGIKARP_TIGER_FORM
-	tr_mon LEVEL_FROM_BADGES + 5, MANTINE, MALE
+	tr_mon LEVEL_FROM_BADGES + 5, TENTACRUEL, MALE
 	end_trainer
 
 	def_trainer FRANCIS, "Francis"
@@ -2979,7 +2959,7 @@ FisherGroup:
 
 	def_trainer GIDEON, "Gideon"
 	tr_mon 60, LANTURN
-	tr_mon 56, MANTINE
+	tr_mon 56, TENTACRUEL
 	end_trainer
 
 	def_trainer HALL, "Hall"
@@ -3650,7 +3630,7 @@ PokefanMGroup:
 	def_trainer ALEX, "Alex"
 	tr_mon 56, NIDOKING @ KINGS_ROCK
 	tr_mon 56, SLOWKING @ KINGS_ROCK
-	tr_mon 56, SEAKING @ KINGS_ROCK
+	tr_mon 56, OCTILLERY @ KINGS_ROCK
 	end_trainer
 
 	def_trainer REX, "Rex"
@@ -3771,11 +3751,11 @@ PokemaniacGroup:
 
 	def_trainer_class POKEMANIAC
 	def_trainer BRENT1, "Brent"
-	tr_mon 32, LICKITUNG
+	tr_mon 32, HARIYAMA
 	end_trainer
 
 	def_trainer BRENT2, "Brent"
-	tr_mon 37, KANGASKHAN
+	tr_mon 37, MIMIKYU
 	end_trainer
 
 	def_trainer BRENT3, "Brent"
@@ -3798,7 +3778,7 @@ PokemaniacGroup:
 	end_trainer
 
 	def_trainer CALVIN, "Calvin"
-	tr_mon 26, KANGASKHAN
+	tr_mon 26, MIMIKYU
 	end_trainer
 
 	def_trainer SHANE, "Shane"
@@ -3820,8 +3800,7 @@ PokemaniacGroup:
 	end_trainer
 
 	def_trainer ISSAC, "Issac"
-	tr_mon 15, LICKITUNG
-		tr_moves LICK, SUPERSONIC, CUT
+	tr_mon 15, MAKUHITA
 	end_trainer
 
 	def_trainer DONALD, "Donald"
@@ -5431,7 +5410,7 @@ SwimmerMGroup:
 	tr_mon 57, SEADRA
 	tr_mon 58, TENTACOOL
 	tr_mon 59, TENTACRUEL
-	tr_mon 58, SEAKING
+	tr_mon 58, OCTILLERY
 	end_trainer
 
 	def_trainer TUCKER, "Tucker"
@@ -5483,7 +5462,7 @@ SwimmerMGroup:
 	end_trainer
 
 	def_trainer FRANK, "Frank"
-	tr_mon LEVEL_FROM_BADGES + 6, MANTINE
+	tr_mon LEVEL_FROM_BADGES + 6, TENTACRUEL
 	end_trainer
 
 	def_trainer NADAR, "Nadar"
@@ -5562,14 +5541,14 @@ SwimmerFGroup:
 	end_trainer
 
 	def_trainer KAYLEE, "Kaylee"
-	tr_mon 18, GOLDEEN
-	tr_mon 20, GOLDEEN
-	tr_mon 20, SEAKING
+	tr_mon 18, REMORAID
+	tr_mon 20, REMORAID
+	tr_mon 20, OCTILLERY
 	end_trainer
 
 	def_trainer SUSIE, "Susie"
 	tr_mon 20, SWINUB
-	tr_mon 22, GOLDEEN
+	tr_mon 22, REMORAID
 	end_trainer
 
 	def_trainer DENISE, "Denise"
@@ -5618,13 +5597,13 @@ SwimmerFGroup:
 	def_trainer DIANA, "Diana"
 	tr_mon 16, WOOPER
 	tr_mon 16, WARTORTLE
-	tr_mon 16, SEAKING
+	tr_mon 16, OCTILLERY
 	end_trainer
 
 	def_trainer BRIANA, "Briana"
 	tr_mon 16, STARYU
 	tr_mon 16, TOTODILE
-	tr_mon 16, MANTINE
+	tr_mon 16, TENTACRUEL
 	end_trainer
 
 	def_trainer VIOLA, "Viola"
@@ -5673,7 +5652,7 @@ SwimmerFGroup:
 
 	def_trainer SALLY, "Sally"
 	tr_mon LEVEL_FROM_BADGES + 1, REMORAID
-	tr_mon LEVEL_FROM_BADGES + 3, MANTINE
+	tr_mon LEVEL_FROM_BADGES + 3, TENTACRUEL
 	end_trainer
 
 	def_trainer TARA, "Tara"
@@ -5700,7 +5679,7 @@ SwimmerFGroup:
 	end_trainer
 
 	def_trainer WODA, "Woda"
-	tr_mon 57, MANTINE
+	tr_mon 57, TENTACRUEL
 	tr_mon 57, OCTILLERY
 	end_trainer
 
@@ -5708,7 +5687,7 @@ SwimmerFGroup:
 	tr_mon 53, REMORAID
 	tr_mon 53, REMORAID
 	tr_mon 53, REMORAID
-	tr_mon 55, MANTINE
+	tr_mon 55, TENTACRUEL
 	end_trainer
 
 	def_trainer MARINA, "Marina"
@@ -6416,14 +6395,14 @@ TamerGroup:
 	end_trainer
 
 	def_trainer VINCE, "Vince"
-	tr_mon 54, KANGASKHAN
+	tr_mon 54, MIMIKYU
 	tr_mon 56, DONPHAN
 	end_trainer
 
 	def_trainer OSWALD, "Oswald"
 	tr_mon 60, DONPHAN
 	tr_mon 62, URSARING
-	tr_mon 61, KANGASKHAN
+	tr_mon 61, MIMIKYU
 	end_trainer
 
 	def_trainer JORDAN, "Jordan"
@@ -6895,8 +6874,8 @@ endc
 	end_trainer
 
 	def_trainer IRENE, "Irene"
-	tr_mon 22, GOLDEEN
-	tr_mon 24, SEAKING
+	tr_mon 22, REMORAID
+	tr_mon 24, OCTILLERY
 	end_trainer
 
 	def_trainer KELLY, "Kelly"
@@ -6949,7 +6928,7 @@ endc
 
 	def_trainer SALMA, "Salma"
 	tr_mon 62, SLOWKING
-	tr_mon 65, KANGASKHAN
+	tr_mon 65, MIMIKYU
 	end_trainer
 
 	def_trainer BONITA, "Bonita"
@@ -7404,17 +7383,6 @@ GiovanniGroup:
 		tr_extra MOXIE, ATK_UP_SATK_DOWN
 		tr_evs 252 Atk, 164 Spe
 		tr_moves SUCKER_PUNCH, DRILL_PECK, ROOST, THUNDER_WAVE
-if !DEF(FAITHFUL)
-	tr_mon 60, KANGASKHAN @ LUM_BERRY, FEMALE
-		tr_extra PARENTAL_BOND, SPE_UP_SATK_DOWN
-		tr_evs 252 Spe, 164 Atk
-		tr_moves BODY_SLAM, SEISMIC_TOSS, ICE_PUNCH, CRUNCH
-else
-	tr_mon 60, KANGASKHAN @ LEFTOVERS, FEMALE
-		tr_extra EARLY_BIRD, ATK_UP_SATK_DOWN
-		tr_evs 252 Atk, 164 Spe
-		tr_moves DOUBLE_EDGE, EARTHQUAKE, CRUNCH, REST
-endc
 	tr_mon 62, RHYDON @ EVIOLITE, MALE
 if !DEF(FAITHFUL)
 		tr_extra SOLID_ROCK, ATK_UP_SATK_DOWN
@@ -8627,10 +8595,6 @@ MarlonGroup:
 		tr_extra TORRENT
 		tr_evs 200 HP
 		tr_moves WATER_PULSE, PROTECT, RAIN_DANCE, RAPID_SPIN
-	tr_mon 29, MANTINE, MALE
-		tr_extra SWIFT_SWIM
-		tr_evs 200 Def
-		tr_moves WATER_PULSE, RAIN_DANCE, WING_ATTACK, AQUA_JET
 	tr_mon 28, STARMIE
 		tr_extra NATURAL_CURE
 		tr_evs 200 SAt
@@ -8650,10 +8614,6 @@ MarlonGroup:
 		tr_extra TORRENT
 		tr_evs 252 HP, 68 SAt
 		tr_moves SURF, FLASH_CANNON, ICE_BEAM, EARTHQUAKE
-	tr_mon 59, MANTINE, MALE
-		tr_extra WATER_ABSORB
-		tr_evs 68 HP, 252 Def
-		tr_moves SCALD, AIR_SLASH, ICE_BEAM, ROOST
 	tr_mon 58, STARMIE
 		tr_extra NATURAL_CURE
 		tr_evs 252 SAt, 68 Spe
@@ -8681,10 +8641,6 @@ MarlonGroup:
 		tr_extra MEGA_LAUNCHER, SATK_UP_ATK_DOWN
 		tr_evs 252 HP, 4 SDf, 252 SAt
 		tr_moves WATER_PULSE, DRAGON_PULSE, AURA_SPHERE, DARK_PULSE
-	tr_mon 74, MANTINE @ LEFTOVERS, MALE
-		tr_extra WATER_ABSORB, DEF_UP_ATK_DOWN
-		tr_evs 252 HP, 4 SDf, 252 Def
-		tr_moves SCALD, TOXIC, ROOST, AIR_SLASH
 	tr_mon 73, STARMIE @ LIFE_ORB
 		tr_extra ANALYTIC, SPE_UP_ATK_DOWN
 		tr_evs 252 SAt, 4 Def, 252 Spe

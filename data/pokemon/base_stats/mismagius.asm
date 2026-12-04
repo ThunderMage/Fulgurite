@@ -1,16 +1,8 @@
-if DEF(FAITHFUL)
-	bst 495,  60,  60,  60, 105, 105, 105
-	;   bst   hp  atk  def  sat  sdf  spe
-else
+
 	bst 510,  60,  60,  60, 110, 110, 110
 	;   bst   hp  atk  def  sat  sdf  spe
-endc
 
-if DEF(FAITHFUL)
 	db GHOST, GHOST ; type
-else
-	db GHOST, FAIRY ; type
-endc
 	db 45 ; catch rate
 	db 187 ; base exp
 	db NO_ITEM, SPELL_TAG ; held items

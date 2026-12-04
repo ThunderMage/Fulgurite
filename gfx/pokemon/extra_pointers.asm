@@ -96,6 +96,7 @@ AnimationExtraPointers:
 	dw SlowbroPlainAnimationExtra
 	dw MagnemiteAnimationExtra
 	dw MagnetonAnimationExtra
+	dw SandyShocksAnimationExtra
 	dw FarfetchDPlainAnimationExtra
 	; dw DoduoAnimationExtra
 	; dw DodrioAnimationExtra
@@ -127,18 +128,21 @@ AnimationExtraPointers:
 	dw MarowakPlainAnimationExtra
 	dw HitmonleeAnimationExtra
 	dw HitmonchanAnimationExtra
-	dw LickitungAnimationExtra
+	; dw LickitungAnimationExtra
 	dw KoffingAnimationExtra
 	dw WeezingPlainAnimationExtra
 	dw RhyhornAnimationExtra
 	dw RhydonAnimationExtra
 	dw ChanseyAnimationExtra
 	dw TangelaAnimationExtra
-	dw KangaskhanAnimationExtra
+	; dw KangaskhanAnimationExtra
 	dw HorseaAnimationExtra
 	dw SeadraAnimationExtra
-	dw GoldeenAnimationExtra
-	dw SeakingAnimationExtra
+	; dw GoldeenAnimationExtra
+	; dw SeakingAnimationExtra
+	dw MakuhitaAnimationExtra
+	dw HariyamaAnimationExtra
+	dw IronHandsAnimationExtra
 	dw StaryuAnimationExtra
 	dw StarmieAnimationExtra
 	dw MrMimePlainAnimationExtra
@@ -247,7 +251,8 @@ AnimationExtraPointers:
 	dw RemoraidAnimationExtra
 	dw OctilleryAnimationExtra
 	dw DelibirdAnimationExtra
-	dw MantineAnimationExtra
+	; dw MantineAnimationExtra
+	dw FlutterManeAnimationExtra
 	dw SkarmoryAnimationExtra
 	dw HoundourAnimationExtra
 	dw HoundoomAnimationExtra
@@ -284,10 +289,12 @@ AnimationExtraPointers:
 	dw MimeJrAnimationExtra
 	dw HappinyAnimationExtra
 	dw MunchlaxAnimationExtra
-	dw MantykeAnimationExtra
+	; dw MantykeAnimationExtra
+	dw SpiritombAnimationExtra
 	dw WeavileAnimationExtra
 	dw MagnezoneAnimationExtra
-	dw LickilickyAnimationExtra
+	; dw LickilickyAnimationExtra
+	dw MimikyuAnimationExtra
 	dw RhyperiorAnimationExtra
 	dw TangrowthAnimationExtra
 	dw ElectivireAnimationExtra
@@ -313,6 +320,18 @@ AnimationExtraPointers:
 	dw FarigirafAnimationExtra
 	dw ClodsireAnimationExtra
 	dw AnnihilapeAnimationExtra
+	dw RotomAnimationExtra
+	dw TynamoAnimationExtra
+	dw EelektrikAnimationExtra
+	dw EelektrossAnimationExtra
+	dw XurkitreeAnimationExtra
+	; dw DreepyAnimationExtra
+	; dw DrakloakAnimationExtra
+	; dw DragapultAnimationExtra
+	; dw CyclizarAnimationExtra
+	; dw KoraidonAnimationExtra
+	; dw MiraidonAnimationExtra
+	; dw ArceusAnimationExtra
 	assert_table_length NUM_SPECIES
 
 	dw UnownBAnimationExtra

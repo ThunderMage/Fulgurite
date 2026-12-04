@@ -100,6 +100,7 @@ EvosAttacksPointers::
 	dw SlowbroPlainEvosAttacks
 	dw MagnemiteEvosAttacks
 	dw MagnetonEvosAttacks
+	dw SandyShocksEvosAttacks
 	dw FarfetchDPlainEvosAttacks
 	; dw DoduoEvosAttacks
 	; dw DodrioEvosAttacks
@@ -131,18 +132,21 @@ EvosAttacksPointers::
 	dw MarowakPlainEvosAttacks
 	dw HitmonleeEvosAttacks
 	dw HitmonchanEvosAttacks
-	dw LickitungEvosAttacks
+	; dw LickitungEvosAttacks
 	dw KoffingEvosAttacks
 	dw WeezingPlainEvosAttacks
 	dw RhyhornEvosAttacks
 	dw RhydonEvosAttacks
 	dw ChanseyEvosAttacks
 	dw TangelaEvosAttacks
-	dw KangaskhanEvosAttacks
+	; dw KangaskhanEvosAttacks
 	dw HorseaEvosAttacks
 	dw SeadraEvosAttacks
-	dw GoldeenEvosAttacks
-	dw SeakingEvosAttacks
+	; dw GoldeenEvosAttacks
+	; dw SeakingEvosAttacks
+	dw MakuhitaEvosAttacks
+	dw HariyamaEvosAttacks
+	dw IronHandsEvosAttacks
 	dw StaryuEvosAttacks
 	dw StarmieEvosAttacks
 	dw MrMimePlainEvosAttacks
@@ -251,7 +255,8 @@ EvosAttacksPointers::
 	dw RemoraidEvosAttacks
 	dw OctilleryEvosAttacks
 	dw DelibirdEvosAttacks
-	dw MantineEvosAttacks
+	; dw MantineEvosAttacks
+	dw FlutterManeEvosAttacks
 	dw SkarmoryEvosAttacks
 	dw HoundourEvosAttacks
 	dw HoundoomEvosAttacks
@@ -288,10 +293,12 @@ EvosAttacksPointers::
 	dw MimeJrEvosAttacks
 	dw HappinyEvosAttacks
 	dw MunchlaxEvosAttacks
-	dw MantykeEvosAttacks
+	; dw MantykeEvosAttacks
+	dw SpiritombEvosAttacks
 	dw WeavileEvosAttacks
 	dw MagnezoneEvosAttacks
-	dw LickilickyEvosAttacks
+	; dw LickilickyEvosAttacks
+	dw MimikyuEvosAttacks
 	dw RhyperiorEvosAttacks
 	dw TangrowthEvosAttacks
 	dw ElectivireEvosAttacks
@@ -317,6 +324,18 @@ EvosAttacksPointers::
 	dw FarigirafEvosAttacks
 	dw ClodsireEvosAttacks
 	dw AnnihilapeEvosAttacks
+	dw RotomEvosAttacks
+	dw TynamoEvosAttacks
+	dw EelektrikEvosAttacks
+	dw EelektrossEvosAttacks
+	dw XurkitreeEvosAttacks
+	; dw DreepyEvosAttacks
+	; dw DrakloakEvosAttacks
+	; dw DragapultEvosAttacks
+	; dw CyclizarEvosAttacks
+	; dw KoraidonEvosAttacks
+	; dw MiraidonEvosAttacks
+	; dw ArceusEvosAttacks
 	assert_table_length NUM_SPECIES
 
 	dw GyaradosEvosAttacks

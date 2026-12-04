@@ -100,6 +100,7 @@ PokemonPicPointers::
 	pics SlowbroPlain
 	pics Magnemite
 	pics Magneton
+	pics SandyShocks
 	pics FarfetchDPlain
 	; pics Doduo
 	; pics Dodrio
@@ -131,18 +132,21 @@ PokemonPicPointers::
 	pics MarowakPlain
 	pics Hitmonlee
 	pics Hitmonchan
-	pics Lickitung
+	; pics Lickitung
 	pics Koffing
 	pics WeezingPlain
 	pics Rhyhorn
 	pics Rhydon
 	pics Chansey
 	pics Tangela
-	pics Kangaskhan
+	; pics Kangaskhan
 	pics Horsea
 	pics Seadra
-	pics Goldeen
-	pics Seaking
+	; pics Goldeen
+	; pics Seaking
+	pics Makuhita
+	pics Hariyama
+	pics IronHands
 	pics Staryu
 	pics Starmie
 	pics MrMimePlain
@@ -251,7 +255,8 @@ PokemonPicPointers::
 	pics Remoraid
 	pics Octillery
 	pics Delibird
-	pics Mantine
+	; pics Mantine
+	pics FlutterMane
 	pics Skarmory
 	pics Houndour
 	pics Houndoom
@@ -288,10 +293,12 @@ PokemonPicPointers::
 	pics MimeJr
 	pics Happiny
 	pics Munchlax
-	pics Mantyke
+	; pics Mantyke
+	pics Spiritomb
 	pics Weavile
 	pics Magnezone
-	pics Lickilicky
+	; pics Lickilicky
+	pics Mimikyu
 	pics Rhyperior
 	pics Tangrowth
 	pics Electivire
@@ -317,6 +324,18 @@ PokemonPicPointers::
 	pics Farigiraf
 	pics Clodsire
 	pics Annihilape
+	pics Rotom
+	pics Tynamo
+	pics Eelektrik
+	pics Eelektross
+	pics Xurkitree
+	; pics Dreepy
+	; pics Drakloak
+	; pics Dragapult
+	; pics Cyclizar
+	; pics Koraidon
+	; pics Miraidon
+	; pics Arceus
 	assert_table_length NUM_SPECIES
 
 	pics UnownB

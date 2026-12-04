@@ -72,26 +72,26 @@ ENDM
 .Well_Old:
 	fishentry  70 percent + 1, MAGIKARP,   10
 	fishentry  85 percent + 1, MAGIKARP,   10
-	fishentry 100 percent,     GOLDEEN,    10
+	fishentry 100 percent,     REMORAID,    10
 .Lake_Good:
 .River_Good:
 .Well_Good:
 	fishentry  35 percent,     MAGIKARP,   20
-	fishentry  70 percent,     GOLDEEN,    20
-	fishentry  90 percent + 1, GOLDEEN,    20
-	fishentry 100 percent,     GOLDEEN,    20
+	fishentry  70 percent,     REMORAID,    20
+	fishentry  90 percent + 1, REMORAID,    20
+	fishentry 100 percent,     REMORAID,    20
 .Lake_Super:
 .River_Super:
-	fishentry  40 percent,     GOLDEEN,    40
-	fishentry  70 percent,     GOLDEEN,    40
+	fishentry  40 percent,     REMORAID,    40
+	fishentry  70 percent,     REMORAID,    40
 	fishentry  90 percent + 1, MAGIKARP,   40
-	fishentry 100 percent,     SEAKING,    40
+	fishentry 100 percent,     OCTILLERY,    40
 
 .Well_Super:
-	fishentry  40 percent,     GOLDEEN,    40
-	fishentry  70 percent,     GOLDEEN,    40
+	fishentry  40 percent,     REMORAID,    40
+	fishentry  70 percent,     REMORAID,    40
 	fishentry  90 percent + 1, SHELLDER,   40
-	fishentry 100 percent,     SEAKING,    40
+	fishentry 100 percent,     OCTILLERY,    40
 
 .Pond_Old:
 	fishentry  70 percent + 1, MAGIKARP,   10

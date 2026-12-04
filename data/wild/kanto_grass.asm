@@ -176,16 +176,16 @@
 	wildmon 25, GOLBAT
 	wildmon 25, MACHOKE
 	wildmon 25, GRAVELER
-	wildmon 25, KANGASKHAN
-	wildmon 25, KANGASKHAN
+	wildmon 25, MIMIKYU
+	wildmon 25, MIMIKYU
 	; day
 	wildmon 25, MAROWAK
 	wildmon 25, GRAVELER
 	wildmon 25, GOLBAT
 	wildmon 25, MACHOKE
 	wildmon 25, GRAVELER
-	wildmon 25, KANGASKHAN
-	wildmon 25, KANGASKHAN
+	wildmon 25, MIMIKYU
+	wildmon 25, MIMIKYU
 	; nite
 	wildmon 25, GOLBAT
 	wildmon 25, GRAVELER
@@ -1565,7 +1565,7 @@
 	wildmon 59, TAUROS, TAUROS_PALDEAN_FIRE_FORM
 	wildmon 59, PINSIR
 	wildmon 60, RHYDON
-	wildmon 60, KANGASKHAN
+	wildmon 60, MIMIKYU
 	end_grass_wildmons
 
 	def_grass_wildmons SAFARI_ZONE_WEST
@@ -1576,7 +1576,7 @@
 	wildmon 58, NIDORINO
 	wildmon 59, TAUROS, TAUROS_PALDEAN_WATER_FORM
 	wildmon 59, VENOMOTH
-	wildmon 60, KANGASKHAN
+	wildmon 60, MIMIKYU
 	wildmon 60, MAROWAK
 	; day
 	wildmon 55, VENONAT
@@ -1584,7 +1584,7 @@
 	wildmon 58, NIDORINO
 	wildmon 59, TAUROS, TAUROS_PALDEAN_WATER_FORM
 	wildmon 59, VENOMOTH
-	wildmon 60, KANGASKHAN
+	wildmon 60, MIMIKYU
 	wildmon 60, MAROWAK
 	; nite
 	wildmon 55, VENONAT
@@ -1592,7 +1592,7 @@
 	wildmon 58, NIDORINA
 	wildmon 59, TAUROS, TAUROS_PALDEAN_WATER_FORM
 	wildmon 59, VENOMOTH
-	wildmon 60, KANGASKHAN
+	wildmon 60, MIMIKYU
 	wildmon 60, MAROWAK
 	end_grass_wildmons
 

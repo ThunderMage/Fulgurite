@@ -1880,20 +1880,20 @@
 	db 12 percent ; encounter rate
 	; morn
 	wildmon 31, TANGELA
-	wildmon 29, LICKITUNG
+	wildmon 29, HARIYAMA
 	wildmon 30, BELLSPROUT
 	wildmon 32, WEEPINBELL
-	wildmon 32, LICKITUNG
-	wildmon 34, LICKITUNG
-	wildmon 34, LICKITUNG
+	wildmon 32, HARIYAMA
+	wildmon 34, HARIYAMA
+	wildmon 34, HARIYAMA
 	; day
 	wildmon 31, TANGELA
-	wildmon 29, LICKITUNG
+	wildmon 29, HARIYAMA
 	wildmon 30, BELLSPROUT
 	wildmon 32, WEEPINBELL
-	wildmon 32, LICKITUNG
-	wildmon 34, LICKITUNG
-	wildmon 34, LICKITUNG
+	wildmon 32, HARIYAMA
+	wildmon 34, HARIYAMA
+	wildmon 34, HARIYAMA
 	; nite
 	wildmon 31, TANGELA
 	wildmon 29, POLIWAG

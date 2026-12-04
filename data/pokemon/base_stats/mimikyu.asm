@@ -1,4 +1,4 @@
-	bst 501,  80,  90,  80,  50, 105,  96
+	bst 521,  80, 110,  80,  50, 105,  96
 	;   bst   hp  atk  def  sat  sdf  spe
 
 	db GHOST, FAIRY ; type

@@ -96,6 +96,7 @@ FootprintPointers::
 	dw SlowbroFootprint
 	dw MagnemiteFootprint
 	dw MagnetonFootprint
+	dw SandyShocksFootprint
 	dw FarfetchDFootprint
 	; dw DoduoFootprint
 	; dw DodrioFootprint
@@ -127,18 +128,21 @@ FootprintPointers::
 	dw MarowakFootprint
 	dw HitmonleeFootprint
 	dw HitmonchanFootprint
-	dw LickitungFootprint
+	; dw LickitungFootprint
 	dw KoffingFootprint
 	dw WeezingFootprint
 	dw RhyhornFootprint
 	dw RhydonFootprint
 	dw ChanseyFootprint
 	dw TangelaFootprint
-	dw KangaskhanFootprint
+	; dw KangaskhanFootprint
 	dw HorseaFootprint
 	dw SeadraFootprint
-	dw GoldeenFootprint
-	dw SeakingFootprint
+	; dw GoldeenFootprint
+	; dw SeakingFootprint
+	dw MakuhitaFootprint
+	dw HariyamaFootprint
+	dw IronHandsFootprint
 	dw StaryuFootprint
 	dw StarmieFootprint
 	dw MrMimeFootprint
@@ -247,7 +251,8 @@ FootprintPointers::
 	dw RemoraidFootprint
 	dw OctilleryFootprint
 	dw DelibirdFootprint
-	dw MantineFootprint
+	; dw MantineFootprint
+	dw FlutterManeFootprint
 	dw SkarmoryFootprint
 	dw HoundourFootprint
 	dw HoundoomFootprint
@@ -284,10 +289,12 @@ FootprintPointers::
 	dw MimeJrFootprint
 	dw HappinyFootprint
 	dw MunchlaxFootprint
-	dw MantykeFootprint
+	; dw MantykeFootprint
+	dw SpiritombFootprint
 	dw WeavileFootprint
 	dw MagnezoneFootprint
-	dw LickilickyFootprint
+	; dw LickilickyFootprint
+	dw MimikyuFootprint
 	dw RhyperiorFootprint
 	dw TangrowthFootprint
 	dw ElectivireFootprint
@@ -313,6 +320,18 @@ FootprintPointers::
 	dw FarigirafFootprint
 	dw ClodsireFootprint
 	dw AnnihilapeFootprint
+	dw RotomFootprint
+	dw TynamoFootprint
+	dw EelektrikFootprint
+	dw EelektrossFootprint
+	dw XurkitreeFootprint
+	; dw DreepyFootprint
+	; dw DrakloakFootprint
+	; dw DragapultFootprint
+	; dw CyclizarFootprint
+	; dw KoraidonFootprint
+	; dw MiraidonFootprint
+	; dw ArceusFootprint
 	assert_table_length NUM_SPECIES
 
 	dw GyaradosFootprint

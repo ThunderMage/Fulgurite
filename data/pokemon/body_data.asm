@@ -103,6 +103,7 @@ PokemonBodyData:
 	body_data  16,  785, BIPEDAL_TAIL, PINK   ; SLOWBRO
 	body_data   3,   60, HEAD_ARMS,    GRAY   ; MAGNEMITE
 	body_data  10,  600, MULTIBODY,    GRAY   ; MAGNETON
+	body_data  23,  600, MULTIBODY,    GRAY   ; SANDY SHOCKS
 	body_data   8,  150, WINGS,        BROWN  ; FARFETCH_D
 	; body_data  14,  392, HEAD_LEGS,    BROWN  ; DODUO
 	; body_data  18,  852, HEAD_LEGS,    BROWN  ; DODRIO
@@ -134,18 +135,21 @@ PokemonBodyData:
 	body_data  10,  450, BIPEDAL_TAIL, BROWN  ; MAROWAK
 	body_data  15,  498, BIPEDAL,      BROWN  ; HITMONLEE
 	body_data  14,  502, BIPEDAL,      BROWN  ; HITMONCHAN
-	body_data  12,  655, BIPEDAL_TAIL, PINK   ; LICKITUNG
+	; body_data  12,  655, BIPEDAL_TAIL, PINK   ; LICKITUNG
 	body_data   6,   10, HEAD,         PURPLE ; KOFFING
 	body_data  12,   95, MULTIBODY,    PURPLE ; WEEZING
 	body_data  10, 1150, QUADRUPED,    GRAY   ; RHYHORN
 	body_data  19, 1200, BIPEDAL_TAIL, GRAY   ; RHYDON
 	body_data  11,  346, BIPEDAL_TAIL, PINK   ; CHANSEY
 	body_data  10,  350, HEAD_LEGS,    BLUE   ; TANGELA
-	body_data  22,  800, BIPEDAL_TAIL, BROWN  ; KANGASKHAN
+	; body_data  22,  800, BIPEDAL_TAIL, BROWN  ; KANGASKHAN
 	body_data   4,   80, HEAD_BASE,    BLUE   ; HORSEA
 	body_data  12,  250, HEAD_BASE,    BLUE   ; SEADRA
-	body_data   6,  150, FINS,         RED    ; GOLDEEN
-	body_data  13,  390, FINS,         RED    ; SEAKING
+	; body_data   6,  150, FINS,         RED    ; GOLDEEN
+	; body_data  13,  390, FINS,         RED    ; SEAKING
+	body_data  10,  864, BIPEDAL,      YELLOW   ; MAKUHITA
+	body_data  23, 2538, BIPEDAL,      YELLOW   ; HARIYAMA
+	body_data  18, 3807, BIPEDAL,      GRAY   ; IRONHANDS
 	body_data   8,  345, HEAD_BASE,    BROWN  ; STARYU
 	body_data  11,  800, HEAD_BASE,    PURPLE ; STARMIE
 	body_data  13,  545, BIPEDAL,      PINK   ; MR__MIME
@@ -254,7 +258,8 @@ PokemonBodyData:
 	body_data   6,  120, FINS,         GRAY   ; REMORAID
 	body_data   9,  285, TENTACLES,    RED    ; OCTILLERY
 	body_data   9,  160, WINGS,        RED    ; DELIBIRD
-	body_data  21, 2200, WINGS,        PURPLE ; MANTINE
+	; body_data  21, 2200, WINGS,        PURPLE ; MANTINE
+	body_data  14,    4, HEAD,         GRAY   ; FLUTTER MANE
 	body_data  17,  505, WINGS,        GRAY   ; SKARMORY
 	body_data   6,  108, QUADRUPED,    BLACK  ; HOUNDOUR
 	body_data  14,  350, QUADRUPED,    BLACK  ; HOUNDOOM
@@ -291,10 +296,12 @@ PokemonBodyData:
 	body_data   6,  130, BIPEDAL,      PINK   ; MIME_JR_
 	body_data   6,  244, BIPEDAL,      PINK   ; HAPPINY
 	body_data   6, 1050, BIPEDAL,      BLACK  ; MUNCHLAX
-	body_data  10,  650, WINGS,        BLUE   ; MANTYKE
+	; body_data  10,  650, WINGS,        BLUE   ; MANTYKE
+	body_data  10, 1080, HEAD,        PURPLE   ; SPIRITOMB
 	body_data  11,  340, BIPEDAL_TAIL, BLACK  ; WEAVILE
 	body_data  12, 1800, HEAD_ARMS,    GRAY   ; MAGNEZONE
-	body_data  17, 1400, BIPEDAL,      PINK   ; LICKILICKY
+	; body_data  17, 1400, BIPEDAL,      PINK   ; LICKILICKY
+	body_data   4,   28, SERPENTINE,   YELLOW   ; MIMIKYU
 	body_data  24, 2828, BIPEDAL_TAIL, GRAY   ; RHYPERIOR
 	body_data  20, 1286, BIPEDAL,      BLUE   ; TANGROWTH
 	body_data  18, 1386, BIPEDAL_TAIL, YELLOW ; ELECTIVIRE
@@ -320,6 +327,18 @@ PokemonBodyData:
 	body_data  32, 1600, QUADRUPED,    YELLOW ; FARIGIRAF
 	body_data  18, 2230, QUADRUPED,    BROWN  ; CLODSIRE
 	body_data  12,  560, BIPEDAL_TAIL, GRAY   ; ANNIHILAPE
+	body_data  03,    3, HEAD,         RED    ; ROTOM
+	body_data  02,    3, SERPENTINE,   WHITE  ; TYNAMO
+	body_data  12,  220, SERPENTINE,   BLUE   ; EELEKTRIK
+	body_data  21,  805, SERPENTINE,   BLUE   ; EELEKTROSS
+	body_data  38, 1000, BIPEDAL_TAIL, BLACK  ; XURKITREE
+	; body_data  05,   20, SERPENTINE,   GREEN  ; DREEPY
+	; body_data  14,  110, SERPENTINE,   GREEN  ; DRAKLOAK
+	; body_data  30,  500, SERPENTINE,   GREEN  ; DRAGAPULT
+	; body_data  16,  630, QUADRUPED,    GREEN  ; CYCLIZAR
+	; body_data  25, 3030, BIPEDAL_TAIL, RED    ; KORAIDON
+	; body_data  35, 2400, QUADRUPED,    PURPLE ; MIRAIDON
+	; body_data  32, 3200, QUADRUPED,    WHITE  ; ARCEUS
 	assert_table_length NUM_SPECIES
 
 	body_data  65, 2350, SERPENTINE,   RED    ; GYARADOS (GYARADOS_RED_FORM)

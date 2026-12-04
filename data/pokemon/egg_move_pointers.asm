@@ -96,6 +96,7 @@ EggSpeciesMovesPointers::
 	dw SlowpokePlainEggSpeciesMoves     ; Slowbro
 	dw MagnemiteEggSpeciesMoves         ; Magnemite
 	dw MagnemiteEggSpeciesMoves         ; Magneton
+	dw MagnemiteEggSpeciesMoves         ; SandyShocks
 	dw FarfetchDPlainEggSpeciesMoves    ; FarfetchD
 	; dw DoduoEggSpeciesMoves             ; Doduo
 	; dw DoduoEggSpeciesMoves             ; Dodrio
@@ -127,18 +128,21 @@ EggSpeciesMovesPointers::
 	dw CuboneEggSpeciesMoves            ; Marowak
 	dw TyrogueEggSpeciesMoves           ; Hitmonlee
 	dw TyrogueEggSpeciesMoves           ; Hitmonchan
-	dw LickitungEggSpeciesMoves         ; Lickitung
+	; dw LickitungEggSpeciesMoves         ; Lickitung
 	dw KoffingEggSpeciesMoves           ; Koffing
 	dw KoffingEggSpeciesMoves           ; Weezing
 	dw RhyhornEggSpeciesMoves           ; Rhyhorn
 	dw RhyhornEggSpeciesMoves           ; Rhydon
 	dw HappinyEggSpeciesMoves           ; Chansey
 	dw TangelaEggSpeciesMoves           ; Tangela
-	dw KangaskhanEggSpeciesMoves        ; Kangaskhan
+	; dw KangaskhanEggSpeciesMoves        ; Kangaskhan
 	dw HorseaEggSpeciesMoves            ; Horsea
 	dw HorseaEggSpeciesMoves            ; Seadra
-	dw GoldeenEggSpeciesMoves           ; Goldeen
-	dw GoldeenEggSpeciesMoves           ; Seaking
+	; dw GoldeenEggSpeciesMoves           ; Goldeen
+	; dw GoldeenEggSpeciesMoves           ; Seaking
+	dw MakuhitaEggSpeciesMoves         ; Makuhita
+	dw MakuhitaEggSpeciesMoves         ; Hariyama
+	dw MakuhitaEggSpeciesMoves         ; Iron Hands
 	dw StaryuEggSpeciesMoves            ; Staryu
 	dw StaryuEggSpeciesMoves           ; Starmie
 	dw MimeJrEggSpeciesMoves            ; Mr.Mime
@@ -247,7 +251,8 @@ EggSpeciesMovesPointers::
 	dw RemoraidEggSpeciesMoves          ; Remoraid
 	dw RemoraidEggSpeciesMoves          ; Octillery
 	dw DelibirdEggSpeciesMoves          ; Delibird
-	dw MantykeEggSpeciesMoves           ; Mantine
+	; dw MantykeEggSpeciesMoves           ; Mantine
+	dw MisdreavusEggSpeciesMoves        ; FlutterMane
 	dw SkarmoryEggSpeciesMoves          ; Skarmory
 	dw HoundourEggSpeciesMoves          ; Houndour
 	dw HoundourEggSpeciesMoves          ; Houndoom
@@ -284,10 +289,12 @@ EggSpeciesMovesPointers::
 	dw MimeJrEggSpeciesMoves            ; Mime Jr.
 	dw HappinyEggSpeciesMoves           ; Happiny
 	dw MunchlaxEggSpeciesMoves          ; Munchlax
-	dw MantykeEggSpeciesMoves           ; Mantyke
+	; dw MantykeEggSpeciesMoves           ; Mantyke
+	dw NoEggSpeciesMoves                ; Spiritomb
 	dw SneaselEggSpeciesMoves           ; Weavile
 	dw MagnemiteEggSpeciesMoves         ; Magnezone
-	dw LickitungEggSpeciesMoves         ; Lickilicky
+	; dw LickitungEggSpeciesMoves         ; Lickilicky
+	dw MimikyuEggSpeciesMoves         ; Mimikyu
 	dw RhyhornEggSpeciesMoves           ; Rhyperior
 	dw TangelaEggSpeciesMoves           ; Tangrowth
 	dw ElekidEggSpeciesMoves            ; Electivire
@@ -313,6 +320,18 @@ EggSpeciesMovesPointers::
 	dw GirafarigEggSpeciesMoves         ; Farigiraf
 	dw WooperPaldeanEggSpeciesMoves     ; Clodsire
 	dw MankeyEggSpeciesMoves            ; Annihilape
+	dw RotomEggSpeciesMoves             ; Rotom
+	dw TynamoEggSpeciesMoves            ; Tynamo
+	dw TynamoEggSpeciesMoves            ; Eelektrik
+	dw TynamoEggSpeciesMoves            ; Eelektross
+	dw NoEggSpeciesMoves                ; Xurkitree
+	; dw DreepyEggSpeciesMoves            ; Dreepy
+	; dw DreepyEggSpeciesMoves            ; Drakloak
+	; dw DreepyEggSpeciesMoves            ; Dragapult 
+	; dw NoEggSpeciesMoves                ; Cyclizar
+	; dw NoEggSpeciesMoves                ; Koraidon
+	; dw NoEggSpeciesMoves                ; Miraidon 
+	; dw NoEggSpeciesMoves                ; Arceus
 	assert_table_length NUM_SPECIES
 
 	dw MagikarpEggSpeciesMoves          ; Gyarados (Red Form)

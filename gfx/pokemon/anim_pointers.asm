@@ -96,6 +96,7 @@ AnimationPointers:
 	dw SlowbroPlainAnimation
 	dw MagnemiteAnimation
 	dw MagnetonAnimation
+	dw SandyShocksAnimation
 	dw FarfetchDPlainAnimation
 	; dw DoduoAnimation
 	; dw DodrioAnimation
@@ -127,18 +128,21 @@ AnimationPointers:
 	dw MarowakPlainAnimation
 	dw HitmonleeAnimation
 	dw HitmonchanAnimation
-	dw LickitungAnimation
+	; dw LickitungAnimation
 	dw KoffingAnimation
 	dw WeezingPlainAnimation
 	dw RhyhornAnimation
 	dw RhydonAnimation
 	dw ChanseyAnimation
 	dw TangelaAnimation
-	dw KangaskhanAnimation
+	; dw KangaskhanAnimation
 	dw HorseaAnimation
 	dw SeadraAnimation
-	dw GoldeenAnimation
-	dw SeakingAnimation
+	; dw GoldeenAnimation
+	; dw SeakingAnimation
+	dw MakuhitaAnimation
+	dw HariyamaAnimation
+	dw IronHandsAnimation
 	dw StaryuAnimation
 	dw StarmieAnimation
 	dw MrMimePlainAnimation
@@ -247,7 +251,8 @@ AnimationPointers:
 	dw RemoraidAnimation
 	dw OctilleryAnimation
 	dw DelibirdAnimation
-	dw MantineAnimation
+	; dw MantineAnimation
+	dw FlutterManeAnimation
 	dw SkarmoryAnimation
 	dw HoundourAnimation
 	dw HoundoomAnimation
@@ -284,10 +289,12 @@ AnimationPointers:
 	dw MimeJrAnimation
 	dw HappinyAnimation
 	dw MunchlaxAnimation
-	dw MantykeAnimation
+	; dw MantykeAnimation
+	dw SpiritombAnimation
 	dw WeavileAnimation
 	dw MagnezoneAnimation
-	dw LickilickyAnimation
+	; dw LickilickyAnimation
+	dw MimikyuAnimation
 	dw RhyperiorAnimation
 	dw TangrowthAnimation
 	dw ElectivireAnimation
@@ -313,6 +320,18 @@ AnimationPointers:
 	dw FarigirafAnimation
 	dw ClodsireAnimation
 	dw AnnihilapeAnimation
+	dw RotomAnimation
+	dw TynamoAnimation
+	dw EelektrikAnimation
+	dw EelektrossAnimation
+	dw XurkitreeAnimation
+	; dw DreepyAnimation
+	; dw DrakloakAnimation
+	; dw DragapultAnimation
+	; dw CyclizarAnimation
+	; dw KoraidonAnimation
+	; dw MiraidonAnimation
+	; dw ArceusAnimation
 	assert_table_length NUM_SPECIES
 
 	dw UnownBAnimation

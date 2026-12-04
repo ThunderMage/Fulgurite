@@ -58,23 +58,23 @@
 
 	def_water_wildmons MOUNT_MORTAR_1F_OUTSIDE
 	db 4 percent ; encounter rate
-	wildmon 20, GOLDEEN
+	wildmon 20, REMORAID
 	wildmon 20, MARILL
-	wildmon 20, SEAKING
+	wildmon 20, OCTILLERY
 	end_water_wildmons
 
 	def_water_wildmons MOUNT_MORTAR_2F_INSIDE
 	db 2 percent ; encounter rate
-	wildmon 20, GOLDEEN
+	wildmon 20, REMORAID
 	wildmon 25, MARILL
-	wildmon 25, SEAKING
+	wildmon 25, OCTILLERY
 	end_water_wildmons
 
 	def_water_wildmons MOUNT_MORTAR_B1F
 	db 2 percent ; encounter rate
-	wildmon 15, GOLDEEN
+	wildmon 15, REMORAID
 	wildmon 20, MARILL
-	wildmon 20, SEAKING
+	wildmon 20, OCTILLERY
 	end_water_wildmons
 
 	def_water_wildmons WHIRL_ISLAND_SW
@@ -185,15 +185,15 @@
 	def_water_wildmons ROUTE_41
 	db 3 percent ; encounter rate
 	wildmon 20, TENTACOOL
-	wildmon 20, MANTINE
+	wildmon 20, STARYU
 	wildmon 20, REMORAID
 	end_water_wildmons
 
 	def_water_wildmons ROUTE_42
 	db 4 percent ; encounter rate
-	wildmon 20, GOLDEEN
-	wildmon 20, GOLDEEN
-	wildmon 20, SEAKING
+	wildmon 20, REMORAID
+	wildmon 20, REMORAID
+	wildmon 20, OCTILLERY
 	end_water_wildmons
 
 	def_water_wildmons ROUTE_43
@@ -255,7 +255,7 @@
 	def_water_wildmons CIANWOOD_CITY
 	db 6 percent ; encounter rate
 	wildmon 20, TENTACOOL
-	wildmon 20, MANTINE
+	wildmon 20, STARYU
 	wildmon 20, REMORAID
 	end_water_wildmons
 
@@ -394,8 +394,8 @@
 
 	def_water_wildmons RUGGED_ROAD_SOUTH
 	db 6 percent ; encounter rate
-	wildmon LEVEL_FROM_BADGES - 5, GOLDEEN
-	wildmon LEVEL_FROM_BADGES + 0, SEAKING
+	wildmon LEVEL_FROM_BADGES - 5, REMORAID
+	wildmon LEVEL_FROM_BADGES + 0, OCTILLERY
 	wildmon LEVEL_FROM_BADGES + 5, QWILFISH, HISUIAN_FORM
 	end_water_wildmons
 

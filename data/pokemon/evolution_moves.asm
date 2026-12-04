@@ -96,6 +96,7 @@ EvolutionMoves::
 	db DEFENSE_CURL ; SLOWBRO
 	db NO_MOVE      ; MAGNEMITE
 	db TRI_ATTACK   ; MAGNETON
+	db MUD_SLAP		; SANDY SHOCKS
 	db NO_MOVE      ; FARFETCH_D
 	; db NO_MOVE      ; DODUO
 	; db TRI_ATTACK   ; DODRIO
@@ -127,18 +128,21 @@ EvolutionMoves::
 	db SWORDS_DANCE ; MAROWAK
 	db DOUBLE_KICK  ; HITMONLEE
 	db DIZZY_PUNCH  ; HITMONCHAN
-	db NO_MOVE      ; LICKITUNG
+	; db NO_MOVE      ; LICKITUNG
 	db NO_MOVE      ; KOFFING
 	db NO_MOVE      ; WEEZING
 	db NO_MOVE      ; RHYHORN
 	db OUTRAGE      ; RHYDON
 	db NO_MOVE      ; CHANSEY
 	db NO_MOVE      ; TANGELA
-	db NO_MOVE      ; KANGASKHAN
+	; db NO_MOVE      ; KANGASKHAN
 	db NO_MOVE      ; HORSEA
 	db NO_MOVE      ; SEADRA
-	db NO_MOVE      ; GOLDEEN
-	db NO_MOVE      ; SEAKING
+	; db NO_MOVE      ; GOLDEEN
+	; db NO_MOVE      ; SEAKING
+	db NO_MOVE		; MAKUHITA
+	db NO_MOVE		; HARIYAMA
+	db THUNDERPUNCH ; IRON HANDS
 	db NO_MOVE      ; STARYU
 	db NO_MOVE      ; STARMIE
 	db NO_MOVE      ; MR__MIME
@@ -251,7 +255,8 @@ EvolutionMoves::
 	db NO_MOVE      ; REMORAID
 	db OCTAZOOKA    ; OCTILLERY
 	db NO_MOVE      ; DELIBIRD
-	db NO_MOVE      ; MANTINE
+	; db NO_MOVE      ; MANTINE
+	db MOONBLAST	; FLUTTER MANE
 	db NO_MOVE      ; SKARMORY
 	db NO_MOVE      ; HOUNDOUR
 	db NO_MOVE      ; HOUNDOOM
@@ -288,10 +293,12 @@ EvolutionMoves::
 	db NO_MOVE      ; MIME_JR_
 	db NO_MOVE      ; HAPPINY
 	db NO_MOVE      ; MUNCHLAX
-	db NO_MOVE      ; MANTYKE
+	; db NO_MOVE      ; MANTYKE
+	db NO_MOVE		; SPIRITOMB
 	db NO_MOVE      ; WEAVILE
-	db TRI_ATTACK   ; MAGNEZONE
-	db NO_MOVE      ; LICKILICKY
+	db VOLT_SWITCH  ; MAGNEZONE
+	; db NO_MOVE      ; LICKILICKY
+	db NO_MOVE 		; MIMIKYU
 	db OUTRAGE      ; RHYPERIOR
 	db NO_MOVE      ; TANGROWTH
 	db CLOSE_COMBAT ; ELECTIVIRE
@@ -317,6 +324,18 @@ EvolutionMoves::
 	db NO_MOVE      ; FARIGIRAF
 	db MEGAHORN     ; CLODSIRE
 	db SHADOW_CLAW  ; ANNIHILAPE
+	db NO_MOVE      ; ROTOM
+	db NO_MOVE      ; TYNAMO
+	db BITE         ; EELEKTRIK
+	db WATERFALL    ; EELEKTROSS
+	db NO_MOVE      ; XURKITREE
+	; db NO_MOVE      ; DREEPY
+	; db DRAGON_PULSE ; DRAKLOAK
+	; db DRAGON_CLAW  ; DRAGAPULT
+	; db NO_MOVE      ; CYCLIZAR
+	; db NO_MOVE      ; KORAIDON
+	; db NO_MOVE      ; MIRAIDON
+	; db NO_MOVE      ; ARCEUS
 	assert_table_length NUM_SPECIES
 
 	db BITE         ; GYARADOS, GYARADOS_RED_FORM
