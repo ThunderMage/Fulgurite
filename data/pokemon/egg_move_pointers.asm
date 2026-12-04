@@ -325,13 +325,13 @@ EggSpeciesMovesPointers::
 	dw TynamoEggSpeciesMoves            ; Eelektrik
 	dw TynamoEggSpeciesMoves            ; Eelektross
 	dw NoEggSpeciesMoves                ; Xurkitree
-	; dw DreepyEggSpeciesMoves            ; Dreepy
-	; dw DreepyEggSpeciesMoves            ; Drakloak
-	; dw DreepyEggSpeciesMoves            ; Dragapult 
-	; dw NoEggSpeciesMoves                ; Cyclizar
-	; dw NoEggSpeciesMoves                ; Koraidon
-	; dw NoEggSpeciesMoves                ; Miraidon 
-	; dw NoEggSpeciesMoves                ; Arceus
+	dw DreepyEggSpeciesMoves            ; Dreepy
+	dw DreepyEggSpeciesMoves            ; Drakloak
+	dw DreepyEggSpeciesMoves            ; Dragapult 
+	dw NoEggSpeciesMoves                ; Cyclizar
+	dw NoEggSpeciesMoves                ; Koraidon
+	dw NoEggSpeciesMoves                ; Miraidon 
+	dw NoEggSpeciesMoves                ; Arceus
 	assert_table_length NUM_SPECIES
 
 	dw MagikarpEggSpeciesMoves          ; Gyarados (Red Form)

@@ -329,13 +329,13 @@ PokemonPicPointers::
 	pics Eelektrik
 	pics Eelektross
 	pics Xurkitree
-	; pics Dreepy
-	; pics Drakloak
-	; pics Dragapult
-	; pics Cyclizar
-	; pics Koraidon
-	; pics Miraidon
-	; pics Arceus
+	pics Dreepy
+	pics Drakloak
+	pics Dragapult
+	pics Cyclizar
+	pics Koraidon
+	pics Miraidon
+	pics Arceus
 	assert_table_length NUM_SPECIES
 
 	pics UnownB

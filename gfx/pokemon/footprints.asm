@@ -23,7 +23,7 @@ CursolaFootprint:: INCBIN "gfx/footprints/corsola_cursola.1bpp.lzp"
 BlankFootprint::
 AraquanidFootprint::
 ArbokFootprint::
-; ArceusFootprint::
+ArceusFootprint::
 ArmarougeFootprint::
 BellossomFootprint::
 CeruledgeFootprint::
@@ -32,16 +32,16 @@ ChinchouFootprint::
 CloysterFootprint::
 CradilyFootprint::
 CrobatFootprint::
-; CyclizarFootprint::
+CyclizarFootprint::
 ; DewgongFootprint::
 DewpiderFootprint::
 DiglettFootprint::
 DittoFootprint::
-; DragapultFootprint::
+DragapultFootprint::
 DragonairFootprint::
-; DrakloakFootprint::
+DrakloakFootprint::
 DratiniFootprint::
-; DreepyFootprint::
+DreepyFootprint::
 DudunsparceFootprint::
 DugtrioFootprint::
 DunsparceFootprint::
@@ -71,7 +71,7 @@ JynxFootprint::
 KakunaFootprint::
 KingdraFootprint::
 KoffingFootprint::
-; KoraidonFootprint::
+KoraidonFootprint::
 LanturnFootprint::
 LaprasFootprint::
 LarvestaFootprint::
@@ -85,7 +85,7 @@ MakuhitaFootprint::
 ; MetapodFootprint::
 ; MiloticFootprint::
 MimikyuFootprint::
-; MiraidonFootprint::
+MiraidonFootprint::
 MisdreavusFootprint::
 MismagiusFootprint::
 MukFootprint::

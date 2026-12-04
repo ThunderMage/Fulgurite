@@ -326,13 +326,13 @@ PokedexDataPointerTable:
 	dba EelektrikPokedexEntry
 	dba EelektrossPokedexEntry
 	dba XurkitreePokedexEntry
-	; dba DreepyPokedexEntry
-	; dba DrakloakPokedexEntry
-	; dba DragapultPokedexEntry
-	; dba CyclizarPokedexEntry
-	; dba KoraidonPokedexEntry
-	; dba MiraidonPokedexEntry
-	; dba ArceusPokedexEntry
+	dba DreepyPokedexEntry
+	dba DrakloakPokedexEntry
+	dba DragapultPokedexEntry
+	dba CyclizarPokedexEntry
+	dba KoraidonPokedexEntry
+	dba MiraidonPokedexEntry
+	dba ArceusPokedexEntry
 	assert_table_length NUM_SPECIES
 
 	dba GyaradosRedPokedexEntry

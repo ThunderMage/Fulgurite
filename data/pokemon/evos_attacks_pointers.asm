@@ -329,13 +329,13 @@ EvosAttacksPointers::
 	dw EelektrikEvosAttacks
 	dw EelektrossEvosAttacks
 	dw XurkitreeEvosAttacks
-	; dw DreepyEvosAttacks
-	; dw DrakloakEvosAttacks
-	; dw DragapultEvosAttacks
-	; dw CyclizarEvosAttacks
-	; dw KoraidonEvosAttacks
-	; dw MiraidonEvosAttacks
-	; dw ArceusEvosAttacks
+	dw DreepyEvosAttacks
+	dw DrakloakEvosAttacks
+	dw DragapultEvosAttacks
+	dw CyclizarEvosAttacks
+	dw KoraidonEvosAttacks
+	dw MiraidonEvosAttacks
+	dw ArceusEvosAttacks
 	assert_table_length NUM_SPECIES
 
 	dw GyaradosEvosAttacks

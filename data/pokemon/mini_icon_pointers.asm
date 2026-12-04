@@ -329,13 +329,13 @@ MiniIconPointers:
 	mini_icon Eelektrik
 	mini_icon Eelektross
 	mini_icon Xurkitree
-	; mini_icon Dreepy
-	; mini_icon Drakloak
-	; mini_icon Dragapult
-	; mini_icon Cyclizar
-	; mini_icon Koraidon
-	; mini_icon Miraidon
-	; mini_icon Arceus
+	mini_icon Dreepy
+	mini_icon Drakloak
+	mini_icon Dragapult
+	mini_icon Cyclizar
+	mini_icon Koraidon
+	mini_icon Miraidon
+	mini_icon Arceus
 	assert_table_length NUM_SPECIES
 
 	mini_icon UnownB

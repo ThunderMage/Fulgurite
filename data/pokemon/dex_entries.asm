@@ -3681,71 +3681,71 @@ XurkitreePokedexEntry::
 	next "their limbs stuck"
 	next "into the ground."
 	
-; SECTION "DreepyPokedexEntry", ROMX
-; DreepyPokedexEntry::
-	; db "Lingering@"
-	; db   "After being reborn"
-	; next "as a ghost,"
-	; next "Dreepy wanders"
-	; page "prehistoric sea"
-	; next "areas it used to"
-	; next "inhabit.@"
+SECTION "DreepyPokedexEntry", ROMX
+DreepyPokedexEntry::
+	db "Lingering@"
+	db   "After being reborn"
+	next "as a ghost,"
+	next "Dreepy wanders"
+	page "prehistoric sea"
+	next "areas it used to"
+	next "inhabit.@"
 	
-; SECTION "DrakloakPokedexEntry", ROMX
-; DrakloakPokedexEntry::
-	; db "Caretaker@"
-	; db   "Without a Dreepy"
-	; next "on its head to"
-	; next "care for, it gets"
-	; page "uneasy and seeks"
-	; next "another #mon as"
-	; next "a substitute.@"
+SECTION "DrakloakPokedexEntry", ROMX
+DrakloakPokedexEntry::
+	db "Caretaker@"
+	db   "Without a Dreepy"
+	next "on its head to"
+	next "care for, it gets"
+	page "uneasy and seeks"
+	next "another #mon as"
+	next "a substitute.@"
 	
-; SECTION "DragapultPokedexEntry", ROMX
-; DragapultPokedexEntry::
-	; db "Stealth@"
-	; db   "Dragapult can make"
-	; next "its whole body"
-	; next "transparent by"
-	; page "clearing its mind"
-	; next "and focusing.@"
+SECTION "DragapultPokedexEntry", ROMX
+DragapultPokedexEntry::
+	db "Stealth@"
+	db   "Dragapult can make"
+	next "its whole body"
+	next "transparent by"
+	page "clearing its mind"
+	next "and focusing.@"
 
-; SECTION "CyclizarPokedexEntry", ROMX
-; CyclizarPokedexEntry::
-	; db "Mount@"
-	; db   "Cyclizar stores"
-	; next "energy in its"
-	; next "throat folds,"
-	; page "allowing it to"
-	; next "run very long"
-	; next "distances nonstop."
+SECTION "CyclizarPokedexEntry", ROMX
+CyclizarPokedexEntry::
+	db "Mount@"
+	db   "Cyclizar stores"
+	next "energy in its"
+	next "throat folds,"
+	page "allowing it to"
+	next "run very long"
+	next "distances nonstop."
 	
-; SECTION "KoraidonPokedexEntry", ROMX
-; KoraidonPokedexEntry::
-	; db "Paradox@"
-	; db   "It has similar"
-	; next "characteristics to"
-	; next "a creature desc-"
-	; page "ribed in an old"
-	; next "book as the Winged"
-	; next "King."
+SECTION "KoraidonPokedexEntry", ROMX
+KoraidonPokedexEntry::
+	db "Paradox@"
+	db   "It has similar"
+	next "characteristics to"
+	next "a creature desc-"
+	page "ribed in an old"
+	next "book as the Winged"
+	next "King."
 	
-; SECTION "MiraidonPokedexEntry", ROMX
-; MiraidonPokedexEntry::
-	; db "Paradox@"
-	; db   "Its features match"
-	; next "those of a strange"
-	; next "object recorded in"
-	; page "an old expedition"
-	; next "journal as the"
-	; next "Iron Serpent."
+SECTION "MiraidonPokedexEntry", ROMX
+MiraidonPokedexEntry::
+	db "Paradox@"
+	db   "Its features match"
+	next "those of a strange"
+	next "object recorded in"
+	page "an old expedition"
+	next "journal as the"
+	next "Iron Serpent."
 	
-; SECTION "ArceusPokedexEntry", ROMX
-; ArceusPokedexEntry::
-	; db "Alpha@"
-	; db   "Arceus alone is"
-	; next "He who created all"
-	; next "from nothing,"
-	; page "light from"
-	; next "darkness, and"
-	; next "good from evil."
+SECTION "ArceusPokedexEntry", ROMX
+ArceusPokedexEntry::
+	db "Alpha@"
+	db   "Arceus alone is"
+	next "He who created all"
+	next "from nothing,"
+	page "light from"
+	next "darkness, and"
+	next "good from evil."

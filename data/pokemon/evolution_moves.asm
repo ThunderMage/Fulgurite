@@ -329,13 +329,13 @@ EvolutionMoves::
 	db BITE         ; EELEKTRIK
 	db WATERFALL    ; EELEKTROSS
 	db NO_MOVE      ; XURKITREE
-	; db NO_MOVE      ; DREEPY
-	; db DRAGON_PULSE ; DRAKLOAK
-	; db DRAGON_CLAW  ; DRAGAPULT
-	; db NO_MOVE      ; CYCLIZAR
-	; db NO_MOVE      ; KORAIDON
-	; db NO_MOVE      ; MIRAIDON
-	; db NO_MOVE      ; ARCEUS
+	db NO_MOVE      ; DREEPY
+	db DRAGON_PULSE ; DRAKLOAK
+	db DRAGON_CLAW  ; DRAGAPULT
+	db NO_MOVE      ; CYCLIZAR
+	db NO_MOVE      ; KORAIDON
+	db NO_MOVE      ; MIRAIDON
+	db NO_MOVE      ; ARCEUS
 	assert_table_length NUM_SPECIES
 
 	db BITE         ; GYARADOS, GYARADOS_RED_FORM

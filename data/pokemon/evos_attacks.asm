@@ -6544,120 +6544,120 @@ endc
 	learnset 50, POWER_WHIP
 	learnset 55, ZAP_CANNON
 	
-	; evos_attacks Dreepy
-	; evo_data EVOLVE_LEVEL, 30, DRAKLOAK
-	; learnset 1, DRAGONBREATH
-	; learnset 1, ASTONISH
-	; learnset 1, QUICK_ATTACK 
-	; learnset 1, BITE 
+	evos_attacks Dreepy
+	evo_data EVOLVE_LEVEL, 30, DRAKLOAK
+	learnset 1, DRAGONBREATH
+	learnset 1, ASTONISH
+	learnset 1, QUICK_ATTACK 
+	learnset 1, BITE 
 	
-	; evos_attacks Drakloak
-	; evo_data EVOLVE_LEVEL, 20, DRAGAPULT
-	; learnset 1, DRAGONBREATH
-	; learnset 1, ASTONISH
-	; learnset 1, QUICK_ATTACK 
-	; learnset 1, BITE 
-	; learnset 1, DRAGON_PULSE
-	; learnset 6, DRAGON_RAGE
-	; learnset 12, FEINT_ATTACK 
-	; learnset 18, HEX
-	; learnset 24, AGILITY
-	; learnset 30, HEADBUTT 
-	; learnset 36, U_TURN
-	; learnset 42, DRAGON_DANCE
-	; learnset 48, SHADOW_CLAW
-	; learnset 54, DRAGON_PULSE
-	; learnset 61, DRAGON_CLAW
-	; learnset 66, OUTRAGE
-	; learnset 72, DOUBLE_EDGE
+	evos_attacks Drakloak
+	evo_data EVOLVE_LEVEL, 50, DRAGAPULT
+	learnset 1, DRAGONBREATH
+	learnset 1, ASTONISH
+	learnset 1, QUICK_ATTACK 
+	learnset 1, BITE 
+	learnset 1, DRAGON_PULSE
+	learnset 1, DRAGON_RAGE
+	learnset 1, FEINT_ATTACK 
+	learnset 1, HEX
+	learnset 1, AGILITY
+	learnset 30, HEADBUTT 
+	learnset 36, U_TURN
+	learnset 42, DRAGON_DANCE
+	learnset 48, SHADOW_CLAW
+	learnset 54, DRAGON_PULSE
+	learnset 61, DRAGON_CLAW
+	learnset 66, OUTRAGE
+	learnset 72, DOUBLE_EDGE
 	
-	; evos_attacks Dragapult
-	; learnset 1, DRAGONBREATH
-	; learnset 1, ASTONISH
-	; learnset 1, QUICK_ATTACK 
-	; learnset 1, BITE 
-	; learnset 1, DRAGON_PULSE
-	; learnset 1, DRAGON_CLAW
-	; learnset 6, DRAGON_RAGE
-	; learnset 12, FEINT_ATTACK 
-	; learnset 18, HEX
-	; learnset 24, AGILITY
-	; learnset 30, HEADBUTT 
-	; learnset 36, U_TURN
-	; learnset 42, DRAGON_DANCE
-	; learnset 48, SHADOW_CLAW
-	; learnset 54, DRAGON_PULSE
-	; learnset 63, DRAGON_CLAW
-	; learnset 70, OUTRAGE
-	; learnset 78, DOUBLE_EDGE
+	evos_attacks Dragapult
+	learnset 1, DRAGONBREATH
+	learnset 1, ASTONISH
+	learnset 1, QUICK_ATTACK 
+	learnset 1, BITE 
+	learnset 1, DRAGON_PULSE
+	learnset 1, DRAGON_CLAW
+	learnset 1, DRAGON_RAGE
+	learnset 1, FEINT_ATTACK 
+	learnset 1, HEX
+	learnset 1, AGILITY
+	learnset 1, HEADBUTT 
+	learnset 1, U_TURN
+	learnset 1, DRAGON_DANCE
+	learnset 1, SHADOW_CLAW
+	learnset 54, DRAGON_PULSE
+	learnset 61, DRAGON_CLAW
+	learnset 66, OUTRAGE
+	learnset 72, DOUBLE_EDGE
 	
-	; evos_attacks Cyclizar
-	; learnset 1,  TACKLE
-	; learnset 1,  GROWL
-	; learnset 7,  RAPID_SPIN
-	; learnset 11, SUBSTITUTE
-	; learnset 14, DRAGON_RAGE
-	; learnset 18, QUICK_ATTACK
-	; learnset 23, BITE
-	; learnset 27, U_TURN
-	; learnset 31, BATON_PASS
-	; learnset 36, DRAGON_CLAW
-	; learnset 40, DRAGON_DANCE
-	; learnset 45, DRAGON_PULSE
-	; learnset 51, DOUBLE_EDGE
-	; learnset 57, OUTRAGE
+	evos_attacks Cyclizar
+	learnset 1,  TACKLE
+	learnset 1,  GROWL
+	learnset 7,  RAPID_SPIN
+	learnset 11, SUBSTITUTE
+	learnset 14, DRAGON_RAGE
+	learnset 18, QUICK_ATTACK
+	learnset 23, BITE
+	learnset 27, U_TURN
+	learnset 31, BATON_PASS
+	learnset 36, DRAGON_CLAW
+	learnset 40, DRAGON_DANCE
+	learnset 45, DRAGON_PULSE
+	learnset 51, DOUBLE_EDGE
+	learnset 57, OUTRAGE
 	
 	
-	; evos_attacks Koraidon
-	; learnset 1,  SUNNY_DAY
-	; learnset 1,  DRAGON_RAGE
-	; learnset 7,  ROCK_SMASH
-	; learnset 14, ANCIENTPOWER
-	; learnset 21, DRAIN_PUNCH
-	; learnset 28, BRICK_BREAK
-	; learnset 35, AGILITY
-	; learnset 42, DRAGON_CLAW
-	; learnset 49, FLAME_CHARGE
-	; learnset 56, CROSS_CHOP
-	; learnset 63, BULK_UP
-	; learnset 70, COUNTER
-	; learnset 77, OUTRAGE
-	; learnset 84, CLOSE_COMBAT
-	; learnset 91, FLARE_BLITZ
-	; learnset 98, GIGA_IMPACT
+	evos_attacks Koraidon
+	learnset 1,  SUNNY_DAY
+	learnset 1,  DRAGON_RAGE
+	learnset 7,  ROCK_SMASH
+	learnset 11, ANCIENTPOWER
+	learnset 18, DRAIN_PUNCH
+	learnset 23, BRICK_BREAK
+	learnset 27, AGILITY
+	learnset 31, DRAGON_CLAW
+	learnset 36, FLAME_CHARGE
+	learnset 40, CROSS_CHOP
+	learnset 45, BULK_UP
+	learnset 51, COUNTER
+	learnset 57, OUTRAGE
+	learnset 60, CLOSE_COMBAT
+	learnset 64, FLARE_BLITZ
+	learnset 70, GIGA_IMPACT
 	
-	; evos_attacks Miraidon
-	; learnset 1, RAIN_DANCE
-	; learnset 1, THUNDERSHOCK
-	; learnset 1, DRAGONBREATH
-	; learnset 7, SPARK
-	; learnset 14, THUNDER_WAVE
-	; learnset 21, THUNDERBOLT
-	; learnset 28, VOLT_SWITCH
-	; learnset 35, AGILITY
-	; learnset 42, DRAGON_PULSE
-	; learnset 49, POWER_GEM
-	; learnset 56, THUNDER
-	; learnset 63, CALM_MIND
-	; learnset 70, MIRROR_COAT
-	; learnset 77, OUTRAGE
-	; learnset 84, ZAP_CANNON
-	; learnset 91, ENERGY_BALL
-	; learnset 98, HYPER_BEAM
+	evos_attacks Miraidon
+	learnset 1, RAIN_DANCE
+	learnset 1, THUNDERSHOCK
+	learnset 1, DRAGONBREATH
+	learnset 7, SPARK
+	learnset 11, THUNDER_WAVE
+	learnset 18, THUNDERBOLT
+	learnset 23, VOLT_SWITCH
+	learnset 27, AGILITY
+	learnset 31, DRAGON_PULSE
+	learnset 36, POWER_GEM
+	learnset 40, THUNDER
+	learnset 45, CALM_MIND
+	learnset 51, MIRROR_COAT
+	learnset 57, OUTRAGE
+	learnset 60, ZAP_CANNON
+	learnset 64, ENERGY_BALL
+	learnset 70, HYPER_BEAM
 	
-	; evos_attacks Arceus
-	; learnset 1,  SEISMIC_TOSS
-	; learnset 1,  METRONOME
-	; learnset 10, SAFEGUARD
-	; learnset 20, EARTH_POWER
-	; learnset 30, HYPER_VOICE
-	; learnset 40, EXTREMESPEED
-	; learnset 50, ENCORE
-	; learnset 60, FUTURE_SIGHT
-	; learnset 70, RECOVER
-	; learnset 80, HYPER_BEAM
-	; learnset 90, PERISH_SONG
-	; learnset 100, SPORE
+	evos_attacks Arceus
+	learnset 1,  SEISMIC_TOSS
+	learnset 1,  METRONOME
+	learnset 10, SAFEGUARD
+	learnset 20, EARTH_POWER
+	learnset 30, HYPER_VOICE
+	learnset 40, EXTREMESPEED
+	learnset 50, ENCORE
+	learnset 60, FUTURE_SIGHT
+	learnset 70, RECOVER
+	learnset 80, HYPER_BEAM
+	learnset 90, PERISH_SONG
+	learnset 100, SPORE
 
 	; Also terminates previous mon's learnset
 	EggEvosAttacks:

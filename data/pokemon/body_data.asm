@@ -332,13 +332,13 @@ PokemonBodyData:
 	body_data  12,  220, SERPENTINE,   BLUE   ; EELEKTRIK
 	body_data  21,  805, SERPENTINE,   BLUE   ; EELEKTROSS
 	body_data  38, 1000, BIPEDAL_TAIL, BLACK  ; XURKITREE
-	; body_data  05,   20, SERPENTINE,   GREEN  ; DREEPY
-	; body_data  14,  110, SERPENTINE,   GREEN  ; DRAKLOAK
-	; body_data  30,  500, SERPENTINE,   GREEN  ; DRAGAPULT
-	; body_data  16,  630, QUADRUPED,    GREEN  ; CYCLIZAR
-	; body_data  25, 3030, BIPEDAL_TAIL, RED    ; KORAIDON
-	; body_data  35, 2400, QUADRUPED,    PURPLE ; MIRAIDON
-	; body_data  32, 3200, QUADRUPED,    WHITE  ; ARCEUS
+	body_data  05,   20, SERPENTINE,   GREEN  ; DREEPY
+	body_data  14,  110, SERPENTINE,   GREEN  ; DRAKLOAK
+	body_data  30,  500, SERPENTINE,   GREEN  ; DRAGAPULT
+	body_data  16,  630, QUADRUPED,    GREEN  ; CYCLIZAR
+	body_data  25, 3030, BIPEDAL_TAIL, RED    ; KORAIDON
+	body_data  35, 2400, QUADRUPED,    PURPLE ; MIRAIDON
+	body_data  32, 3200, QUADRUPED,    WHITE  ; ARCEUS
 	assert_table_length NUM_SPECIES
 
 	body_data  65, 2350, SERPENTINE,   RED    ; GYARADOS (GYARADOS_RED_FORM)

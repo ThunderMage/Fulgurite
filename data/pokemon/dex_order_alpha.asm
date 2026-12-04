@@ -12,7 +12,7 @@ AlphabeticalPokedexOrder:
 	dp ARAQUANID
 	dp ARBOK
 	dp ARCANINE
-	; dp ARCEUS
+	dp ARCEUS
 	dp ARIADOS
 	dp ARMAROUGE
 	dp ARTICUNO
@@ -48,7 +48,7 @@ AlphabeticalPokedexOrder:
 	dp CROCONAW
 	dp CUBONE
 	dp CURSOLA
-	; dp CYCLIZAR
+	dp CYCLIZAR
 	dp CYNDAQUIL
 	dp DELIBIRD
 	; dp DEWGONG
@@ -58,12 +58,12 @@ AlphabeticalPokedexOrder:
 	; dp DODRIO
 	; dp DODUO
 	dp DONPHAN
-	; dp DRAGAPULT
+	dp DRAGAPULT
 	dp DRAGONAIR
 	dp DRAGONITE
-	; dp DRAKLOAK
+	dp DRAKLOAK
 	dp DRATINI
-	; dp DREEPY
+	dp DREEPY
 	dp DROWZEE
 	dp DUDUNSPARCE
 	dp DUGTRIO
@@ -143,7 +143,7 @@ AlphabeticalPokedexOrder:
 	dp KINGLER
 	dp KLEAVOR
 	dp KOFFING
-	; dp KORAIDON
+	dp KORAIDON
 	dp KRABBY
 	dp LANTURN
 	dp LAPRAS
@@ -184,7 +184,7 @@ AlphabeticalPokedexOrder:
 	dp MILTANK
 	dp MIME_JR_
 	dp MIMIKYU
-	; dp MIRAIDON
+	dp MIRAIDON
 	dp MISDREAVUS
 	dp MISMAGIUS
 	dp MOLTRES

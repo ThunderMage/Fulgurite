@@ -350,13 +350,13 @@
 	const EELEKTRIK  ; 
 	const EELEKTROSS ; 
 	const XURKITREE  ;
-	; const DREEPY     ; 
-	; const DRAKLOAK   ; 
-	; const DRAGAPULT  ; 
-	; const CYCLIZAR   ; 
-	; const KORAIDON   ; 
-	; const MIRAIDON   ; 
-	; const ARCEUS     ; 
+	const DREEPY     ; 
+	const DRAKLOAK   ; 
+	const DRAGAPULT  ; 
+	const CYCLIZAR   ; 
+	const KORAIDON   ; 
+	const MIRAIDON   ; 
+	const ARCEUS     ; 
 DEF NUM_SPECIES EQU const_value - 1 ; 123
 DEF NUM_POKEMON EQU NUM_SPECIES - (2 * HIGH(NUM_SPECIES)) ; 121
 

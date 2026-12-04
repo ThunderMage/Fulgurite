@@ -325,13 +325,13 @@ BitmasksPointers:
 	dw EelektrikBitmasks
 	dw EelektrossBitmasks
 	dw XurkitreeBitmasks
-	; dw DreepyBitmasks
-	; dw DrakloakBitmasks
-	; dw DragapultBitmasks
-	; dw CyclizarBitmasks
-	; dw KoraidonBitmasks
-	; dw MiraidonBitmasks
-	; dw ArceusBitmasks
+	dw DreepyBitmasks
+	dw DrakloakBitmasks
+	dw DragapultBitmasks
+	dw CyclizarBitmasks
+	dw KoraidonBitmasks
+	dw MiraidonBitmasks
+	dw ArceusBitmasks
 	assert_table_length NUM_SPECIES
 
 	dw UnownBBitmasks

@@ -324,11 +324,11 @@ endc
 	db  20,  44 ; Eelektrik
 	db  45, 100 ; Eelektross
 	db  40, 100 ; Xurkitree
-	; db   1,  29 ; Dreepy
-	; db  30,  49 ; Drakloak
-	; db  50, 100 ; Dragapult
-	; db  40, 100 ; Cyclizar
-	; db  40, 100 ; Koraidon
-	; db  40, 100 ; Miraidon
-	; db  80, 100 ; Arceus
+	db   1,  29 ; Dreepy
+	db  30,  49 ; Drakloak
+	db  50, 100 ; Dragapult
+	db  40, 100 ; Cyclizar
+	db  40, 100 ; Koraidon
+	db  40, 100 ; Miraidon
+	db  80, 100 ; Arceus
 	assert_table_length NUM_SPECIES

@@ -319,17 +319,17 @@ NewPokedexOrder:
 	dp TYNAMO
 	dp EELEKTRIK
 	dp EELEKTROSS
-	; dp DREEPY
-	; dp DRAKLOAK
-	; dp DRAGAPULT
-	; dp CYCLIZAR
-	; dp KORAIDON
-	; dp MIRAIDON
+	dp DREEPY
+	dp DRAKLOAK
+	dp DRAGAPULT
+	dp CYCLIZAR
+	dp KORAIDON
+	dp MIRAIDON
 	dp LUGIA
 	dp HO_OH
 	dp MEWTWO
 	dp MEW
 	dp CELEBI
 	dp SPIRITOMB
-	; dp ARCEUS
+	dp ARCEUS
 	assert_table_length NUM_POKEMON

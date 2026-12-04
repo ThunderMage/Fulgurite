@@ -325,13 +325,13 @@ FootprintPointers::
 	dw EelektrikFootprint
 	dw EelektrossFootprint
 	dw XurkitreeFootprint
-	; dw DreepyFootprint
-	; dw DrakloakFootprint
-	; dw DragapultFootprint
-	; dw CyclizarFootprint
-	; dw KoraidonFootprint
-	; dw MiraidonFootprint
-	; dw ArceusFootprint
+	dw DreepyFootprint
+	dw DrakloakFootprint
+	dw DragapultFootprint
+	dw CyclizarFootprint
+	dw KoraidonFootprint
+	dw MiraidonFootprint
+	dw ArceusFootprint
 	assert_table_length NUM_SPECIES
 
 	dw GyaradosFootprint

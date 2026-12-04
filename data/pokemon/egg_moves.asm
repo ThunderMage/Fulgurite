@@ -1321,10 +1321,10 @@ MimikyuEggSpeciesMoves:
 	db CURSE
 	db $ff
 
-; DreepyEggSpeciesMoves: 
-	; dp DREEPY, PLAIN_FORM
-	; db DRAGON_PULSE
-	; db $ff
+DreepyEggSpeciesMoves: 
+	dp DREEPY, PLAIN_FORM
+	db DRAGON_PULSE
+	db $ff
 
 NoEggSpeciesMoves:
 	db $ff

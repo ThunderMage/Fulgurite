@@ -325,13 +325,13 @@ AnimationPointers:
 	dw EelektrikAnimation
 	dw EelektrossAnimation
 	dw XurkitreeAnimation
-	; dw DreepyAnimation
-	; dw DrakloakAnimation
-	; dw DragapultAnimation
-	; dw CyclizarAnimation
-	; dw KoraidonAnimation
-	; dw MiraidonAnimation
-	; dw ArceusAnimation
+	dw DreepyAnimation
+	dw DrakloakAnimation
+	dw DragapultAnimation
+	dw CyclizarAnimation
+	dw KoraidonAnimation
+	dw MiraidonAnimation
+	dw ArceusAnimation
 	assert_table_length NUM_SPECIES
 
 	dw UnownBAnimation
