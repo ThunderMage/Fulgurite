@@ -64,8 +64,10 @@ GyaradosFootprint::
 HariyamaFootprint::
 HaunterFootprint::
 HorseaFootprint::
+IronBundleFootprint::
 IronHandsFootprint::
 IronMothFootprint::
+IronThornsFootprint::
 JoltikFootprint:: 
 JynxFootprint::
 KakunaFootprint::

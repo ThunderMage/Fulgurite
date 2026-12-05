@@ -1657,6 +1657,16 @@ DragapultMini::     INCBIN "gfx/minis/Dragapult.2bpp.lzp"
 DragapultMiniMask:: INCBIN "gfx/minis/Dragapult_mask.1bpp.lzp"
 DragapultIcon::     INCBIN "gfx/icons/Dragapult.2bpp.lzp"
 
+SECTION "IronBundle Mini Icon", ROMX
+IronBundleMini::     INCBIN "gfx/minis/IronBundle.2bpp.lzp"
+IronBundleMiniMask:: INCBIN "gfx/minis/IronBundle_mask.1bpp.lzp"
+IronBundleIcon::     INCBIN "gfx/icons/IronBundle.2bpp.lzp"
+
+SECTION "IronThorns Mini Icon", ROMX
+IronThornsMini::     INCBIN "gfx/minis/IronThorns.2bpp.lzp"
+IronThornsMiniMask:: INCBIN "gfx/minis/IronThorns_mask.1bpp.lzp"
+IronThornsIcon::     INCBIN "gfx/icons/IronThorns.2bpp.lzp"
+
 SECTION "Cyclizar Mini Icon", ROMX
 CyclizarMini::     INCBIN "gfx/minis/Cyclizar.2bpp.lzp"
 CyclizarMiniMask:: INCBIN "gfx/minis/Cyclizar_mask.1bpp.lzp"

@@ -3771,6 +3771,26 @@ MiraidonPokedexEntry::
 	next "journal as the"
 	next "Iron Serpent.@"
 	
+SECTION "IronBundlePokedexEntry", ROMX
+IronBundlePokedexEntry::
+	db "Paradox@"
+	db   "A paranormal maga-"
+	next "zine featured an"
+	next "object like this"
+	page "as a robot created"
+	next "by an ancient"
+	next "civilation.@"
+	
+SECTION "IronThornsPokedexEntry", ROMX
+IronThornsPokedexEntry::
+	db "Paradox@"
+	db   "It is similar to"
+	next "what a dubious"
+	next "magazine described"
+	page "as a Tyranitar"
+	next "in the distant"
+	next "future.@"
+	
 SECTION "ArceusPokedexEntry", ROMX
 ArceusPokedexEntry::
 	db "Alpha@"

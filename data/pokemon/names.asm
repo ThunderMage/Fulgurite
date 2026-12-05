@@ -332,6 +332,8 @@ PokemonNames::
 	rawchar "Dreepy@@@@"
 	rawchar "Drakloak@@"
 	rawchar "Dragapult@"
+	rawchar "IronBundle"
+	rawchar "IronThorns"
 	rawchar "Cyclizar@@"
 	rawchar "Koraidon@@"
 	rawchar "Miraidon@@"

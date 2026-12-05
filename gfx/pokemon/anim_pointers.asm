@@ -331,6 +331,8 @@ AnimationPointers:
 	dw DreepyAnimation
 	dw DrakloakAnimation
 	dw DragapultAnimation
+	dw IronBundleAnimation
+	dw IronThornsAnimation
 	dw CyclizarAnimation
 	dw KoraidonAnimation
 	dw MiraidonAnimation

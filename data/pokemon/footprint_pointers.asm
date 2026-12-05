@@ -331,6 +331,8 @@ FootprintPointers::
 	dw DreepyFootprint
 	dw DrakloakFootprint
 	dw DragapultFootprint
+	dw IronBundleFootprint
+	dw IronThornsFootprint
 	dw CyclizarFootprint
 	dw KoraidonFootprint
 	dw MiraidonFootprint

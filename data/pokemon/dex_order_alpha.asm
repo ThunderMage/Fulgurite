@@ -126,8 +126,10 @@ AlphabeticalPokedexOrder:
 	dp HOUNDOUR
 	dp HYPNO
 	dp IGGLYBUFF
+	dp IRONBUNDLE
 	dp IRONHANDS
 	dp IRONMOTH
+	dp IRONTHORNS
 	dp IVYSAUR
 	dp JIGGLYPUFF
 	dp JOLTEON

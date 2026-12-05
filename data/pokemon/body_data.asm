@@ -338,6 +338,8 @@ PokemonBodyData:
 	body_data  05,   20, SERPENTINE,   GREEN  ; DREEPY
 	body_data  14,  110, SERPENTINE,   GREEN  ; DRAKLOAK
 	body_data  30,  500, SERPENTINE,   GREEN  ; DRAGAPULT
+	body_data   6,  110, WINGS,        RED    ; IRON BUNDLE
+	body_data  16, 3030, BIPEDAL_TAIL, GREEN  ; IRON THORNS
 	body_data  16,  630, QUADRUPED,    GREEN  ; CYCLIZAR
 	body_data  25, 3030, BIPEDAL_TAIL, RED    ; KORAIDON
 	body_data  35, 2400, QUADRUPED,    PURPLE ; MIRAIDON

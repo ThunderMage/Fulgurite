@@ -1378,6 +1378,16 @@ DragapultFrontpic: INCBIN "gfx/pokemon/Dragapult/front.animated.2bpp.lzp"
 DragapultBackpic:  INCBIN "gfx/pokemon/Dragapult/back.2bpp.lzp"
 DragapultFrames:   INCLUDE "gfx/pokemon/Dragapult/frames.asm"
 
+SECTION "IronBundle Pics", ROMX
+IronBundleFrontpic: INCBIN "gfx/pokemon/IronBundle/front.animated.2bpp.lzp"
+IronBundleBackpic:  INCBIN "gfx/pokemon/IronBundle/back.2bpp.lzp"
+IronBundleFrames:   INCLUDE "gfx/pokemon/IronBundle/frames.asm"
+
+SECTION "IronThorns Pics", ROMX
+IronThornsFrontpic: INCBIN "gfx/pokemon/IronThorns/front.animated.2bpp.lzp"
+IronThornsBackpic:  INCBIN "gfx/pokemon/IronThorns/back.2bpp.lzp"
+IronThornsFrames:   INCLUDE "gfx/pokemon/IronThorns/frames.asm"
+
 SECTION "Cyclizar Pics", ROMX
 CyclizarFrontpic: INCBIN "gfx/pokemon/Cyclizar/front.animated.2bpp.lzp"
 CyclizarBackpic:  INCBIN "gfx/pokemon/Cyclizar/back.2bpp.lzp"

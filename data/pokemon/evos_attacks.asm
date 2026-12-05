@@ -5227,18 +5227,16 @@ endc
 	learnset 38, SEED_BOMB ; Bullet Seed → tutor move
 	learnset 42, GUNK_SHOT ; Hydro Pump → new move
 	learnset 46, HYDRO_PUMP ; Hyper Beam → Hydro Pump
-if !DEF(FAITHFUL)
-	learnset 50, FIRE_BLAST ; new move
-endc
-	learnset 54, AURA_SPHERE ; Soak → new move
+	learnset 50, AURA_SPHERE ; Soak → new move
+	learnset 54, FIRE_BLAST ; new move
 	learnset 64, HYPER_BEAM
 
 	evos_attacks Delibird
-; based on Gen V Chatot
+	evo_data EVOLVE_ITEM, WATER_STONE, IRONBUNDLE
 	learnset 1, PECK
 	learnset 5, GROWL
-	learnset 9, PAY_DAY ; Mirror Move → new move
-	learnset 13, SING
+	learnset 9, ICE_SHARD
+	learnset 13, GUST
 	learnset 17, ICY_WIND
 	learnset 21, WING_ATTACK
 	learnset 25, HAIL
@@ -5249,6 +5247,25 @@ endc
 	learnset 45, FLY
 	learnset 49, BELLY_DRUM
 	learnset 53, HURRICANE
+	learnset 57, BLIZZARD
+	
+	evos_attacks IronBundle
+	learnset 1, PECK
+	learnset 1, WHIRLPOOL
+	learnset 5, GROWL
+	learnset 9, ICE_SHARD
+	learnset 13, AQUA_JET
+	learnset 17, ICY_WIND
+	learnset 21, WING_ATTACK
+	learnset 25, HAIL
+	learnset 29, DRILL_PECK
+	learnset 33, AURORA_BEAM
+	learnset 37, BUBBLE_BEAM
+	learnset 41, ROOST
+	learnset 45, REFLECT
+	learnset 45, LIGHT_SCREEN
+	learnset 49, AGILITY
+	learnset 53, HYDRO_PUMP
 	learnset 57, BLIZZARD
 
 	; evos_attacks Mantine
@@ -5628,17 +5645,18 @@ endc
 	learnset 68, CLOSE_COMBAT ; new move
 
 	evos_attacks Pupitar
-	evo_data EVOLVE_LEVEL, 55, TYRANITAR
+	evo_data EVOLVE_LEVEL, 50, TYRANITAR
+	evo_data EVOLVE_ITEM, THUNDERSTONE, IRONTHORNS
 	learnset 1, DEFENSE_CURL ; evolution move
 	learnset 1, TACKLE ; Sw/Sh move
 	learnset 1, BITE
 	learnset 1, LEER
-	learnset 5, SANDSTORM
-	learnset 10, SCREECH
-	learnset 14, RAGE ; Chip Away → event move
-	learnset 19, ROCK_SLIDE
-	learnset 23, SCARY_FACE
-	learnset 28, THRASH
+	learnset 1, SANDSTORM
+	learnset 1, SCREECH
+	learnset 1, RAGE ; Chip Away → event move
+	learnset 1, ROCK_SLIDE
+	learnset 1, SCARY_FACE
+	learnset 1, THRASH
 	learnset 32, DARK_PULSE
 	learnset 37, ANCIENTPOWER ; Payback → HGSS tutor move
 	learnset 41, CRUNCH
@@ -5649,25 +5667,47 @@ endc
 	learnset 68, CLOSE_COMBAT ; new move
 
 	evos_attacks Tyranitar
-	learnset 1, STOMP ; evolution move
+	learnset 1, DRAGON_RAGE ; evolution move
 	learnset 1, LOW_KICK ; HGSS tutor move
 	learnset 1, DRAGONBREATH ; GSC TM move
 	learnset 1, TACKLE ; Sw/Sh move
 	learnset 1, BITE
 	learnset 1, LEER
-	learnset 5, SANDSTORM
-	learnset 10, SCREECH
-	learnset 14, RAGE ; Chip Away → event move
-	learnset 19, ROCK_SLIDE
-	learnset 23, SCARY_FACE
-	learnset 28, THRASH
-	learnset 32, DARK_PULSE
+	learnset 1, SANDSTORM
+	learnset 1, SCREECH
+	learnset 1, RAGE ; Chip Away → event move
+	learnset 1, ROCK_SLIDE
+	learnset 1, SCARY_FACE
+	learnset 1, THRASH
+	learnset 1, DARK_PULSE
+	learnset 1, ANCIENTPOWER ; Payback → HGSS tutor move
+	learnset 1, CRUNCH
+	learnset 1, EARTHQUAKE
+	learnset 1, STONE_EDGE
+	learnset 55, OUTRAGE ; Hyper Beam → HGSS tutor move
+	learnset 61, HYPER_BEAM
+	learnset 68, CLOSE_COMBAT ; new move
+	
+	evos_attacks IronThorns
+	learnset 1, SPARK ; evolution move
+	learnset 1, LOW_KICK ; HGSS tutor move
+	learnset 1, DRAGONBREATH ; GSC TM move
+	learnset 1, TACKLE ; Sw/Sh move
+	learnset 1, BITE
+	learnset 1, LEER
+	learnset 1, SANDSTORM
+	learnset 1, SCREECH
+	learnset 1, RAGE ; Chip Away → event move
+	learnset 1, ROCK_SLIDE
+	learnset 1, SCARY_FACE
+	learnset 1, THRASH
+	learnset 32, THUNDERBOLT
 	learnset 37, ANCIENTPOWER ; Payback → HGSS tutor move
-	learnset 41, CRUNCH
+	learnset 41, THUNDERPUNCH
 	learnset 46, EARTHQUAKE
 	learnset 50, STONE_EDGE
 	learnset 55, OUTRAGE ; Hyper Beam → HGSS tutor move
-	learnset 61, HYPER_BEAM
+	learnset 61, GIGA_IMPACT
 	learnset 68, CLOSE_COMBAT ; new move
 
 	evos_attacks Lugia

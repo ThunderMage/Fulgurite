@@ -331,6 +331,8 @@ EggSpeciesMovesPointers::
 	dw DreepyEggSpeciesMoves            ; Dreepy
 	dw DreepyEggSpeciesMoves            ; Drakloak
 	dw DreepyEggSpeciesMoves            ; Dragapult 
+	dw DelibirdEggSpeciesMoves          ; Iron Bundle
+	dw LarvitarEggSpeciesMoves          ; Iron Thorns
 	dw NoEggSpeciesMoves                ; Cyclizar
 	dw NoEggSpeciesMoves                ; Koraidon
 	dw NoEggSpeciesMoves                ; Miraidon 

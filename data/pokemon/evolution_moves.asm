@@ -278,7 +278,7 @@ EvolutionMoves::
 	db NO_MOVE      ; SUICUNE
 	db NO_MOVE      ; LARVITAR
 	db DEFENSE_CURL ; PUPITAR
-	db STOMP        ; TYRANITAR
+	db DRAGON_RAGE  ; TYRANITAR
 	db NO_MOVE      ; LUGIA
 	db NO_MOVE      ; HO_OH
 	db NO_MOVE      ; CELEBI
@@ -335,6 +335,8 @@ EvolutionMoves::
 	db NO_MOVE      ; DREEPY
 	db DRAGON_PULSE ; DRAKLOAK
 	db DRAGON_CLAW  ; DRAGAPULT
+	db WHIRLPOOL      ; IRON BUNDLE
+	db SPARK        ; IRON THORNS
 	db NO_MOVE      ; CYCLIZAR
 	db NO_MOVE      ; KORAIDON
 	db NO_MOVE      ; MIRAIDON

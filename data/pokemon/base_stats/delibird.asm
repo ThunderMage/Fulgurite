@@ -1,19 +1,10 @@
-if DEF(FAITHFUL)
-	bst 330,  45,  55,  45,  65,  45,  75
+
+	bst 470,  55,  85,  75,  95,  65,  95
 	;   bst   hp  atk  def  sat  sdf  spe
-else
-	bst 440,  55,  85,  65,  85,  65,  85
-	;   bst   hp  atk  def  sat  sdf  spe
-endc
 
 	db ICE, FLYING ; type
-if DEF(FAITHFUL)
 	db 45 ; catch rate
-	db 183 ; base exp
-else
-	db 35 ; catch rate
 	db 193 ; base exp
-endc
 	db NO_ITEM, NEVERMELTICE ; held items
 	dn GENDER_F50, HATCH_FAST ; gender ratio, step cycles to hatch
 

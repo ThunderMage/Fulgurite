@@ -335,6 +335,8 @@ MiniIconPointers:
 	mini_icon Dreepy
 	mini_icon Drakloak
 	mini_icon Dragapult
+	mini_icon IronBundle
+	mini_icon IronThorns
 	mini_icon Cyclizar
 	mini_icon Koraidon
 	mini_icon Miraidon

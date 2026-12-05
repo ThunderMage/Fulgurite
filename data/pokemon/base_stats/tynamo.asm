@@ -5,7 +5,7 @@
 	db 75 ; catch rate
 	db 55 ; base exp
 	db NO_ITEM, MAGNET ; held items
-	dn GENDER_F50, HATCH_MEDIUM_FAST ; gender ratio, step cycles to hatch
+	dn GENDER_F50, HATCH_FAST ; gender ratio, step cycles to hatch
 
 	abilities_for TYNAMO, LEVITATE, LEVITATE, LEVITATE
 	db GROWTH_SLOW ; growth rate

@@ -220,6 +220,7 @@ NewPokedexOrder:
 	dp GLIGAR
 	dp GLISCOR
 	dp DELIBIRD
+	dp IRONBUNDLE
 	dp SWINUB
 	dp PILOSWINE
 	dp MAMOSWINE
@@ -316,6 +317,7 @@ NewPokedexOrder:
 	dp LARVITAR
 	dp PUPITAR
 	dp TYRANITAR
+	dp IRONTHORNS
 	dp TYNAMO
 	dp EELEKTRIK
 	dp EELEKTROSS

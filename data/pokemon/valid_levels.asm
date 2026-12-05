@@ -330,6 +330,8 @@ endc
 	db   1,  29 ; Dreepy
 	db  30,  49 ; Drakloak
 	db  50, 100 ; Dragapult
+	db   1, 100 ; Iron Bundle
+	db  30, 100 ; Iron Thorns
 	db  40, 100 ; Cyclizar
 	db  40, 100 ; Koraidon
 	db  40, 100 ; Miraidon

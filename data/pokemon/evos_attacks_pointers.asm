@@ -335,6 +335,8 @@ EvosAttacksPointers::
 	dw DreepyEvosAttacks
 	dw DrakloakEvosAttacks
 	dw DragapultEvosAttacks
+	dw IronBundleEvosAttacks
+	dw IronThornsEvosAttacks
 	dw CyclizarEvosAttacks
 	dw KoraidonEvosAttacks
 	dw MiraidonEvosAttacks

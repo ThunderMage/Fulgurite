@@ -337,6 +337,8 @@ PokemonCries::
 	mon_cry CRY_BULBASAUR,   $060,  $0c0 ; Dreepy
 	mon_cry CRY_GLIGAR,     -$102,  $100 ; Drakloak
 	mon_cry CRY_GLIGAR,     -$102,  $100 ; Dragapult
+	mon_cry CRY_TEDDIURSA,   $002,  $06a ; Iron Bundle
+	mon_cry CRY_RAIKOU,     -$100,  $180 ; Iron Thorns
 	mon_cry CRY_RAIKOU,      $05f,  $0d0 ; Cyclizar
 	mon_cry CRY_VILEPLUME,   $020,  $170 ; Koraidon
 	mon_cry CRY_SHELLDER,    $0ff,  $100 ; Miraidon

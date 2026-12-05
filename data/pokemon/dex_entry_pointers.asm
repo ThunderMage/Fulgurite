@@ -332,6 +332,8 @@ PokedexDataPointerTable:
 	dba DreepyPokedexEntry
 	dba DrakloakPokedexEntry
 	dba DragapultPokedexEntry
+	dba IronBundlePokedexEntry
+	dba IronThornsPokedexEntry
 	dba CyclizarPokedexEntry
 	dba KoraidonPokedexEntry
 	dba MiraidonPokedexEntry

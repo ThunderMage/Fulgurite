@@ -356,6 +356,8 @@
 	const DREEPY     ; 
 	const DRAKLOAK   ; 
 	const DRAGAPULT  ; 
+	const IRONBUNDLE
+	const IRONTHORNS
 	const CYCLIZAR   ; 
 	const KORAIDON   ; 
 	const MIRAIDON   ; 

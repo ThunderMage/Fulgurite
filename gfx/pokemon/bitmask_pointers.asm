@@ -331,6 +331,8 @@ BitmasksPointers:
 	dw DreepyBitmasks
 	dw DrakloakBitmasks
 	dw DragapultBitmasks
+	dw IronBundleBitmasks
+	dw IronThornsBitmasks
 	dw CyclizarBitmasks
 	dw KoraidonBitmasks
 	dw MiraidonBitmasks

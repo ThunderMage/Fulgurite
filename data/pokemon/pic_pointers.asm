@@ -335,6 +335,8 @@ PokemonPicPointers::
 	pics Dreepy
 	pics Drakloak
 	pics Dragapult
+	pics IronBundle
+	pics IronThorns
 	pics Cyclizar
 	pics Koraidon
 	pics Miraidon
