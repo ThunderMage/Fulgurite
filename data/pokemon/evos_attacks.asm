@@ -6636,52 +6636,109 @@ endc
 	learnset 50, POWER_WHIP
 	learnset 55, ZAP_CANNON
 	
+	evos_attacks Applin
+	evo_data EVOLVE_LEVEL, 20, DIPPLIN
+	learnset 1, ASTONISH
+	learnset 1, DEFENSE_CURL
+	learnset 1, ROLLOUT
+	learnset 8, ABSORB
+	learnset 12, GROWTH
+	learnset 16, PROTECT
+	learnset 24, MEGA_DRAIN
+	learnset 28, LEECH_SEED
+	learnset 32, DRAGON_PULSE
+	learnset 36, RECOVER
+	learnset 40, ENERGY_BALL
+	learnset 44, SUBSTITUTE
+	learnset 48, POWER_WHIP
+	
+	evos_attacks Dipplin
+	evo_data EVOLVE_LEVEL, 45, HYDRAPPLE
+	learnset 1, ASTONISH
+	learnset 1, DEFENSE_CURL
+	learnset 1, ROLLOUT
+	learnset 1, ABSORB
+	learnset 1, GROWTH
+	learnset 1, PROTECT
+	learnset 1, DRAGONBREATH
+	learnset 24, MEGA_DRAIN
+	learnset 28, LEECH_SEED
+	learnset 32, DRAGON_PULSE
+	learnset 36, RECOVER
+	learnset 40, ENERGY_BALL
+	learnset 44, SUBSTITUTE
+	learnset 48, POWER_WHIP
+	
+	evos_attacks Hydrapple
+	learnset 1, ASTONISH
+	learnset 1, DEFENSE_CURL
+	learnset 1, ROLLOUT
+	learnset 1, ABSORB
+	learnset 1, GROWTH
+	learnset 1, PROTECT
+	learnset 1, DRAGONBREATH
+	learnset 1, MEGA_DRAIN
+	learnset 1, LEECH_SEED
+	learnset 1, DRAGON_PULSE
+	learnset 1, RECOVER
+	learnset 1, ENERGY_BALL
+	learnset 1, SUBSTITUTE
+	learnset 1, GIGA_DRAIN
+	learnset 48, POWER_WHIP
+	
 	evos_attacks Dreepy
 	evo_data EVOLVE_LEVEL, 30, DRAKLOAK
 	learnset 1, DRAGONBREATH
 	learnset 1, ASTONISH
 	learnset 1, QUICK_ATTACK 
 	learnset 1, BITE 
+	learnset 5, HEX
+	learnset 10, FEINT_ATTACK 
+	learnset 15, DRAGON_RAGE
+	learnset 20, AGILITY
+	learnset 25, HEADBUTT 
+	learnset 35, U_TURN
+	learnset 40, DRAGON_DANCE
+	learnset 45, SHADOW_CLAW
+	learnset 55, DRAGON_CLAW
+	learnset 60, OUTRAGE
+	learnset 65, DOUBLE_EDGE
 	
 	evos_attacks Drakloak
 	evo_data EVOLVE_LEVEL, 50, DRAGAPULT
-	learnset 1, DRAGONBREATH
 	learnset 1, ASTONISH
 	learnset 1, QUICK_ATTACK 
 	learnset 1, BITE 
-	learnset 1, DRAGON_PULSE
-	learnset 1, DRAGON_RAGE
-	learnset 1, FEINT_ATTACK 
 	learnset 1, HEX
-	learnset 1, AGILITY
-	learnset 30, HEADBUTT 
-	learnset 36, U_TURN
-	learnset 42, DRAGON_DANCE
-	learnset 48, SHADOW_CLAW
-	learnset 54, DRAGON_PULSE
-	learnset 61, DRAGON_CLAW
-	learnset 66, OUTRAGE
-	learnset 72, DOUBLE_EDGE
-	
-	evos_attacks Dragapult
-	learnset 1, DRAGONBREATH
-	learnset 1, ASTONISH
-	learnset 1, QUICK_ATTACK 
-	learnset 1, BITE 
-	learnset 1, DRAGON_PULSE
-	learnset 1, DRAGON_CLAW
-	learnset 1, DRAGON_RAGE
 	learnset 1, FEINT_ATTACK 
-	learnset 1, HEX
+	learnset 1, DRAGON_RAGE
 	learnset 1, AGILITY
 	learnset 1, HEADBUTT 
+	learnset 1, DRAGONBREATH
+	learnset 35, U_TURN
+	learnset 40, DRAGON_DANCE
+	learnset 45, SHADOW_CLAW
+	learnset 55, DRAGON_CLAW
+	learnset 60, OUTRAGE
+	learnset 65, DOUBLE_EDGE
+	
+	evos_attacks Dragapult
+	learnset 1, ASTONISH
+	learnset 1, QUICK_ATTACK 
+	learnset 1, BITE 
+	learnset 1, HEX
+	learnset 1, FEINT_ATTACK 
+	learnset 1, DRAGON_RAGE
+	learnset 1, AGILITY
+	learnset 1, HEADBUTT 
+	learnset 1, DRAGONBREATH
 	learnset 1, U_TURN
 	learnset 1, DRAGON_DANCE
 	learnset 1, SHADOW_CLAW
-	learnset 54, DRAGON_PULSE
-	learnset 61, DRAGON_CLAW
-	learnset 66, OUTRAGE
-	learnset 72, DOUBLE_EDGE
+	learnset 1, DRAGON_PULSE
+	learnset 55, DRAGON_CLAW
+	learnset 60, OUTRAGE
+	learnset 65, DOUBLE_EDGE
 	
 	evos_attacks Cyclizar
 	learnset 1,  TACKLE

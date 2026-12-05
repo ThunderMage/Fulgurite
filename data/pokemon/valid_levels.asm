@@ -327,6 +327,9 @@ endc
 	db  30,  46 ; Vanillish
 	db  47, 100 ; Vanilluxe
 	db  40, 100 ; Xurkitree
+	db   1,  19 ; Applin
+	db  20,  44 ; Dipplin
+	db  45, 100 ; Hydrapple
 	db   1,  29 ; Dreepy
 	db  30,  49 ; Drakloak
 	db  50, 100 ; Dragapult

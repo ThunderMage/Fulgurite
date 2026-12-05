@@ -1363,6 +1363,21 @@ XurkitreeFrontpic: INCBIN "gfx/pokemon/Xurkitree/front.animated.2bpp.lzp"
 XurkitreeBackpic:  INCBIN "gfx/pokemon/Xurkitree/back.2bpp.lzp"
 XurkitreeFrames:   INCLUDE "gfx/pokemon/Xurkitree/frames.asm"
 
+SECTION "Applin Pics", ROMX
+ApplinFrontpic: INCBIN "gfx/pokemon/Applin/front.animated.2bpp.lzp"
+ApplinBackpic:  INCBIN "gfx/pokemon/Applin/back.2bpp.lzp"
+ApplinFrames:   INCLUDE "gfx/pokemon/Applin/frames.asm"
+
+SECTION "Dipplin Pics", ROMX
+DipplinFrontpic: INCBIN "gfx/pokemon/Dipplin/front.animated.2bpp.lzp"
+DipplinBackpic:  INCBIN "gfx/pokemon/Dipplin/back.2bpp.lzp"
+DipplinFrames:   INCLUDE "gfx/pokemon/Dipplin/frames.asm"
+
+SECTION "Hydrapple Pics", ROMX
+HydrappleFrontpic: INCBIN "gfx/pokemon/Hydrapple/front.animated.2bpp.lzp"
+HydrappleBackpic:  INCBIN "gfx/pokemon/Hydrapple/back.2bpp.lzp"
+HydrappleFrames:   INCLUDE "gfx/pokemon/Hydrapple/frames.asm"
+
 SECTION "Dreepy Pics", ROMX
 DreepyFrontpic: INCBIN "gfx/pokemon/Dreepy/front.animated.2bpp.lzp"
 DreepyBackpic:  INCBIN "gfx/pokemon/Dreepy/back.2bpp.lzp"

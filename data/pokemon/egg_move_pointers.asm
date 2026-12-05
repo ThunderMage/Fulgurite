@@ -328,6 +328,9 @@ EggSpeciesMovesPointers::
 	dw VanilliteEggSpeciesMoves         ; Vanillish
 	dw VanilliteEggSpeciesMoves         ; Vanilluxe
 	dw NoEggSpeciesMoves                ; Xurkitree
+	dw ApplinEggSpeciesMoves            ; Applin
+	dw ApplinEggSpeciesMoves            ; Dipplin
+	dw ApplinEggSpeciesMoves            ; Hydrapple
 	dw DreepyEggSpeciesMoves            ; Dreepy
 	dw DreepyEggSpeciesMoves            ; Drakloak
 	dw DreepyEggSpeciesMoves            ; Dragapult 

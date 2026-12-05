@@ -332,6 +332,9 @@ MiniIconPointers:
 	mini_icon Vanillish
 	mini_icon Vanilluxe
 	mini_icon Xurkitree
+	mini_icon Applin
+	mini_icon Dipplin
+	mini_icon Hydrapple
 	mini_icon Dreepy
 	mini_icon Drakloak
 	mini_icon Dragapult

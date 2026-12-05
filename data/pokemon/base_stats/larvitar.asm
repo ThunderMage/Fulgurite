@@ -2,16 +2,12 @@
 	;   bst   hp  atk  def  sat  sdf  spe
 
 	db ROCK, GROUND ; type
-	db 45 ; catch rate
+	db 100 ; catch rate
 	db 67 ; base exp
 	db NO_ITEM, NO_ITEM ; held items
-	dn GENDER_F50, HATCH_SLOWEST ; gender ratio, step cycles to hatch
+	dn GENDER_F50, HATCH_FAST ; gender ratio, step cycles to hatch
 
-if DEF(FAITHFUL)
 	abilities_for LARVITAR, GUTS, GUTS, SAND_VEIL
-else
-	abilities_for LARVITAR, GUTS, BATTLE_ARMOR, SAND_VEIL
-endc
 	db GROWTH_SLOW ; growth rate
 	dn EGG_MONSTER, EGG_MONSTER ; egg groups
 

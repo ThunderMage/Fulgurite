@@ -332,6 +332,9 @@ EvosAttacksPointers::
 	dw VanillishEvosAttacks
 	dw VanilluxeEvosAttacks
 	dw XurkitreeEvosAttacks
+	dw ApplinEvosAttacks
+	dw DipplinEvosAttacks
+	dw HydrappleEvosAttacks
 	dw DreepyEvosAttacks
 	dw DrakloakEvosAttacks
 	dw DragapultEvosAttacks

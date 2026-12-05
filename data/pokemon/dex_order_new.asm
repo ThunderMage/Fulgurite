@@ -327,6 +327,9 @@ NewPokedexOrder:
 	dp DREEPY
 	dp DRAKLOAK
 	dp DRAGAPULT
+	dp APPLIN
+	dp DIPPLIN
+	dp HYDRAPPLE
 	dp CYCLIZAR
 	dp KORAIDON
 	dp MIRAIDON

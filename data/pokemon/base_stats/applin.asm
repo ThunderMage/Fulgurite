@@ -2,14 +2,14 @@
 	;   bst   hp  atk  def  sat  sdf  spe
 
 	db GRASS, DRAGON ; type
-	db 255 ; catch rate
+	db 100 ; catch rate
 	db 52 ; base exp
 	db NO_ITEM, MIRACLE_SEED ; held items
 	dn GENDER_F50, HATCH_FAST ; gender ratio, step cycles to hatch
 
 	abilities_for APPLIN, GLUTTONY, BULLETPROOF, REGENERATOR
-	db GROWTH_MEDIUM_SLOW ; growth rate
-	dn EGG_GRASS, EGG_DRAGON ; egg groups
+	db GROWTH_SLOW ; growth rate
+	dn EGG_PLANT, EGG_DRAGON ; egg groups
 
 	ev_yield 1 Def
 

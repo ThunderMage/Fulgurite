@@ -328,6 +328,9 @@ AnimationExtraPointers:
 	dw VanillishAnimationExtra
 	dw VanilluxeAnimationExtra
 	dw XurkitreeAnimationExtra
+	dw ApplinAnimationExtra
+	dw DipplinAnimationExtra
+	dw HydrappleAnimationExtra
 	dw DreepyAnimationExtra
 	dw DrakloakAnimationExtra
 	dw DragapultAnimationExtra

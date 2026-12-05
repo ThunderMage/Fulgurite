@@ -353,6 +353,9 @@
 	const VANILLISH  ;
 	const VANILLUXE  ;
 	const XURKITREE  ;
+	const APPLIN     ;
+	const DIPPLIN    ;
+	const HYDRAPPLE  ;
 	const DREEPY     ; 
 	const DRAKLOAK   ; 
 	const DRAGAPULT  ; 

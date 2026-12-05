@@ -328,6 +328,9 @@ FootprintPointers::
 	dw VanillishFootprint
 	dw VanilluxeFootprint
 	dw XurkitreeFootprint
+	dw ApplinFootprint
+	dw DipplinFootprint
+	dw HydrappleFootprint
 	dw DreepyFootprint
 	dw DrakloakFootprint
 	dw DragapultFootprint

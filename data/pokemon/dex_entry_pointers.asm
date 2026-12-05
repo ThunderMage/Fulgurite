@@ -329,6 +329,9 @@ PokedexDataPointerTable:
 	dba VanillishPokedexEntry
 	dba VanilluxePokedexEntry
 	dba XurkitreePokedexEntry
+	dba ApplinPokedexEntry
+	dba DipplinPokedexEntry
+	dba HydrapplePokedexEntry
 	dba DreepyPokedexEntry
 	dba DrakloakPokedexEntry
 	dba DragapultPokedexEntry

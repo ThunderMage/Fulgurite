@@ -21,6 +21,7 @@ CorsolaFootprint::
 CursolaFootprint:: INCBIN "gfx/footprints/corsola_cursola.1bpp.lzp"
 
 BlankFootprint::
+ApplinFootprint::
 AraquanidFootprint::
 ArbokFootprint::
 ArceusFootprint::
@@ -36,6 +37,7 @@ CyclizarFootprint::
 ; DewgongFootprint::
 DewpiderFootprint::
 DiglettFootprint::
+DipplinFootprint::
 DittoFootprint::
 DragapultFootprint::
 DragonairFootprint::
@@ -64,6 +66,7 @@ GyaradosFootprint::
 HariyamaFootprint::
 HaunterFootprint::
 HorseaFootprint::
+HydrappleFootprint::
 IronBundleFootprint::
 IronHandsFootprint::
 IronMothFootprint::

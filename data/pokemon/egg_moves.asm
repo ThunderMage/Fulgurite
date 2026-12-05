@@ -1329,6 +1329,11 @@ MimikyuEggSpeciesMoves:
 	db DESTINY_BOND
 	db CURSE
 	db $ff
+	
+ApplinEggSpeciesMoves:
+	dp APPLIN, PLAIN_FORM
+	db SUCKER_PUNCH
+	db $ff
 
 DreepyEggSpeciesMoves: 
 	dp DREEPY, PLAIN_FORM

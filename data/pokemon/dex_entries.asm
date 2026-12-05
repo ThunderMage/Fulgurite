@@ -3712,6 +3712,36 @@ VanilluxePokedexEntry::
 	next "both friends and"
 	next "foes alike.@"
 	
+SECTION "ApplinPokedexEntry", ROMX
+ApplinPokedexEntry::
+	db "Apple Core@"
+	db   "It grows by eating"
+	next "an apple's flesh."
+	next "Its bodily fluid"
+	page "strengthens the"
+	next "apple's skin and"
+	next "prevents rotting.@"
+	
+SECTION "DipplinPokedexEntry", ROMX
+DipplinPokedexEntry::
+	db "Candy Apple@"
+	db   "Dipplin is two"
+	next "creatures sharing"
+	next "an apple. The head"
+	page "belongs to one of"
+	next "them and the tail"
+	next "to the other.@"
+	
+SECTION "HydrapplePokedexEntry", ROMX
+HydrapplePokedexEntry::
+	db "Apple Hydra@"
+	db   "Seven syrpents"
+	next "live inside one"
+	next "apple of syrup."
+	page "The central head"
+	next "belongs to the"
+	next "commander.@"
+	
 SECTION "DreepyPokedexEntry", ROMX
 DreepyPokedexEntry::
 	db "Lingering@"

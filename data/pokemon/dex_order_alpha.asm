@@ -9,6 +9,7 @@ AlphabeticalPokedexOrder:
 	dp AMBIPOM
 	dp AMPHAROS
 	dp ANNIHILAPE
+	dp APPLIN
 	dp ARAQUANID
 	dp ARBOK
 	dp ARCANINE
@@ -54,6 +55,7 @@ AlphabeticalPokedexOrder:
 	; dp DEWGONG
 	dp DEWPIDER
 	dp DIGLETT
+	dp DIPPLIN
 	dp DITTO
 	; dp DODRIO
 	; dp DODUO
@@ -124,6 +126,7 @@ AlphabeticalPokedexOrder:
 	dp HORSEA
 	dp HOUNDOOM
 	dp HOUNDOUR
+	dp HYDRAPPLE
 	dp HYPNO
 	dp IGGLYBUFF
 	dp IRONBUNDLE

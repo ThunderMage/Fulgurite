@@ -328,6 +328,9 @@ BitmasksPointers:
 	dw VanillishBitmasks
 	dw VanilluxeBitmasks
 	dw XurkitreeBitmasks
+	dw ApplinBitmasks
+	dw DipplinBitmasks
+	dw HydrappleBitmasks
 	dw DreepyBitmasks
 	dw DrakloakBitmasks
 	dw DragapultBitmasks

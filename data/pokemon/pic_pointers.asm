@@ -332,6 +332,9 @@ PokemonPicPointers::
 	pics Vanillish
 	pics Vanilluxe
 	pics Xurkitree
+	pics Applin
+	pics Dipplin
+	pics Hydrapple
 	pics Dreepy
 	pics Drakloak
 	pics Dragapult

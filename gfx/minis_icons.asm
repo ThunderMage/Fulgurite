@@ -1642,6 +1642,21 @@ XurkitreeMini::     INCBIN "gfx/minis/Xurkitree.2bpp.lzp"
 XurkitreeMiniMask:: INCBIN "gfx/minis/Xurkitree_mask.1bpp.lzp"
 XurkitreeIcon::     INCBIN "gfx/icons/Xurkitree.2bpp.lzp"
 
+SECTION "Applin Mini Icon", ROMX
+ApplinMini::     INCBIN "gfx/minis/Applin.2bpp.lzp"
+ApplinMiniMask:: INCBIN "gfx/minis/Applin_mask.1bpp.lzp"
+ApplinIcon::     INCBIN "gfx/icons/Applin.2bpp.lzp"
+
+SECTION "Dipplin Mini Icon", ROMX
+DipplinMini::     INCBIN "gfx/minis/Dipplin.2bpp.lzp"
+DipplinMiniMask:: INCBIN "gfx/minis/Dipplin_mask.1bpp.lzp"
+DipplinIcon::     INCBIN "gfx/icons/Dipplin.2bpp.lzp"
+
+SECTION "Hydrapple Mini Icon", ROMX
+HydrappleMini::     INCBIN "gfx/minis/Hydrapple.2bpp.lzp"
+HydrappleMiniMask:: INCBIN "gfx/minis/Hydrapple_mask.1bpp.lzp"
+HydrappleIcon::     INCBIN "gfx/icons/Hydrapple.2bpp.lzp"
+
 SECTION "Dreepy Mini Icon", ROMX
 DreepyMini::     INCBIN "gfx/minis/Dreepy.2bpp.lzp"
 DreepyMiniMask:: INCBIN "gfx/minis/Dreepy_mask.1bpp.lzp"

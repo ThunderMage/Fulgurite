@@ -334,6 +334,9 @@ PokemonCries::
 	mon_cry CRY_TOGETIC,     $03b,  $038 ; Vanillish
 	mon_cry CRY_TOGETIC,     $03b,  $038 ; Vanilluxe
 	mon_cry CRY_METAPOD,     $020,  $140 ; Xurkitree
+	mon_cry CRY_CHIKORITA,  -$010,  $0b0 ; Applin
+	mon_cry CRY_CHIKORITA,  -$022,  $120 ; Dipplin
+	mon_cry CRY_CHIKORITA,  -$0b7,  $200 ; Hydrapple
 	mon_cry CRY_BULBASAUR,   $060,  $0c0 ; Dreepy
 	mon_cry CRY_GLIGAR,     -$102,  $100 ; Drakloak
 	mon_cry CRY_GLIGAR,     -$102,  $100 ; Dragapult

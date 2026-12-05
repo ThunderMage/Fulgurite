@@ -8,8 +8,8 @@
 	dn GENDER_F50, HATCH_FAST ; gender ratio, step cycles to hatch
 
 	abilities_for DIPPLIN, GLUTTONY, BULLETPROOF, REGENERATOR
-	db GROWTH_MEDIUM_SLOW ; growth rate
-	dn EGG_GRASS, EGG_DRAGON ; egg groups
+	db GROWTH_SLOW ; growth rate
+	dn EGG_PLANT, EGG_DRAGON ; egg groups
 
 	ev_yield 2 Def
 

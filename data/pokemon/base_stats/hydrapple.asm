@@ -1,4 +1,4 @@
-	bst 540, 106,  80, 110, 120,  80,  44
+	bst 600, 136,  70, 110, 130,  80,  74
 	;   bst   hp  atk  def  sat  sdf  spe
 
 	db GRASS, DRAGON ; type
@@ -8,8 +8,8 @@
 	dn GENDER_F50, HATCH_FAST ; gender ratio, step cycles to hatch
 
 	abilities_for MEW, GLUTTONY, BULLETPROOF, REGENERATOR
-	db GROWTH_MEDIUM_SLOW ; growth rate
-	dn EGG_GRASS, EGG_DRAGON ; egg groups
+	db GROWTH_SLOW ; growth rate
+	dn EGG_PLANT, EGG_DRAGON ; egg groups
 
 	ev_yield 3 SAt
 

@@ -335,6 +335,9 @@ PokemonBodyData:
 	body_data  11,  410, HEAD,         WHITE  ; VANILLISH
 	body_data  13,  575, HEAD,         WHITE  ; VANILLUXE
 	body_data  38, 1000, BIPEDAL_TAIL, BLACK  ; XURKITREE
+	body_data  02,    5, SERPENTINE,   RED    ; APPLIN
+	body_data   4,   44, SERPENTINE,   RED    ; DIPPLIN
+	body_data  18,  930, SERPENTINE,   RED    ; HYDRAPPLE
 	body_data  05,   20, SERPENTINE,   GREEN  ; DREEPY
 	body_data  14,  110, SERPENTINE,   GREEN  ; DRAKLOAK
 	body_data  30,  500, SERPENTINE,   GREEN  ; DRAGAPULT
