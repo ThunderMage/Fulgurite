@@ -115,6 +115,9 @@ TentacoolFootprint::
 TentacruelFootprint::
 TrevenantFootprint::
 UnownFootprint::
+VanillishFootprint::
+VanilliteFootprint::
+VanilluxeFootprint::
 VictreebelFootprint::
 VolcaronaFootprint::
 VoltorbFootprint::

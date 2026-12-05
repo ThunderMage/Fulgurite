@@ -331,6 +331,9 @@ PokemonBodyData:
 	body_data  02,    3, SERPENTINE,   WHITE  ; TYNAMO
 	body_data  12,  220, SERPENTINE,   BLUE   ; EELEKTRIK
 	body_data  21,  805, SERPENTINE,   BLUE   ; EELEKTROSS
+	body_data  04,   57, HEAD,         WHITE  ; VANILLITE
+	body_data  11,  410, HEAD,         WHITE  ; VANILLISH
+	body_data  13,  575, HEAD,         WHITE  ; VANILLUXE
 	body_data  38, 1000, BIPEDAL_TAIL, BLACK  ; XURKITREE
 	body_data  05,   20, SERPENTINE,   GREEN  ; DREEPY
 	body_data  14,  110, SERPENTINE,   GREEN  ; DRAKLOAK

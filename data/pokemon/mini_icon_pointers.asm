@@ -328,6 +328,9 @@ MiniIconPointers:
 	mini_icon Tynamo
 	mini_icon Eelektrik
 	mini_icon Eelektross
+	mini_icon Vanillite
+	mini_icon Vanillish
+	mini_icon Vanilluxe
 	mini_icon Xurkitree
 	mini_icon Dreepy
 	mini_icon Drakloak

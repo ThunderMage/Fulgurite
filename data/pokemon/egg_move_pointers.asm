@@ -324,6 +324,9 @@ EggSpeciesMovesPointers::
 	dw TynamoEggSpeciesMoves            ; Tynamo
 	dw TynamoEggSpeciesMoves            ; Eelektrik
 	dw TynamoEggSpeciesMoves            ; Eelektross
+	dw VanilliteEggSpeciesMoves         ; Vanillite
+	dw VanilliteEggSpeciesMoves         ; Vanillish
+	dw VanilliteEggSpeciesMoves         ; Vanilluxe
 	dw NoEggSpeciesMoves                ; Xurkitree
 	dw DreepyEggSpeciesMoves            ; Dreepy
 	dw DreepyEggSpeciesMoves            ; Drakloak

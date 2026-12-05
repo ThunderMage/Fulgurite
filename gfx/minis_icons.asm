@@ -1622,6 +1622,21 @@ EelektrossMini::     INCBIN "gfx/minis/Eelektross.2bpp.lzp"
 EelektrossMiniMask:: INCBIN "gfx/minis/Eelektross_mask.1bpp.lzp"
 EelektrossIcon::     INCBIN "gfx/icons/Eelektross.2bpp.lzp"
 
+SECTION "Vanillite Mini Icon", ROMX
+VanilliteMini::     INCBIN "gfx/minis/Vanillite.2bpp.lzp"
+VanilliteMiniMask:: INCBIN "gfx/minis/Vanillite_mask.1bpp.lzp"
+VanilliteIcon::     INCBIN "gfx/icons/Vanillite.2bpp.lzp"
+
+SECTION "Vanillish Mini Icon", ROMX
+VanillishMini::     INCBIN "gfx/minis/Vanillish.2bpp.lzp"
+VanillishMiniMask:: INCBIN "gfx/minis/Vanillish_mask.1bpp.lzp"
+VanillishIcon::     INCBIN "gfx/icons/Vanillish.2bpp.lzp"
+
+SECTION "Vanilluxe Mini Icon", ROMX
+VanilluxeMini::     INCBIN "gfx/minis/Vanilluxe.2bpp.lzp"
+VanilluxeMiniMask:: INCBIN "gfx/minis/Vanilluxe_mask.1bpp.lzp"
+VanilluxeIcon::     INCBIN "gfx/icons/Vanilluxe.2bpp.lzp"
+
 SECTION "Xurkitree Mini Icon", ROMX
 XurkitreeMini::     INCBIN "gfx/minis/Xurkitree.2bpp.lzp"
 XurkitreeMiniMask:: INCBIN "gfx/minis/Xurkitree_mask.1bpp.lzp"

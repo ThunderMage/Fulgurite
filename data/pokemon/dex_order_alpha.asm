@@ -307,6 +307,9 @@ AlphabeticalPokedexOrder:
 	dp UNOWN
 	dp URSALUNA
 	dp URSARING
+	dp VANILLISH
+	dp VANILLITE
+	dp VANILLUXE
 	dp VAPOREON
 	dp VENOMOTH
 	dp VENONAT

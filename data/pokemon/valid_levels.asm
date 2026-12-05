@@ -323,6 +323,9 @@ endc
 	db   1,  19 ; Tynamo
 	db  20,  44 ; Eelektrik
 	db  45, 100 ; Eelektross
+	db   1,  29 ; Vanillite
+	db  30,  46 ; Vanillish
+	db  47, 100 ; Vanilluxe
 	db  40, 100 ; Xurkitree
 	db   1,  29 ; Dreepy
 	db  30,  49 ; Drakloak

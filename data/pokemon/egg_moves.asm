@@ -1315,6 +1315,15 @@ TynamoEggSpeciesMoves:
 	db ZAP_CANNON
 	db $ff
 
+VanilliteEggSpeciesMoves:
+	dp VANILLITE, PLAIN_FORM
+	db ICE_SHARD
+	db EXPLOSION
+	db LIGHT_SCREEN
+	db REFLECT
+	db ICICLE_CRASH
+	db $ff
+	
 MimikyuEggSpeciesMoves:
 	dp MIMIKYU, PLAIN_FORM
 	db DESTINY_BOND

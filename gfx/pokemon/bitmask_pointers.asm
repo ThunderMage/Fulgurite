@@ -324,6 +324,9 @@ BitmasksPointers:
 	dw TynamoBitmasks
 	dw EelektrikBitmasks
 	dw EelektrossBitmasks
+	dw VanilliteBitmasks
+	dw VanillishBitmasks
+	dw VanilluxeBitmasks
 	dw XurkitreeBitmasks
 	dw DreepyBitmasks
 	dw DrakloakBitmasks

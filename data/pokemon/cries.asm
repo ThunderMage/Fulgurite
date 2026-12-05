@@ -330,6 +330,9 @@ PokemonCries::
 	mon_cry CRY_METAPOD,     $080,  $0e0 ; Tynamo
 	mon_cry CRY_METAPOD,     $020,  $140 ; Eelektrik
 	mon_cry CRY_METAPOD,     $020,  $140 ; Eelektross
+	mon_cry CRY_TOGEPI,      $010,  $100 ; Vanillite
+	mon_cry CRY_TOGETIC,     $03b,  $038 ; Vanillish
+	mon_cry CRY_TOGETIC,     $03b,  $038 ; Vanilluxe
 	mon_cry CRY_METAPOD,     $020,  $140 ; Xurkitree
 	mon_cry CRY_BULBASAUR,   $060,  $0c0 ; Dreepy
 	mon_cry CRY_GLIGAR,     -$102,  $100 ; Drakloak

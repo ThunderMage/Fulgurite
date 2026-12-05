@@ -328,6 +328,9 @@ EvosAttacksPointers::
 	dw TynamoEvosAttacks
 	dw EelektrikEvosAttacks
 	dw EelektrossEvosAttacks
+	dw VanilliteEvosAttacks
+	dw VanillishEvosAttacks
+	dw VanilluxeEvosAttacks
 	dw XurkitreeEvosAttacks
 	dw DreepyEvosAttacks
 	dw DrakloakEvosAttacks

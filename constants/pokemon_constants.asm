@@ -349,6 +349,9 @@
 	const TYNAMO	 ; 
 	const EELEKTRIK  ; 
 	const EELEKTROSS ; 
+	const VANILLITE  ;
+	const VANILLISH  ;
+	const VANILLUXE  ;
 	const XURKITREE  ;
 	const DREEPY     ; 
 	const DRAKLOAK   ; 

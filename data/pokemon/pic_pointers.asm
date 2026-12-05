@@ -328,6 +328,9 @@ PokemonPicPointers::
 	pics Tynamo
 	pics Eelektrik
 	pics Eelektross
+	pics Vanillite
+	pics Vanillish
+	pics Vanilluxe
 	pics Xurkitree
 	pics Dreepy
 	pics Drakloak

@@ -6527,6 +6527,58 @@ endc
 	learnset 59, SUPER_FANG
 	learnset 63, ZAP_CANNON
 	learnset 69, THRASH
+	
+	evos_attacks Vanillite
+	learnset 1, ASTONISH
+	learnset 1, DEFENSE_CURL
+	learnset 4, ENCORE
+	learnset 8, HAZE
+	learnset 12, ICE_SHARD
+	learnset 16, ICY_WIND
+	learnset 20, AVALANCHE
+	learnset 24, HAIL
+	learnset 28, ICICLE_SPEAR
+	learnset 32, HYPER_VOICE
+	learnset 36, BARRIER
+	learnset 40, MIRROR_COAT
+	learnset 44, ICE_BEAM
+	learnset 48, BLIZZARD
+	
+	evos_attacks Vanillish
+	learnset 1, ASTONISH
+	learnset 1, DEFENSE_CURL
+	learnset 1, ENCORE
+	learnset 1, HAZE
+	learnset 1, ICE_SHARD
+	learnset 1, ICY_WIND
+	learnset 1, AVALANCHE
+	learnset 1, HAIL
+	learnset 1, ICICLE_SPEAR
+	learnset 1, AURORA_BEAM
+	learnset 32, HYPER_VOICE
+	learnset 36, BARRIER
+	learnset 40, MIRROR_COAT
+	learnset 44, ICE_BEAM
+	learnset 48, BLIZZARD
+	
+	evos_attacks Vanilluxe
+	learnset 1, ASTONISH
+	learnset 1, DEFENSE_CURL
+	learnset 1, ENCORE
+	learnset 1, HAZE
+	learnset 1, ICE_SHARD
+	learnset 1, ICY_WIND
+	learnset 1, AVALANCHE
+	learnset 1, HAIL
+	learnset 1, ICICLE_SPEAR
+	learnset 1, AURORA_BEAM
+	learnset 1, HYPER_VOICE
+	learnset 1, BARRIER
+	learnset 1, MIRROR_COAT
+	learnset 1, ICE_BEAM
+	learnset 1, ICICLE_CRASH
+	learnset 48, BLIZZARD
+	
 
 	evos_attacks Xurkitree
 	learnset 1,  WRAP

@@ -324,6 +324,9 @@ FootprintPointers::
 	dw TynamoFootprint
 	dw EelektrikFootprint
 	dw EelektrossFootprint
+	dw VanilliteFootprint
+	dw VanillishFootprint
+	dw VanilluxeFootprint
 	dw XurkitreeFootprint
 	dw DreepyFootprint
 	dw DrakloakFootprint

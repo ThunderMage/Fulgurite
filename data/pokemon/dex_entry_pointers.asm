@@ -325,6 +325,9 @@ PokedexDataPointerTable:
 	dba TynamoPokedexEntry
 	dba EelektrikPokedexEntry
 	dba EelektrossPokedexEntry
+	dba VanillitePokedexEntry
+	dba VanillishPokedexEntry
+	dba VanilluxePokedexEntry
 	dba XurkitreePokedexEntry
 	dba DreepyPokedexEntry
 	dba DrakloakPokedexEntry

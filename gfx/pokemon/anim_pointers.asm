@@ -324,6 +324,9 @@ AnimationPointers:
 	dw TynamoAnimation
 	dw EelektrikAnimation
 	dw EelektrossAnimation
+	dw VanilliteAnimation
+	dw VanillishAnimation
+	dw VanilluxeAnimation
 	dw XurkitreeAnimation
 	dw DreepyAnimation
 	dw DrakloakAnimation

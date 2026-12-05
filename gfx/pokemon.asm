@@ -1343,6 +1343,21 @@ EelektrossFrontpic: INCBIN "gfx/pokemon/Eelektross/front.animated.2bpp.lzp"
 EelektrossBackpic:  INCBIN "gfx/pokemon/Eelektross/back.2bpp.lzp"
 EelektrossFrames:   INCLUDE "gfx/pokemon/Eelektross/frames.asm"
 
+SECTION "Vanillite Pics", ROMX
+VanilliteFrontpic: INCBIN "gfx/pokemon/Vanillite/front.animated.2bpp.lzp"
+VanilliteBackpic:  INCBIN "gfx/pokemon/Vanillite/back.2bpp.lzp"
+VanilliteFrames:   INCLUDE "gfx/pokemon/Vanillite/frames.asm"
+
+SECTION "Vanillish Pics", ROMX
+VanillishFrontpic: INCBIN "gfx/pokemon/Vanillish/front.animated.2bpp.lzp"
+VanillishBackpic:  INCBIN "gfx/pokemon/Vanillish/back.2bpp.lzp"
+VanillishFrames:   INCLUDE "gfx/pokemon/Vanillish/frames.asm"
+
+SECTION "Vanilluxe Pics", ROMX
+VanilluxeFrontpic: INCBIN "gfx/pokemon/Vanilluxe/front.animated.2bpp.lzp"
+VanilluxeBackpic:  INCBIN "gfx/pokemon/Vanilluxe/back.2bpp.lzp"
+VanilluxeFrames:   INCLUDE "gfx/pokemon/Vanilluxe/frames.asm"
+
 SECTION "Xurkitree Pics", ROMX
 XurkitreeFrontpic: INCBIN "gfx/pokemon/Xurkitree/front.animated.2bpp.lzp"
 XurkitreeBackpic:  INCBIN "gfx/pokemon/Xurkitree/back.2bpp.lzp"

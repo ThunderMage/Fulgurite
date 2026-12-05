@@ -3679,7 +3679,38 @@ XurkitreePokedexEntry::
 	next "stand unmoving,"
 	page "like trees, with"
 	next "their limbs stuck"
-	next "into the ground."
+	next "into the ground.@"
+	
+	
+SECTION "VanillitePokedexEntry", ROMX
+VanillitePokedexEntry::
+	db "Fresh Snow@"
+	db   "Supposedly born"
+	next "from an icicle, it"
+	next "breathes cold air"
+	page "to cool down its"
+	next "surroundings and"
+	next "get comfortable.@"
+	
+SECTION "VanillishPokedexEntry", ROMX
+VanillishPokedexEntry::
+	db "Icy Snow@"
+	db   "It freezes enemies"
+	next "solid by blasting"
+	next "cold air at them."
+	page "But it is kind"
+	next "and spares them"
+	next "anyway.@"
+	
+SECTION "VanilluxePokedexEntry", ROMX
+VanilluxePokedexEntry::
+	db "Snowstorm@"
+	db   "When it loses its"
+	next "temper, it"
+	next "unleashes a blizz-"
+	page "ard that freezes"
+	next "both friends and"
+	next "foes alike.@"
 	
 SECTION "DreepyPokedexEntry", ROMX
 DreepyPokedexEntry::
@@ -3718,7 +3749,7 @@ CyclizarPokedexEntry::
 	next "throat folds,"
 	page "allowing it to"
 	next "run very long"
-	next "distances nonstop."
+	next "distances nonstop.@"
 	
 SECTION "KoraidonPokedexEntry", ROMX
 KoraidonPokedexEntry::
@@ -3728,7 +3759,7 @@ KoraidonPokedexEntry::
 	next "a creature desc-"
 	page "ribed in an old"
 	next "book as the Winged"
-	next "King."
+	next "King.@"
 	
 SECTION "MiraidonPokedexEntry", ROMX
 MiraidonPokedexEntry::
@@ -3738,7 +3769,7 @@ MiraidonPokedexEntry::
 	next "object recorded in"
 	page "an old expedition"
 	next "journal as the"
-	next "Iron Serpent."
+	next "Iron Serpent.@"
 	
 SECTION "ArceusPokedexEntry", ROMX
 ArceusPokedexEntry::
@@ -3748,4 +3779,4 @@ ArceusPokedexEntry::
 	next "from nothing,"
 	page "light from"
 	next "darkness, and"
-	next "good from evil."
+	next "good from evil.@"

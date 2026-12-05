@@ -24,7 +24,7 @@ sGameDataEnd::
 
 sOptions3:: db
 
-	ds 390 ; unused ; 4 left until -2
+	ds 388 ; unused ; 5/8 left until -2
 
 sSRAMAccessCount:: db
 
@@ -53,7 +53,7 @@ sBackupGameDataEnd::
 
 sBackupOptions3:: db
 
-	ds 391 ; unused ; 4 left until -2
+	ds 389 ; unused ; 5/8 left until -2
 
 sBackupChecksum:: dw
 	assert sBackupChecksum == $bf0d, "Backup checksum has shifted."
