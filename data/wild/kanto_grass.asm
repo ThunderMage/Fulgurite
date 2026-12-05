@@ -567,25 +567,25 @@
 	wildmon 16, PINSIR
 	wildmon 16, HERACROSS
 	wildmon 16, MISDREAVUS
-	wildmon 16, MUNCHLAX ; CHANGE TO ROTOM
-	wildmon 16, MUNCHLAX
-	wildmon 16, MUNCHLAX
+	wildmon 16, ROTOM
+	wildmon 16, ROTOM
+	wildmon 16, ROTOM
 	; day
 	wildmon 16, SCYTHER
 	wildmon 16, PINSIR
 	wildmon 16, HERACROSS
 	wildmon 16, MISDREAVUS
-	wildmon 16, MUNCHLAX
-	wildmon 16, MUNCHLAX
-	wildmon 16, MUNCHLAX
+	wildmon 16, ROTOM
+	wildmon 16, ROTOM
+	wildmon 16, ROTOM
 	; nite
 	wildmon 16, SCYTHER
 	wildmon 16, PINSIR
 	wildmon 16, HERACROSS
 	wildmon 16, MISDREAVUS
-	wildmon 16, MUNCHLAX
-	wildmon 16, MUNCHLAX
-	wildmon 16, MUNCHLAX
+	wildmon 16, ROTOM
+	wildmon 16, ROTOM
+	wildmon 16, ROTOM
 	end_grass_wildmons
 
 	def_grass_wildmons ROUTE_9
@@ -619,7 +619,7 @@
 	def_grass_wildmons ROUTE_10_NORTH
 	db 12 percent ; encounter rate
 	; morn
-	wildmon 20, SNEASEL ; CHANGE TO LARVESTA
+	wildmon 20, LARVESTA
 	wildmon 20, GRIMER
 	wildmon 20, DEWPIDER
 	wildmon 20, TAUROS
@@ -627,7 +627,7 @@
 	wildmon 20, MILTANK
 	wildmon 20, MILTANK
 	; day
-	wildmon 20, SNEASEL
+	wildmon 20, LARVESTA
 	wildmon 20, GRIMER
 	wildmon 20, DEWPIDER
 	wildmon 20, TAUROS
@@ -635,7 +635,7 @@
 	wildmon 20, MILTANK
 	wildmon 20, MILTANK
 	; nite
-	wildmon 20, SNEASEL
+	wildmon 20, LARVESTA
 	wildmon 20, GRIMER
 	wildmon 20, DEWPIDER
 	wildmon 20, TAUROS

@@ -847,25 +847,25 @@
 	wildmon  5, ONIX
 	wildmon  5, SWINUB
 	wildmon  5, SLOWPOKE
-	wildmon  5, CLEFFA ; CHANGE TO VANILLISH
-	wildmon  5, CLEFFA
-	wildmon  5, CLEFFA
+	wildmon  5, VANILLISH
+	wildmon  5, VANILLISH
+	wildmon  5, VANILLISH
 	; day
 	wildmon  5, SLOWPOKE, GALARIAN_FORM
 	wildmon  5, ONIX
 	wildmon  5, SWINUB
 	wildmon  5, SLOWPOKE
-	wildmon  5, CLEFFA
-	wildmon  5, CLEFFA
-	wildmon  5, CLEFFA
+	wildmon  5, VANILLISH
+	wildmon  5, VANILLISH
+	wildmon  5, VANILLISH
 	; nite
 	wildmon  5, SLOWPOKE, GALARIAN_FORM
 	wildmon  5, ONIX
 	wildmon  5, SWINUB
 	wildmon  5, SLOWPOKE
-	wildmon  5, CLEFFA
-	wildmon  5, CLEFFA
-	wildmon  5, CLEFFA
+	wildmon  5, VANILLISH
+	wildmon  5, VANILLISH
+	wildmon  5, VANILLISH
 	end_grass_wildmons
 
 	def_grass_wildmons ICE_PATH_B2F_MAHOGANY_SIDE
@@ -1462,26 +1462,26 @@
 	wildmon 15, MEOWTH, GALARIAN_FORM
 	wildmon 15, SNOM 
 	wildmon 15, SANDSHREW
-	wildmon 15, ODDISH ; CHANGE TO SNOVER
 	wildmon 15, KOFFING
-	wildmon 15, KOFFING
-	wildmon 15, KOFFING
+	wildmon 15, APPLIN
+	wildmon 15, APPLIN
+	wildmon 15, APPLIN
 	; day
 	wildmon 15, MEOWTH, GALARIAN_FORM
 	wildmon 15, SNOM
 	wildmon 15, SANDSHREW
-	wildmon 15, ODDISH ; CHANGE TO SNOVER
 	wildmon 15, KOFFING
-	wildmon 15, KOFFING
-	wildmon 15, KOFFING
+	wildmon 15, APPLIN
+	wildmon 15, APPLIN
+	wildmon 15, APPLIN
 	; nite
 	wildmon 15, MEOWTH, GALARIAN_FORM
 	wildmon 15, SNOM
 	wildmon 15, SANDSHREW
-	wildmon 15, ODDISH ; CHANGE TO SNOVER
 	wildmon 15, KOFFING
-	wildmon 15, KOFFING
-	wildmon 15, KOFFING
+	wildmon 15, APPLIN
+	wildmon 15, APPLIN
+	wildmon 15, APPLIN
 	end_grass_wildmons
 	
 	def_grass_wildmons CIANWOOD_CITY
@@ -1515,29 +1515,29 @@
 	def_grass_wildmons MAHOGANY_TOWN
 	db 20 percent ; encounter rate
 	; morn
-	wildmon 20, MEOWTH ; CHANGE 
-	wildmon 20, MAGNEMITE
-	wildmon 20, GIRAFARIG
 	wildmon 20, TAUROS, TAUROS_PALDEAN_FIRE_FORM
 	wildmon 20, TAUROS, TAUROS_PALDEAN_WATER_FORM
-	wildmon 20, TAUROS, TAUROS_PALDEAN_WATER_FORM
-	wildmon 20, TAUROS, TAUROS_PALDEAN_WATER_FORM
+	wildmon 20, MAGNEMITE
+	wildmon 20, GIRAFARIG
+	wildmon 20, DREEPY
+	wildmon 20, DREEPY
+	wildmon 20, DREEPY
 	; day
-	wildmon 20, MEOWTH ; CHANGE 
-	wildmon 20, MAGNEMITE
-	wildmon 20, GIRAFARIG
 	wildmon 20, TAUROS, TAUROS_PALDEAN_FIRE_FORM
 	wildmon 20, TAUROS, TAUROS_PALDEAN_WATER_FORM
-	wildmon 20, TAUROS, TAUROS_PALDEAN_WATER_FORM
-	wildmon 20, TAUROS, TAUROS_PALDEAN_WATER_FORM
+	wildmon 20, MAGNEMITE
+	wildmon 20, GIRAFARIG
+	wildmon 20, DREEPY
+	wildmon 20, DREEPY
+	wildmon 20, DREEPY
 	; nite
-	wildmon 20, MEOWTH ; CHANGE 
-	wildmon 20, MAGNEMITE
-	wildmon 20, GIRAFARIG
 	wildmon 20, TAUROS, TAUROS_PALDEAN_FIRE_FORM
 	wildmon 20, TAUROS, TAUROS_PALDEAN_WATER_FORM
-	wildmon 20, TAUROS, TAUROS_PALDEAN_WATER_FORM
-	wildmon 20, TAUROS, TAUROS_PALDEAN_WATER_FORM
+	wildmon 20, MAGNEMITE
+	wildmon 20, GIRAFARIG
+	wildmon 20, DREEPY
+	wildmon 20, DREEPY
+	wildmon 20, DREEPY
 	end_grass_wildmons
 
 	def_grass_wildmons ROUTE_30
