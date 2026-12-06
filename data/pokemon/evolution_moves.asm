@@ -13,7 +13,7 @@ EvolutionMoves::
 	; db DEFENSE_CURL ; METAPOD
 	; db GUST         ; BUTTERFREE
 	db NO_MOVE      ; CHARCADET
-	db PSYCHIC	    ; ARMAROUGE
+	db PSYCHIC_M    ; ARMAROUGE
 	db SHADOW_CLAW  ; CERULEDGE
 	db NO_MOVE      ; WEEDLE
 	db DEFENSE_CURL ; KAKUNA
@@ -22,7 +22,7 @@ EvolutionMoves::
 	; db NO_MOVE      ; PIDGEOTTO
 	; db NO_MOVE      ; PIDGEOT
 	db NO_MOVE      ; SOLOSIS
-	db NO_MOVE      ; DUOSION
+	db PSYBEAM      ; DUOSION
 	db SEISMIC_TOSS ; REUNICLUS
 	db NO_MOVE      ; RATTATA
 	db SCARY_FACE   ; RATICATE

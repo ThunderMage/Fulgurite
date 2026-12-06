@@ -813,7 +813,7 @@
 	end_grass_wildmons
 
 	def_grass_wildmons ICE_PATH_1F
-	db 8 percent ; encounter rate
+	db 9 percent ; encounter rate
 	; morn
 	wildmon  5, GEODUDE, ALOLAN_FORM
 	wildmon  5, MACHOP
@@ -841,31 +841,31 @@
 	end_grass_wildmons
 
 	def_grass_wildmons ICE_PATH_B1F
-	db 8 percent ; encounter rate
+	db 9 percent ; encounter rate
 	; morn
 	wildmon  5, SLOWPOKE, GALARIAN_FORM
 	wildmon  5, ONIX
 	wildmon  5, SWINUB
 	wildmon  5, SLOWPOKE
-	wildmon  5, VANILLISH
-	wildmon  5, VANILLISH
-	wildmon  5, VANILLISH
+	wildmon  5, VANILLITE
+	wildmon  5, VANILLITE
+	wildmon  5, VANILLITE
 	; day
 	wildmon  5, SLOWPOKE, GALARIAN_FORM
 	wildmon  5, ONIX
 	wildmon  5, SWINUB
 	wildmon  5, SLOWPOKE
-	wildmon  5, VANILLISH
-	wildmon  5, VANILLISH
-	wildmon  5, VANILLISH
+	wildmon  5, VANILLITE
+	wildmon  5, VANILLITE
+	wildmon  5, VANILLITE
 	; nite
 	wildmon  5, SLOWPOKE, GALARIAN_FORM
 	wildmon  5, ONIX
 	wildmon  5, SWINUB
 	wildmon  5, SLOWPOKE
-	wildmon  5, VANILLISH
-	wildmon  5, VANILLISH
-	wildmon  5, VANILLISH
+	wildmon  5, VANILLITE
+	wildmon  5, VANILLITE
+	wildmon  5, VANILLITE
 	end_grass_wildmons
 
 	def_grass_wildmons ICE_PATH_B2F_MAHOGANY_SIDE
@@ -1378,7 +1378,7 @@
 	wildmon 8, YANMA
 	wildmon 8, CHARCADET
 	wildmon 8, GRIMER, ALOLAN_FORM
-	wildmon 8, SOLOSIS ; CHANGE TO SOLOSIS
+	wildmon 8, SOLOSIS
 	wildmon 8, SNEASEL
 	wildmon 8, SNEASEL
 	wildmon 8, SNEASEL
@@ -1403,26 +1403,26 @@
 	def_grass_wildmons GOLDENROD_CITY
 	db 20 percent ; encounter rate
 	; morn
-	wildmon 12, CHIKORITA
-	wildmon 12, CYNDAQUIL
-	wildmon 12, TOTODILE
-	wildmon 12, TOTODILE
+	wildmon 12, BULBASAUR
+	wildmon 12, CHARMANDER
+	wildmon 12, SQUIRTLE
+	wildmon 12, SQUIRTLE
 	wildmon 12, EEVEE
 	wildmon 12, EEVEE
 	wildmon 12, EEVEE
 	; day
-	wildmon 12, CHIKORITA
-	wildmon 12, CYNDAQUIL
-	wildmon 12, TOTODILE
-	wildmon 12, TOTODILE
+	wildmon 12, BULBASAUR
+	wildmon 12, CHARMANDER
+	wildmon 12, SQUIRTLE
+	wildmon 12, SQUIRTLE
 	wildmon 12, EEVEE
 	wildmon 12, EEVEE
 	wildmon 12, EEVEE
 	; nite
-	wildmon 12, CHIKORITA
-	wildmon 12, CYNDAQUIL
-	wildmon 12, TOTODILE
-	wildmon 12, TOTODILE
+	wildmon 12, BULBASAUR
+	wildmon 12, CHARMANDER
+	wildmon 12, SQUIRTLE
+	wildmon 12, SQUIRTLE
 	wildmon 12, EEVEE
 	wildmon 12, EEVEE
 	wildmon 12, EEVEE
@@ -1431,29 +1431,29 @@
 	def_grass_wildmons ECRUTEAK_CITY
 	db 20 percent ; encounter rate
 	; morn
-	wildmon  5, SANDSHREW, ALOLAN_FORM
-	wildmon  5, SPINARAK
-	wildmon  5, JOLTIK ; CHANGE TO MAKUHITA
-	wildmon  5, ODDISH
-	wildmon  5, PORYGON
-	wildmon  5, PORYGON
-	wildmon  5, PORYGON
+	wildmon 5, SANDSHREW, ALOLAN_FORM
+	wildmon 5, SPINARAK
+	wildmon 5, JOLTIK
+	wildmon 5, ODDISH
+	wildmon 5, PORYGON
+	wildmon 5, PORYGON
+	wildmon 5, PORYGON
 	; day
-	wildmon  5, SANDSHREW, ALOLAN_FORM
-	wildmon  5, SPINARAK
-	wildmon  5, JOLTIK
-	wildmon  5, ODDISH
-	wildmon  5, PORYGON
-	wildmon  5, PORYGON
-	wildmon  5, PORYGON
+	wildmon 5, SANDSHREW, ALOLAN_FORM
+	wildmon 5, SPINARAK
+	wildmon 5, JOLTIK
+	wildmon 5, ODDISH
+	wildmon 5, PORYGON
+	wildmon 5, PORYGON
+	wildmon 5, PORYGON
 	; nite
-	wildmon  5, SANDSHREW, ALOLAN_FORM
-	wildmon  5, SPINARAK
-	wildmon  5, JOLTIK
-	wildmon  5, ODDISH
-	wildmon  5, PORYGON
-	wildmon  5, PORYGON
-	wildmon  5, PORYGON
+	wildmon 5, SANDSHREW, ALOLAN_FORM
+	wildmon 5, SPINARAK
+	wildmon 5, JOLTIK
+	wildmon 5, ODDISH
+	wildmon 5, PORYGON
+	wildmon 5, PORYGON
+	wildmon 5, PORYGON
 	end_grass_wildmons
 	
 	def_grass_wildmons OLIVINE_CITY
@@ -1463,53 +1463,53 @@
 	wildmon 15, SNOM 
 	wildmon 15, SANDSHREW
 	wildmon 15, KOFFING
-	wildmon 15, APPLIN
-	wildmon 15, APPLIN
-	wildmon 15, APPLIN
+	wildmon 15, TYNAMO
+	wildmon 15, TYNAMO
+	wildmon 15, TYNAMO
 	; day
 	wildmon 15, MEOWTH, GALARIAN_FORM
 	wildmon 15, SNOM
 	wildmon 15, SANDSHREW
 	wildmon 15, KOFFING
-	wildmon 15, APPLIN
-	wildmon 15, APPLIN
-	wildmon 15, APPLIN
+	wildmon 15, TYNAMO
+	wildmon 15, TYNAMO
+	wildmon 15, TYNAMO
 	; nite
 	wildmon 15, MEOWTH, GALARIAN_FORM
 	wildmon 15, SNOM
 	wildmon 15, SANDSHREW
 	wildmon 15, KOFFING
-	wildmon 15, APPLIN
-	wildmon 15, APPLIN
-	wildmon 15, APPLIN
+	wildmon 15, TYNAMO
+	wildmon 15, TYNAMO
+	wildmon 15, TYNAMO
 	end_grass_wildmons
 	
 	def_grass_wildmons CIANWOOD_CITY
 	db 20 percent ; encounter rate
 	; morn
-	wildmon 15, MR__MIME, GALARIAN_FORM
+	wildmon 15, MAKUHITA
 	wildmon 15, TANGELA
 	wildmon 15, RHYHORN
-	wildmon 15, JIGGLYPUFF
-	wildmon 15, MR__MIME
-	wildmon 15, MR__MIME
-	wildmon 15, MR__MIME
+	wildmon 15, GEODUDE
+	wildmon 15, MUNCHLAX
+	wildmon 15, MUNCHLAX
+	wildmon 15, MUNCHLAX
 	; day
-	wildmon 15, MR__MIME, GALARIAN_FORM
+	wildmon 15, MAKUHITA
 	wildmon 15, TANGELA
 	wildmon 15, RHYHORN
-	wildmon 15, JIGGLYPUFF
-	wildmon 15, MR__MIME
-	wildmon 15, MR__MIME
-	wildmon 15, MR__MIME
+	wildmon 15, GEODUDE
+	wildmon 15, MUNCHLAX
+	wildmon 15, MUNCHLAX
+	wildmon 15, MUNCHLAX
 	; nite
-	wildmon 15, MR__MIME, GALARIAN_FORM
+	wildmon 15, MAKUHITA
 	wildmon 15, TANGELA
 	wildmon 15, RHYHORN
-	wildmon 15, JIGGLYPUFF
-	wildmon 15, MR__MIME
-	wildmon 15, MR__MIME
-	wildmon 15, MR__MIME
+	wildmon 15, GEODUDE
+	wildmon 15, MUNCHLAX
+	wildmon 15, MUNCHLAX
+	wildmon 15, MUNCHLAX
 	end_grass_wildmons
 	
 	def_grass_wildmons MAHOGANY_TOWN
@@ -1517,7 +1517,7 @@
 	; morn
 	wildmon 20, TAUROS, TAUROS_PALDEAN_FIRE_FORM
 	wildmon 20, TAUROS, TAUROS_PALDEAN_WATER_FORM
-	wildmon 20, MAGNEMITE
+	wildmon 20, ROTOM
 	wildmon 20, GIRAFARIG
 	wildmon 20, DREEPY
 	wildmon 20, DREEPY
@@ -1525,7 +1525,7 @@
 	; day
 	wildmon 20, TAUROS, TAUROS_PALDEAN_FIRE_FORM
 	wildmon 20, TAUROS, TAUROS_PALDEAN_WATER_FORM
-	wildmon 20, MAGNEMITE
+	wildmon 20, ROTOM
 	wildmon 20, GIRAFARIG
 	wildmon 20, DREEPY
 	wildmon 20, DREEPY
@@ -1533,7 +1533,7 @@
 	; nite
 	wildmon 20, TAUROS, TAUROS_PALDEAN_FIRE_FORM
 	wildmon 20, TAUROS, TAUROS_PALDEAN_WATER_FORM
-	wildmon 20, MAGNEMITE
+	wildmon 20, ROTOM
 	wildmon 20, GIRAFARIG
 	wildmon 20, DREEPY
 	wildmon 20, DREEPY
@@ -1545,27 +1545,27 @@
 	; morn
 	wildmon 12, KRABBY
 	wildmon 12, EXEGGCUTE
-	wildmon 12, GEODUDE
+	wildmon 12, STARYU
 	wildmon 12, LILEEP
-	wildmon 12, MUNCHLAX
-	wildmon 12, MUNCHLAX
-	wildmon 12, MUNCHLAX
+	wildmon 12, APPLIN
+	wildmon 12, APPLIN
+	wildmon 12, APPLIN
 	; day
 	wildmon 12, KRABBY
 	wildmon 12, EXEGGCUTE
-	wildmon 12, GEODUDE
+	wildmon 12, STARYU
 	wildmon 12, LILEEP
-	wildmon 12, MUNCHLAX
-	wildmon 12, MUNCHLAX
-	wildmon 12, MUNCHLAX
+	wildmon 12, APPLIN
+	wildmon 12, APPLIN
+	wildmon 12, APPLIN
 	; nite
 	wildmon 12, KRABBY
 	wildmon 12, EXEGGCUTE
-	wildmon 12, GEODUDE
+	wildmon 12, STARYU
 	wildmon 12, LILEEP
-	wildmon 12, MUNCHLAX
-	wildmon 12, MUNCHLAX
-	wildmon 12, MUNCHLAX
+	wildmon 12, APPLIN
+	wildmon 12, APPLIN
+	wildmon 12, APPLIN
 	end_grass_wildmons
 
 	def_grass_wildmons ROUTE_31

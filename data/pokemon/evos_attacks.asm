@@ -289,8 +289,8 @@ endc
 	learnset 12, FIRE_SPIN
 	learnset 16, WILL_O_WISP
 	learnset 20, NIGHT_SHADE
-	learnset 26, FLAME_CHARGE
-	learnset 32, FLAMETHROWER
+	learnset 26, FIRE_PUNCH
+	learnset 26, FLAMETHROWER
 	
 	evos_attacks Armarouge
 	learnset 1, LEER
@@ -300,12 +300,11 @@ endc
 	learnset 12, FIRE_SPIN
 	learnset 16, WILL_O_WISP
 	learnset 20, PSYBEAM
-	learnset 26, FLAME_CHARGE
-	learnset 32, FLAMETHROWER
-	learnset 37, CALM_MIND
-	learnset 44, ENERGY_BALL
-	learnset 50, FIRE_BLAST
-	learnset 60, AURA_SPHERE
+	learnset 26, FLAMETHROWER
+	learnset 32, CALM_MIND
+	learnset 37, PSYCHIC_M
+	learnset 44, FIRE_BLAST
+	learnset 50, AURA_SPHERE
 	
 	evos_attacks Ceruledge
 	learnset 1, LEER
@@ -315,12 +314,11 @@ endc
 	learnset 12, FIRE_SPIN
 	learnset 16, WILL_O_WISP
 	learnset 20, SHADOW_CLAW
-	learnset 26, FLAME_CHARGE
-	learnset 32, FLAMETHROWER
-	learnset 37, SWORDS_DANCE
-	learnset 44, IRON_HEAD
-	learnset 50, FLARE_BLITZ
-	learnset 60, DRAIN_PUNCH
+	learnset 26, FIRE_PUNCH
+	learnset 32, SWORDS_DANCE
+	learnset 37, DRAGON_CLAW
+	learnset 44, FLARE_BLITZ
+	learnset 50, DRAIN_PUNCH
 
 	evos_attacks Weedle
 	evo_data EVOLVE_LEVEL, 7, KAKUNA
@@ -407,7 +405,7 @@ endc
 	learnset 1, PROTECT
 	learnset 4, RECOVER
 	learnset 8, REVERSAL
-	learnset 12, PSYBEAM
+	learnset 12, HIDDEN_POWER
 	learnset 16, CHARM
 	learnset 24, LIGHT_SCREEN
 	learnset 24, REFLECT
@@ -420,12 +418,13 @@ endc
 	evo_data EVOLVE_LEVEL, 38, REUNICLUS
 	learnset 1, CONFUSION
 	learnset 1, PROTECT
-	learnset 4, RECOVER
-	learnset 8, REVERSAL
-	learnset 12, PSYBEAM
-	learnset 16, CHARM
-	learnset 24, LIGHT_SCREEN
-	learnset 24, REFLECT
+	learnset 1, RECOVER
+	learnset 1, REVERSAL
+	learnset 1, HIDDEN_POWER
+	learnset 1, CHARM
+	learnset 1, LIGHT_SCREEN
+	learnset 1, REFLECT
+	learnset 1, PSYBEAM
 	learnset 33, PAIN_SPLIT
 	learnset 36, PSYCHIC_M
 	learnset 40, SKILL_SWAP
@@ -434,14 +433,15 @@ endc
 	evos_attacks Reuniclus
 	learnset 1, CONFUSION
 	learnset 1, PROTECT
-	learnset 4, RECOVER
-	learnset 8, REVERSAL
-	learnset 12, PSYBEAM
-	learnset 16, CHARM
-	learnset 24, LIGHT_SCREEN
-	learnset 24, REFLECT
-	learnset 33, PAIN_SPLIT
-	learnset 36, PSYCHIC_M
+	learnset 1, RECOVER
+	learnset 1, REVERSAL
+	learnset 1, HIDDEN_POWER
+	learnset 1, CHARM
+	learnset 1, LIGHT_SCREEN
+	learnset 1, REFLECT
+	learnset 1, PAIN_SPLIT
+	learnset 1, PSYCHIC_M
+	learnset 1, SEISMIC_TOSS
 	learnset 40, SKILL_SWAP
 	learnset 44, FUTURE_SIGHT
 

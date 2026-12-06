@@ -1,7 +1,7 @@
 	bst 510,  70,  50,  97, 105,  97,  91
 	;   bst   hp  atk  def  sat  sdf  spe
 
-	db ELECTRIC, GHOST ; type
+	db DRAGON, GHOST ; type
 	db 45 ; catch rate
 	db 54 ; base exp
 	db NO_ITEM, SPELL_TAG ; held items

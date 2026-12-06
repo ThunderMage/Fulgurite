@@ -507,26 +507,26 @@
 	def_grass_wildmons ROUTE_6
 	db 12 percent ; encounter rate
 	; morn
-	wildmon 12, IGGLYBUFF
+	wildmon 12, CLEFFA
 	wildmon 12, BONSLY
 	wildmon 12, DITTO
-	wildmon 12, CLEFFA
+	wildmon 12, IGGLYBUFF
 	wildmon 12, MIME_JR_
 	wildmon 12, MIME_JR_
 	wildmon 12, MIME_JR_
 	; day
-	wildmon 12, IGGLYBUFF
+	wildmon 12, CLEFFA
 	wildmon 12, BONSLY
 	wildmon 12, DITTO
-	wildmon 12, CLEFFA
+	wildmon 12, IGGLYBUFF
 	wildmon 12, MIME_JR_
 	wildmon 12, MIME_JR_
 	wildmon 12, MIME_JR_
 	; nite
-	wildmon 12, IGGLYBUFF
+	wildmon 12, CLEFFA
 	wildmon 12, BONSLY
 	wildmon 12, DITTO
-	wildmon 12, CLEFFA
+	wildmon 12, IGGLYBUFF
 	wildmon 12, MIME_JR_
 	wildmon 12, MIME_JR_
 	wildmon 12, MIME_JR_
@@ -566,26 +566,26 @@
 	wildmon 16, SCYTHER
 	wildmon 16, PINSIR
 	wildmon 16, HERACROSS
+	wildmon 16, MAGNEMITE
 	wildmon 16, MISDREAVUS
-	wildmon 16, ROTOM
-	wildmon 16, ROTOM
-	wildmon 16, ROTOM
+	wildmon 16, MISDREAVUS
+	wildmon 16, MISDREAVUS
 	; day
 	wildmon 16, SCYTHER
 	wildmon 16, PINSIR
 	wildmon 16, HERACROSS
+	wildmon 16, MAGNEMITE
 	wildmon 16, MISDREAVUS
-	wildmon 16, ROTOM
-	wildmon 16, ROTOM
-	wildmon 16, ROTOM
+	wildmon 16, MISDREAVUS
+	wildmon 16, MISDREAVUS
 	; nite
 	wildmon 16, SCYTHER
 	wildmon 16, PINSIR
 	wildmon 16, HERACROSS
+	wildmon 16, MAGNEMITE
 	wildmon 16, MISDREAVUS
-	wildmon 16, ROTOM
-	wildmon 16, ROTOM
-	wildmon 16, ROTOM
+	wildmon 16, MISDREAVUS
+	wildmon 16, MISDREAVUS
 	end_grass_wildmons
 
 	def_grass_wildmons ROUTE_9
