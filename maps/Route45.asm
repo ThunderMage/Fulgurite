@@ -15,13 +15,13 @@ Route45_MapScriptHeader:
 	bg_event 16, 21, BGEVENT_JUMPSTD, cavegrotto, HIDDENGROTTO_ROUTE_45
 
 	def_object_events
-	object_event 19, 75, SPRITE_DRAGON_TAMER, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 0, 2, -1, 0, OBJECTTYPE_SCRIPT, 0, Route45Dragon_tamerScript, -1
+	; object_event 19, 75, SPRITE_DRAGON_TAMER, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 0, 2, -1, 0, OBJECTTYPE_SCRIPT, 0, Route45Dragon_tamerScript, -1
 	; object_event  5, 59, SPRITE_BATTLE_GIRL, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, 0, OBJECTTYPE_GENERICTRAINER, 1, GenericTrainerBattleGirlNozomi, -1
 	; object_event 12, 18, SPRITE_HIKER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, 0, OBJECTTYPE_GENERICTRAINER, 1, GenericTrainerHikerErik, -1
 	object_event 19, 65, SPRITE_HIKER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, 0, OBJECTTYPE_GENERICTRAINER, 2, GenericTrainerHikerMichael, -1
-	object_event  7, 28, SPRITE_HIKER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, 0, OBJECTTYPE_TRAINER, 2, TrainerHikerParry, -1
-	object_event 13, 65, SPRITE_HIKER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, 0, OBJECTTYPE_GENERICTRAINER, 1, GenericTrainerHikerTimothy, -1
-	object_event 16, 50, SPRITE_BLACK_BELT, SPRITEMOVEDATA_SPINRANDOM_FAST, 0, 0, -1, 0, OBJECTTYPE_TRAINER, 2, TrainerBlackbeltKenji, -1
+	; object_event  7, 28, SPRITE_HIKER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, 0, OBJECTTYPE_TRAINER, 2, TrainerHikerParry, -1
+	; object_event 13, 65, SPRITE_HIKER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, 0, OBJECTTYPE_GENERICTRAINER, 1, GenericTrainerHikerTimothy, -1
+	; object_event 16, 50, SPRITE_BLACK_BELT, SPRITEMOVEDATA_SPINRANDOM_FAST, 0, 0, -1, 0, OBJECTTYPE_TRAINER, 2, TrainerBlackbeltKenji, -1
 	; object_event 21, 18, SPRITE_ACE_TRAINER_M, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, 0, OBJECTTYPE_GENERICTRAINER, 1, GenericTrainerCooltrainermRyan, -1
 	; object_event  6, 33, SPRITE_ACE_TRAINER_F, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, 0, OBJECTTYPE_GENERICTRAINER, 3, GenericTrainerCooltrainerfKelly, -1
 	fruittree_event 20, 80, FRUITTREE_ROUTE_45, LEPPA_BERRY, PAL_NPC_RED
@@ -29,123 +29,123 @@ Route45_MapScriptHeader:
 	itemball_event  5, 66, REVIVE, 1, EVENT_ROUTE_45_REVIVE
 	itemball_event  7, 20, ELIXIR, 1, EVENT_ROUTE_45_ELIXIR
 	itemball_event 15, 32, MAX_POTION, 1, EVENT_ROUTE_45_MAX_POTION
-	object_event  4, 70, SPRITE_CAMPER, SPRITEMOVEDATA_SPINRANDOM_SLOW, 0, 0, -1, 0, OBJECTTYPE_GENERICTRAINER, 2, GenericTrainerCamperQuentin, -1
+	; object_event  4, 70, SPRITE_CAMPER, SPRITEMOVEDATA_SPINRANDOM_SLOW, 0, 0, -1, 0, OBJECTTYPE_GENERICTRAINER, 2, GenericTrainerCamperQuentin, -1
 
 	object_const_def
-	const ROUTE45_DRAGON_TAMER
+	; const ROUTE45_DRAGON_TAMER
 
-Route45Dragon_tamerScript:
-	checkevent EVENT_GOT_FOCUS_SASH_FROM_ROUTE_45_LEADER
-	iftrue_jumptextfaceplayer .AfterText2
-	faceplayer
-	checkevent EVENT_BEAT_DRAGON_TAMER_AEGON
-	iftruefwd .Beaten
-	checkevent EVENT_BEAT_BATTLE_GIRL_NOZOMI
-	iffalse_jumptext .IntroText
-	checkevent EVENT_BEAT_BLACKBELT_KENJI
-	iffalse_jumptext .IntroText
-	checkevent EVENT_BEAT_HIKER_ERIK
-	iffalse_jumptext .IntroText
-	checkevent EVENT_BEAT_HIKER_MICHAEL
-	iffalse_jumptext .IntroText
-	checkevent EVENT_BEAT_HIKER_PARRY
-	iffalse_jumptext .IntroText
-	checkevent EVENT_BEAT_HIKER_TIMOTHY
-	iffalse_jumptext .IntroText
-	checkevent EVENT_BEAT_COOLTRAINERM_RYAN
-	iffalse_jumptext .IntroText
-	checkevent EVENT_BEAT_COOLTRAINERF_KELLY
-	iffalse_jumptext .IntroText
-	checkevent EVENT_BEAT_CAMPER_QUENTIN
-	iffalse_jumptext .IntroText
-	opentext
-	writetext .QuestionText
-	yesorno
-	iffalse_jumpopenedtext .RefusedText
-	writetext .SeenText
-	waitbutton
-	closetext
-	winlosstext .BeatenText, 0
-	setlasttalked ROUTE45_DRAGON_TAMER
-	loadtrainer DRAGON_TAMER, AEGON
-	startbattle
-	reloadmapafterbattle
-	setevent EVENT_BEAT_DRAGON_TAMER_AEGON
-.Beaten:
-	opentext
-	writetext .AfterText1
-	promptbutton
-	verbosegiveitem FOCUS_SASH
-	iffalse_endtext
-	setevent EVENT_GOT_FOCUS_SASH_FROM_ROUTE_45_LEADER
-	jumpthisopenedtext
+; Route45Dragon_tamerScript:
+	; checkevent EVENT_GOT_FOCUS_SASH_FROM_ROUTE_45_LEADER
+	; iftrue_jumptextfaceplayer .AfterText2
+	; faceplayer
+	; checkevent EVENT_BEAT_DRAGON_TAMER_AEGON
+	; iftruefwd .Beaten
+	; checkevent EVENT_BEAT_BATTLE_GIRL_NOZOMI
+	; iffalse_jumptext .IntroText
+	; checkevent EVENT_BEAT_BLACKBELT_KENJI
+	; iffalse_jumptext .IntroText
+	; checkevent EVENT_BEAT_HIKER_ERIK
+	; iffalse_jumptext .IntroText
+	; checkevent EVENT_BEAT_HIKER_MICHAEL
+	; iffalse_jumptext .IntroText
+	; checkevent EVENT_BEAT_HIKER_PARRY
+	; iffalse_jumptext .IntroText
+	; checkevent EVENT_BEAT_HIKER_TIMOTHY
+	; iffalse_jumptext .IntroText
+	; checkevent EVENT_BEAT_COOLTRAINERM_RYAN
+	; iffalse_jumptext .IntroText
+	; checkevent EVENT_BEAT_COOLTRAINERF_KELLY
+	; iffalse_jumptext .IntroText
+	; checkevent EVENT_BEAT_CAMPER_QUENTIN
+	; iffalse_jumptext .IntroText
+	; opentext
+	; writetext .QuestionText
+	; yesorno
+	; iffalse_jumpopenedtext .RefusedText
+	; writetext .SeenText
+	; waitbutton
+	; closetext
+	; winlosstext .BeatenText, 0
+	; setlasttalked ROUTE45_DRAGON_TAMER
+	; loadtrainer DRAGON_TAMER, AEGON
+	; startbattle
+	; reloadmapafterbattle
+	; setevent EVENT_BEAT_DRAGON_TAMER_AEGON
+; .Beaten:
+	; opentext
+	; writetext .AfterText1
+	; promptbutton
+	; verbosegiveitem FOCUS_SASH
+	; iffalse_endtext
+	; setevent EVENT_GOT_FOCUS_SASH_FROM_ROUTE_45_LEADER
+	; jumpthisopenedtext
 
-.AfterText2:
-	text "The art of train-"
-	line "ing Dragon-type"
-	cont "#mon is just"
-	cont "amazing."
+; .AfterText2:
+	; text "The art of train-"
+	; line "ing Dragon-type"
+	; cont "#mon is just"
+	; cont "amazing."
 
-	para "You should become"
-	line "a Dragon Tamer"
-	cont "too."
-	done
+	; para "You should become"
+	; line "a Dragon Tamer"
+	; cont "too."
+	; done
 
-.IntroText:
-	text "I'm training my"
-	line "dragons here."
+; .IntroText:
+	; text "I'm training my"
+	; line "dragons here."
 
-	para "Huh? A battle?"
-	line "I want a good one,"
+	; para "Huh? A battle?"
+	; line "I want a good one,"
 
-	para "so prove to me"
-	line "that you're strong."
+	; para "so prove to me"
+	; line "that you're strong."
 
-	para "Win against every"
-	line "trainer on this"
+	; para "Win against every"
+	; line "trainer on this"
 
-	para "route and I'll"
-	line "battle you."
-	done
+	; para "route and I'll"
+	; line "battle you."
+	; done
 
-.QuestionText:
-	text "Oh, you're ready."
-	line "It's time for a"
-	cont "duel: your #mon"
-	cont "versus my dragons."
+; .QuestionText:
+	; text "Oh, you're ready."
+	; line "It's time for a"
+	; cont "duel: your #mon"
+	; cont "versus my dragons."
 
-	para "Should we start"
-	line "now?"
-	done
+	; para "Should we start"
+	; line "now?"
+	; done
 
-.RefusedText:
-	text "No problem."
-	line "I'll keep on"
-	cont "training."
-	done
+; .RefusedText:
+	; text "No problem."
+	; line "I'll keep on"
+	; cont "training."
+	; done
 
-.SeenText:
-	text "Let's see if you"
-	line "can handle my"
+; .SeenText:
+	; text "Let's see if you"
+	; line "can handle my"
 
-	para "dragons' unyield-"
-	line "ing focus."
-	cont "Go, Dragonite!"
-	done
+	; para "dragons' unyield-"
+	; line "ing focus."
+	; cont "Go, Dragonite!"
+	; done
 
-.BeatenText:
-	text "How powerful!"
-	line "My #mon were"
-	cont "no match for you."
-	done
+; .BeatenText:
+	; text "How powerful!"
+	; line "My #mon were"
+	; cont "no match for you."
+	; done
 
-.AfterText1:
-	text "Your strength"
-	line "rivals my own!"
+; .AfterText1:
+	; text "Your strength"
+	; line "rivals my own!"
 
-	para "Take this. You"
-	line "deserve it."
-	done
+	; para "Take this. You"
+	; line "deserve it."
+	; done
 
 ; GenericTrainerBattleGirlNozomi:
 	; generictrainer BATTLE_GIRL, NOZOMI, EVENT_BEAT_BATTLE_GIRL_NOZOMI, BattleGirlNozomiSeenText, BattleGirlNozomiBeatenText
@@ -154,107 +154,107 @@ Route45Dragon_tamerScript:
 	; line "workout, <PLAYER>!"
 	; done
 
-TrainerBlackbeltKenji:
-	trainer BLACKBELT_T, KENJI1, EVENT_BEAT_BLACKBELT_KENJI, BlackbeltKenji1SeenText, BlackbeltKenji1BeatenText, 0, BlackbeltKenji1Script
+; TrainerBlackbeltKenji:
+	; trainer BLACKBELT_T, KENJI1, EVENT_BEAT_BLACKBELT_KENJI, BlackbeltKenji1SeenText, BlackbeltKenji1BeatenText, 0, BlackbeltKenji1Script
 
-BlackbeltKenji1Script:
-	loadvar VAR_CALLERID, PHONE_BLACKBELT_KENJI
-	opentext
-	checkcellnum PHONE_BLACKBELT_KENJI
-	iftruefwd .Registered
-	checkevent EVENT_KENJI_ASKED_FOR_PHONE_NUMBER
-	iftruefwd .AskedAlready
-	special Special_SampleKenjiBreakCountdown
-	writetext BlackbeltKenjiAfterBattleText
-	waitbutton
-	setevent EVENT_KENJI_ASKED_FOR_PHONE_NUMBER
-	scall Route45AskNumber1M
-	sjumpfwd .AskForNumber
+; BlackbeltKenji1Script:
+	; loadvar VAR_CALLERID, PHONE_BLACKBELT_KENJI
+	; opentext
+	; checkcellnum PHONE_BLACKBELT_KENJI
+	; iftruefwd .Registered
+	; checkevent EVENT_KENJI_ASKED_FOR_PHONE_NUMBER
+	; iftruefwd .AskedAlready
+	; special Special_SampleKenjiBreakCountdown
+	; writetext BlackbeltKenjiAfterBattleText
+	; waitbutton
+	; setevent EVENT_KENJI_ASKED_FOR_PHONE_NUMBER
+	; scall Route45AskNumber1M
+	; sjumpfwd .AskForNumber
 
-.AskedAlready:
-	scall Route45AskNumber2M
-.AskForNumber:
-	askforphonenumber PHONE_BLACKBELT_KENJI
-	ifequalfwd $1, Route45PhoneFullM
-	ifequalfwd $2, Route45NumberDeclinedM
-	gettrainername BLACKBELT_T, KENJI1, STRING_BUFFER_3
-	scall Route45RegisteredNumberM
-	sjumpfwd Route45NumberAcceptedM
+; .AskedAlready:
+	; scall Route45AskNumber2M
+; .AskForNumber:
+	; askforphonenumber PHONE_BLACKBELT_KENJI
+	; ifequalfwd $1, Route45PhoneFullM
+	; ifequalfwd $2, Route45NumberDeclinedM
+	; gettrainername BLACKBELT_T, KENJI1, STRING_BUFFER_3
+	; scall Route45RegisteredNumberM
+	; sjumpfwd Route45NumberAcceptedM
 
-.Registered:
-	readvar VAR_KENJI_BREAK
-	ifnotequal $1, Route45NumberAcceptedM
-	checktime 1 << MORN
-	iftruefwd .Morning
-	checktime (1 << EVE) | (1 << NITE)
-	iftruefwd .Night
-	checkevent EVENT_KENJI_ON_BREAK
-	iffalsefwd Route45NumberAcceptedM
-	scall Route45GiftM
-	verbosegiveitem PP_UP
-	iffalsefwd .NoRoom
-	clearevent EVENT_KENJI_ON_BREAK
-	special Special_SampleKenjiBreakCountdown
-	sjumpfwd Route45NumberAcceptedM
+; .Registered:
+	; readvar VAR_KENJI_BREAK
+	; ifnotequal $1, Route45NumberAcceptedM
+	; checktime 1 << MORN
+	; iftruefwd .Morning
+	; checktime (1 << EVE) | (1 << NITE)
+	; iftruefwd .Night
+	; checkevent EVENT_KENJI_ON_BREAK
+	; iffalsefwd Route45NumberAcceptedM
+	; scall Route45GiftM
+	; verbosegiveitem PP_UP
+	; iffalsefwd .NoRoom
+	; clearevent EVENT_KENJI_ON_BREAK
+	; special Special_SampleKenjiBreakCountdown
+	; sjumpfwd Route45NumberAcceptedM
 
-.Morning:
-	jumpthisopenedtext
+; .Morning:
+	; jumpthisopenedtext
 
-	text "I'm going to train"
-	line "a bit more before"
-	cont "I break for lunch."
-	done
+	; text "I'm going to train"
+	; line "a bit more before"
+	; cont "I break for lunch."
+	; done
 
-.Night:
-	jumpthisopenedtext
+; .Night:
+	; jumpthisopenedtext
 
-	text "We had plenty of"
-	line "rest at lunch, so"
+	; text "We had plenty of"
+	; line "rest at lunch, so"
 
-	para "now we're all"
-	line "ready to go again!"
+	; para "now we're all"
+	; line "ready to go again!"
 
-	para "We're going to"
-	line "train again!"
-	done
+	; para "We're going to"
+	; line "train again!"
+	; done
 
-.NoRoom:
-	sjumpfwd Route45PackFullM
+; .NoRoom:
+	; sjumpfwd Route45PackFullM
 
-Route45AskNumber1M:
-	jumpstd asknumber1m
+; Route45AskNumber1M:
+	; jumpstd asknumber1m
 
-Route45AskNumber2M:
-	jumpstd asknumber2m
+; Route45AskNumber2M:
+	; jumpstd asknumber2m
 
-Route45RegisteredNumberM:
-	jumpstd registerednumberm
+; Route45RegisteredNumberM:
+	; jumpstd registerednumberm
 
-Route45NumberAcceptedM:
-	jumpstd numberacceptedm
+; Route45NumberAcceptedM:
+	; jumpstd numberacceptedm
 
-Route45NumberDeclinedM:
-	jumpstd numberdeclinedm
+; Route45NumberDeclinedM:
+	; jumpstd numberdeclinedm
 
-Route45PhoneFullM:
-	jumpstd phonefullm
+; Route45PhoneFullM:
+	; jumpstd phonefullm
 
-Route45RematchM:
-	jumpstd rematchm
+; Route45RematchM:
+	; jumpstd rematchm
 
-Route45GiftM:
-	jumpstd giftm
+; Route45GiftM:
+	; jumpstd giftm
 
-Route45PackFullM:
-	jumpstd packfullm
+; Route45PackFullM:
+	; jumpstd packfullm
 
-HikerParryHasIron:
-	setevent EVENT_PARRY_IRON
-	jumpstd packfullm
-	end
+; HikerParryHasIron:
+	; setevent EVENT_PARRY_IRON
+	; jumpstd packfullm
+	; end
 
-Route45RematchGiftM:
-	jumpstd rematchgiftm
+; Route45RematchGiftM:
+	; jumpstd rematchgiftm
 
 ; GenericTrainerHikerErik:
 	; generictrainer HIKER, ERIK, EVENT_BEAT_HIKER_ERIK, HikerErikSeenText, HikerErikBeatenText
@@ -278,100 +278,100 @@ GenericTrainerHikerMichael:
 	para "I can't help it!"
 	done
 
-TrainerHikerParry:
-	trainer HIKER, PARRY1, EVENT_BEAT_HIKER_PARRY, HikerParry1SeenText, HikerParry1BeatenText, 0, HikerParry1Script
+; TrainerHikerParry:
+	; trainer HIKER, PARRY1, EVENT_BEAT_HIKER_PARRY, HikerParry1SeenText, HikerParry1BeatenText, 0, HikerParry1Script
 
-HikerParry1Script:
-	loadvar VAR_CALLERID, PHONE_HIKER_PARRY
-	opentext
-	checkflag ENGINE_PARRY_READY_FOR_REMATCH
-	iftruefwd .WantsBattle
-	checkcellnum PHONE_HIKER_PARRY
-	iftrue Route45NumberAcceptedM
-	checkevent EVENT_PARRY_ASKED_FOR_PHONE_NUMBER
-	iftruefwd .AskedAlready
-	writetext HikerParryAfterBattleText
-	promptbutton
-	setevent EVENT_PARRY_ASKED_FOR_PHONE_NUMBER
-	scall Route45AskNumber1M
-	sjumpfwd .AskForNumber
+; HikerParry1Script:
+	; loadvar VAR_CALLERID, PHONE_HIKER_PARRY
+	; opentext
+	; checkflag ENGINE_PARRY_READY_FOR_REMATCH
+	; iftruefwd .WantsBattle
+	; checkcellnum PHONE_HIKER_PARRY
+	; iftrue Route45NumberAcceptedM
+	; checkevent EVENT_PARRY_ASKED_FOR_PHONE_NUMBER
+	; iftruefwd .AskedAlready
+	; writetext HikerParryAfterBattleText
+	; promptbutton
+	; setevent EVENT_PARRY_ASKED_FOR_PHONE_NUMBER
+	; scall Route45AskNumber1M
+	; sjumpfwd .AskForNumber
 
-.AskedAlready:
-	scall Route45AskNumber2M
-.AskForNumber:
-	askforphonenumber PHONE_HIKER_PARRY
-	ifequal $1, Route45PhoneFullM
-	ifequal $2, Route45NumberDeclinedM
-	gettrainername HIKER, PARRY1, STRING_BUFFER_3
-	scall Route45RegisteredNumberM
-	sjump Route45NumberAcceptedM
+; .AskedAlready:
+	; scall Route45AskNumber2M
+; .AskForNumber:
+	; askforphonenumber PHONE_HIKER_PARRY
+	; ifequal $1, Route45PhoneFullM
+	; ifequal $2, Route45NumberDeclinedM
+	; gettrainername HIKER, PARRY1, STRING_BUFFER_3
+	; scall Route45RegisteredNumberM
+	; sjump Route45NumberAcceptedM
 
-.WantsBattle:
-	scall Route45RematchM
-	winlosstext HikerParry1BeatenText, 0
-	readmem wParryFightCount
-	ifequalfwd 2, .Fight2
-	ifequalfwd 1, .Fight1
-	ifequalfwd 0, .LoadFight0
-.Fight2:
-	checkevent EVENT_RESTORED_POWER_TO_KANTO
-	iftruefwd .LoadFight2
-.Fight1:
-	checkevent EVENT_BEAT_ELITE_FOUR
-	iftruefwd .LoadFight1
-.LoadFight0:
-	loadtrainer HIKER, PARRY1
-	startbattle
-	reloadmapafterbattle
-	loadmem wParryFightCount, 1
-	clearflag ENGINE_PARRY_READY_FOR_REMATCH
-	end
+; .WantsBattle:
+	; scall Route45RematchM
+	; winlosstext HikerParry1BeatenText, 0
+	; readmem wParryFightCount
+	; ifequalfwd 2, .Fight2
+	; ifequalfwd 1, .Fight1
+	; ifequalfwd 0, .LoadFight0
+; .Fight2:
+	; checkevent EVENT_RESTORED_POWER_TO_KANTO
+	; iftruefwd .LoadFight2
+; .Fight1:
+	; checkevent EVENT_BEAT_ELITE_FOUR
+	; iftruefwd .LoadFight1
+; .LoadFight0:
+	; loadtrainer HIKER, PARRY1
+	; startbattle
+	; reloadmapafterbattle
+	; loadmem wParryFightCount, 1
+	; clearflag ENGINE_PARRY_READY_FOR_REMATCH
+	; end
 
-.LoadFight1:
-	loadtrainer HIKER, PARRY2
-	startbattle
-	reloadmapafterbattle
-	loadmem wParryFightCount, 2
-	clearflag ENGINE_PARRY_READY_FOR_REMATCH
-	end
+; .LoadFight1:
+	; loadtrainer HIKER, PARRY2
+	; startbattle
+	; reloadmapafterbattle
+	; loadmem wParryFightCount, 2
+	; clearflag ENGINE_PARRY_READY_FOR_REMATCH
+	; end
 
-.LoadFight2:
-	loadtrainer HIKER, PARRY3
-	startbattle
-	reloadmapafterbattle
-	clearflag ENGINE_PARRY_READY_FOR_REMATCH
-	checkevent EVENT_PARRY_IRON
-	iftruefwd .HasIron
-	checkevent EVENT_GOT_IRON_FROM_PARRY
-	iftruefwd .GotIron
-	scall Route45RematchGiftM
-	verbosegiveitem IRON
-	iffalse HikerParryHasIron
-	setevent EVENT_GOT_IRON_FROM_PARRY
-	sjump Route45NumberAcceptedM
+; .LoadFight2:
+	; loadtrainer HIKER, PARRY3
+	; startbattle
+	; reloadmapafterbattle
+	; clearflag ENGINE_PARRY_READY_FOR_REMATCH
+	; checkevent EVENT_PARRY_IRON
+	; iftruefwd .HasIron
+	; checkevent EVENT_GOT_IRON_FROM_PARRY
+	; iftruefwd .GotIron
+	; scall Route45RematchGiftM
+	; verbosegiveitem IRON
+	; iffalse HikerParryHasIron
+	; setevent EVENT_GOT_IRON_FROM_PARRY
+	; sjump Route45NumberAcceptedM
 
-.GotIron:
-	end
+; .GotIron:
+	; end
 
-.HasIron:
-	opentext
-	writetext HikerParryGivesIronText
-	waitbutton
-	verbosegiveitem IRON
-	iffalse HikerParryHasIron
-	clearevent EVENT_PARRY_IRON
-	setevent EVENT_GOT_IRON_FROM_PARRY
-	sjump Route45NumberAcceptedM
+; .HasIron:
+	; opentext
+	; writetext HikerParryGivesIronText
+	; waitbutton
+	; verbosegiveitem IRON
+	; iffalse HikerParryHasIron
+	; clearevent EVENT_PARRY_IRON
+	; setevent EVENT_GOT_IRON_FROM_PARRY
+	; sjump Route45NumberAcceptedM
 
-GenericTrainerHikerTimothy:
-	generictrainer HIKER, TIMOTHY, EVENT_BEAT_HIKER_TIMOTHY, HikerTimothySeenText, HikerTimothyBeatenText
+; GenericTrainerHikerTimothy:
+	; generictrainer HIKER, TIMOTHY, EVENT_BEAT_HIKER_TIMOTHY, HikerTimothySeenText, HikerTimothyBeatenText
 
-	text "The best thing to"
-	line "ever happen to me"
+	; text "The best thing to"
+	; line "ever happen to me"
 
-	para "was discovering"
-	line "#mon."
-	done
+	; para "was discovering"
+	; line "#mon."
+	; done
 
 ; GenericTrainerCooltrainermRyan:
 	; generictrainer COOLTRAINERM, RYAN, EVENT_BEAT_COOLTRAINERM_RYAN, CooltrainermRyanSeenText, CooltrainermRyanBeatenText
@@ -397,15 +397,15 @@ GenericTrainerHikerTimothy:
 	; cont "to harm #mon."
 	; done
 
-GenericTrainerCamperQuentin:
-	generictrainer CAMPER, QUENTIN, EVENT_BEAT_CAMPER_QUENTIN, CamperQuentinSeenText, CamperQuentinBeatenText
+; GenericTrainerCamperQuentin:
+	; generictrainer CAMPER, QUENTIN, EVENT_BEAT_CAMPER_QUENTIN, CamperQuentinSeenText, CamperQuentinBeatenText
 
-	text "Have you been to"
-	line "the Battle Tower?"
+	; text "Have you been to"
+	; line "the Battle Tower?"
 
-	para "I never, ever lose"
-	line "there, but…"
-	done
+	; para "I never, ever lose"
+	; line "there, but…"
+	; done
 
 ; BattleGirlNozomiSeenText:
 	; text "This is no place"
@@ -443,76 +443,76 @@ HikerMichaelBeatenText:
 	line "spunky enough!"
 	done
 
-HikerParry1SeenText:
-	text "My #mon are"
-	line "power packed!"
-	done
+; HikerParry1SeenText:
+	; text "My #mon are"
+	; line "power packed!"
+	; done
 
-HikerParry1BeatenText:
-	text "Wahahah! I'm the"
-	line "big loser!"
-	done
+; HikerParry1BeatenText:
+	; text "Wahahah! I'm the"
+	; line "big loser!"
+	; done
 
-HikerParryAfterBattleText:
-	text "I'm not much good"
-	line "at thinking, see?"
+; HikerParryAfterBattleText:
+	; text "I'm not much good"
+	; line "at thinking, see?"
 
-	para "So, I just plow"
-	line "ahead with power!"
-	done
+	; para "So, I just plow"
+	; line "ahead with power!"
+	; done
 
-HikerTimothySeenText:
-	text "Why do I climb"
-	line "mountains?"
+; HikerTimothySeenText:
+	; text "Why do I climb"
+	; line "mountains?"
 
-	para "Because they're"
-	line "there."
+	; para "Because they're"
+	; line "there."
 
-	para "Why do I train"
-	line "#mon?"
+	; para "Why do I train"
+	; line "#mon?"
 
-	para "Because they're"
-	line "there!"
-	done
+	; para "Because they're"
+	; line "there!"
+	; done
 
-HikerTimothyBeatenText:
-	text "Losses…"
-	line "They're there too!"
-	done
+; HikerTimothyBeatenText:
+	; text "Losses…"
+	; line "They're there too!"
+	; done
 
-HikerParryGivesIronText:
-	text "I just can't find"
-	line "a way to win!"
+; HikerParryGivesIronText:
+	; text "I just can't find"
+	; line "a way to win!"
 
-	para "Keep it up!"
+	; para "Keep it up!"
 
-	para "Oh, and take this"
-	line "--it's the gift"
+	; para "Oh, and take this"
+	; line "--it's the gift"
 
-	para "you couldn't take"
-	line "when we last met."
-	done
+	; para "you couldn't take"
+	; line "when we last met."
+	; done
 
-BlackbeltKenji1SeenText:
-	text "I was training"
-	line "here alone."
+; BlackbeltKenji1SeenText:
+	; text "I was training"
+	; line "here alone."
 
-	para "Behold the fruits"
-	line "of my labor!"
-	done
+	; para "Behold the fruits"
+	; line "of my labor!"
+	; done
 
-BlackbeltKenji1BeatenText:
-	text "Waaaargh!"
-	done
+; BlackbeltKenji1BeatenText:
+	; text "Waaaargh!"
+	; done
 
-BlackbeltKenjiAfterBattleText:
-	text "This calls for"
-	line "extreme measures."
+; BlackbeltKenjiAfterBattleText:
+	; text "This calls for"
+	; line "extreme measures."
 
-	para "I must take to the"
-	line "hills and train in"
-	cont "solitude."
-	done
+	; para "I must take to the"
+	; line "hills and train in"
+	; cont "solitude."
+	; done
 
 
 
@@ -540,19 +540,19 @@ BlackbeltKenjiAfterBattleText:
 	; text "Fine. I lost."
 	; done
 
-CamperQuentinSeenText:
-	text "I'm really, really"
-	line "tough!"
+; CamperQuentinSeenText:
+	; text "I'm really, really"
+	; line "tough!"
 
-	para "Is there anywhere"
-	line "I can prove how"
-	cont "tough I really am?"
-	done
+	; para "Is there anywhere"
+	; line "I can prove how"
+	; cont "tough I really am?"
+	; done
 
-CamperQuentinBeatenText:
-	text "I was tough at the"
-	line "Battle Tower…"
-	done
+; CamperQuentinBeatenText:
+	; text "I was tough at the"
+	; line "Battle Tower…"
+	; done
 
 Route45SignText:
 	text "Route 45"

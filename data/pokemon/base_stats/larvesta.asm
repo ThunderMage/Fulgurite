@@ -8,7 +8,7 @@
 	dn GENDER_F50, HATCH_SLOW ; gender ratio, step cycles to hatch
 
 	abilities_for MEW, FLAME_BODY, FLAME_BODY, SWARM
-	db GROWTH_SLOW ; growth rate
+	db GROWTH_MEDIUM_SLOW ; growth rate
 	dn EGG_NONE, EGG_NONE ; egg groups
 
 	ev_yield 1 Atk

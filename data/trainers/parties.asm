@@ -2464,9 +2464,9 @@ CamperGroup:
 	end_trainer
 
 	def_trainer QUENTIN, "Quentin"
-	tr_mon 30, NOCTOWL
-	tr_mon 30, PRIMEAPE
-	tr_mon 30, TAUROS
+	tr_mon 26, NOCTOWL
+	tr_mon 26, PRIMEAPE
+	tr_mon 26, TAUROS
 	end_trainer
 
 	def_trainer GRANT, "Grant"
@@ -3227,8 +3227,8 @@ HikerGroup:
 	end_trainer
 
 	def_trainer TIMOTHY, "Timothy"
-	tr_mon 36, SANDSLASH
-	tr_mon 37, DUGTRIO
+	tr_mon 26, SANDSLASH
+	tr_mon 26, DUGTRIO
 	end_trainer
 
 	def_trainer BAILEY, "Bailey"
@@ -3281,10 +3281,10 @@ HikerGroup:
 	end_trainer
 
 	def_trainer SEAMUS, "Seamus"
-	tr_mon 56, DUDUNSPARCE
-	tr_mon 53, ONIX
-	tr_mon 54, GOLEM
-	tr_mon 53, ONIX
+	tr_mon 25, DUDUNSPARCE
+	tr_mon 25, ONIX
+	tr_mon 25, GOLEM
+	tr_mon 25, HARIYAMA
 	end_trainer
 
 	def_trainer TONY, "Tony"
@@ -4398,9 +4398,9 @@ FirebreatherGroup:
 	end_trainer
 
 	def_trainer CYD, "Cyd"
-	tr_mon 53, CHARMANDER
-	tr_mon 55, CHARMELEON
-	tr_mon 57, CHARIZARD
+	tr_mon 26, CHARMELEON
+	tr_mon 26, MAGMAR
+	tr_mon 26, MAGCARGO
 	end_trainer
 
 
@@ -4771,10 +4771,10 @@ HexManiacGroup:
 	end_trainer
 
 	def_trainer VIVIAN, "Vivian"
-	tr_mon 54, HAUNTER
-	tr_mon 52, HAUNTER
-	tr_mon 54, HAUNTER
-	tr_mon 56, ALAKAZAM
+	tr_mon 25, HAUNTER
+	tr_mon 25, MISDREAVUS
+	tr_mon 25, MIMIKYU
+	tr_mon 25, TREVENANT
 	end_trainer
 
 	def_trainer ESTHER, "Esther"
@@ -5900,7 +5900,8 @@ BlackbeltGroup:
 
 	def_trainer_class BLACKBELT_T
 	def_trainer KENJI1, "Kenji"
-	tr_mon 39, MACHOKE
+	tr_mon 26, HITMONCHAN
+	tr_mon 26, SNEASLER
 	end_trainer
 
 ;	; unused

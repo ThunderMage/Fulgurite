@@ -4,7 +4,7 @@ Route10South_MapScriptHeader:
 	def_callbacks
 
 	def_warp_events
-	warp_event  6,  3, ROCK_TUNNEL_1F, 2
+	; warp_event  6,  3, ROCK_TUNNEL_1F, 2
 
 	def_coord_events
 

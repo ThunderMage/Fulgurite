@@ -3152,36 +3152,36 @@ endc
 	evos_attacks Electabuzz
 	evo_data EVOLVE_LEVEL, 38, ELECTIVIRE
 	learnset 1, QUICK_ATTACK
-	learnset 1, LEER
+	learnset 1, THUNDER_WAVE
 	learnset 5, THUNDERSHOCK
 	learnset 8, LOW_KICK
 	learnset 12, SWIFT
 	learnset 15, BULK_UP ; Shock Wave → TM move
-	learnset 19, THUNDER_WAVE
+	learnset 19, SPARK
 	learnset 22, KARATE_CHOP ; Electro Ball → egg move
 	learnset 26, LIGHT_SCREEN
 	learnset 29, THUNDERPUNCH
-	learnset 36, SCREECH ; Discharge → Screech
-	learnset 42, CROSS_CHOP ; Screech → new move
-	learnset 49, THUNDERBOLT
-	learnset 55, THUNDER
+	learnset 33, DRAIN_PUNCH ; Discharge → Screech
+	learnset 36, CROSS_CHOP ; Screech → new move
+	learnset 40, THUNDERBOLT
+	learnset 43, THUNDER
 
 	evos_attacks Magmar
 	evo_data EVOLVE_LEVEL, 38, MAGMORTAR
-	learnset 1, HAZE ; Smog → new move
-	learnset 1, LEER
+	learnset 1, QUICK_ATTACK ; Smog → new move
+	learnset 1, SMOKESCREEN
 	learnset 5, EMBER
-	learnset 8, SMOKESCREEN
+	learnset 8, LOW_KICK
 	learnset 12, FEINT_ATTACK
 	learnset 15, FIRE_SPIN
-	learnset 19, LOW_KICK ; Clear Smog → HGSS tutor move
-	learnset 22, FLAME_CHARGE ; Flame Burst → TM move
+	learnset 19, KARATE_CHOP ; Clear Smog → HGSS tutor move
+	learnset 22, WILL_O_WISP ; Flame Burst → TM move
 	learnset 26, CONFUSE_RAY
 	learnset 29, FIRE_PUNCH
-	learnset 36, SUNNY_DAY ; Lava Plume → Sunny Day
-	learnset 42, FOCUS_BLAST ; Sunny Day → TM move
-	learnset 49, FLAMETHROWER
-	learnset 55, FIRE_BLAST
+	learnset 33, SUNNY_DAY ; Lava Plume → Sunny Day
+	learnset 36, FOCUS_BLAST ; Sunny Day → TM move
+	learnset 40, FLAMETHROWER
+	learnset 43, FIRE_BLAST
 
 	evos_attacks Pinsir
 	learnset 1, FURY_STRIKES ; Vice Grip → new move
@@ -5521,14 +5521,14 @@ endc
 
 	evos_attacks Magby
 	evo_data EVOLVE_LEVEL, 25, MAGMAR
-	learnset 1, QUICK_ATTACK ; Smog → new move
+	learnset 1, HAZE ; Smog → new move
 	learnset 1, SMOKESCREEN
 	learnset 5, EMBER
 	learnset 8, LOW_KICK
 	learnset 12, FEINT_ATTACK
 	learnset 15, FIRE_SPIN
-	learnset 19, SUNNY_DAY ; Clear Smog → HGSS tutor move
-	learnset 22, FLAME_CHARGE ; Flame Burst → TM move
+	learnset 19, KARATE_CHOP ; Clear Smog → HGSS tutor move
+	learnset 22, WILL_O_WISP ; Flame Burst → TM move
 	learnset 26, CONFUSE_RAY
 	learnset 29, FIRE_PUNCH
 	learnset 33, SUNNY_DAY ; Lava Plume → Sunny Day
@@ -6070,39 +6070,39 @@ endc
 	learnset 1, CLOSE_COMBAT ; evolution move
 	learnset 1, FIRE_PUNCH
 	learnset 1, QUICK_ATTACK
-	learnset 1, LEER
+	learnset 1, THUNDER_WAVE
 	learnset 5, THUNDERSHOCK
 	learnset 8, LOW_KICK
 	learnset 12, SWIFT
 	learnset 15, BULK_UP ; Shock Wave → TM move
-	learnset 19, THUNDER_WAVE
+	learnset 19, SPARK
 	learnset 22, KARATE_CHOP ; Electro Ball → egg move
 	learnset 26, LIGHT_SCREEN
 	learnset 29, THUNDERPUNCH
-	learnset 36, SCREECH ; Discharge → Screech
-	learnset 42, CROSS_CHOP ; Screech → new move
-	learnset 49, THUNDERBOLT
-	learnset 55, THUNDER
-	learnset 62, GIGA_IMPACT
+	learnset 33, DRAIN_PUNCH ; Discharge → Screech
+	learnset 36, CROSS_CHOP ; Screech → new move
+	learnset 40, THUNDERBOLT
+	learnset 43, THUNDER
+	learnset 55, GIGA_IMPACT
 
 	evos_attacks Magmortar
-	learnset 1, FLASH_CANNON ; evolution move
+	learnset 1, AURA_SPHERE ; evolution move
 	learnset 1, THUNDERPUNCH
-	learnset 1, HAZE ; Smog → new move
-	learnset 1, LEER
+	learnset 1, QUICK_ATTACK ; Smog → new move
+	learnset 1, SMOKESCREEN
 	learnset 5, EMBER
-	learnset 8, SMOKESCREEN
+	learnset 8, LOW_KICK
 	learnset 12, FEINT_ATTACK
 	learnset 15, FIRE_SPIN
-	learnset 19, LOW_KICK ; Clear Smog → HGSS tutor move
-	learnset 22, FLAME_CHARGE ; Flame Burst → TM move
+	learnset 19, KARATE_CHOP ; Clear Smog → HGSS tutor move
+	learnset 22, WILL_O_WISP ; Flame Burst → TM move
 	learnset 26, CONFUSE_RAY
 	learnset 29, FIRE_PUNCH
-	learnset 36, SUNNY_DAY ; Lava Plume → Sunny Day
-	learnset 42, FOCUS_BLAST ; Sunny Day → TM move
-	learnset 49, FLAMETHROWER
-	learnset 55, FIRE_BLAST
-	learnset 62, HYPER_BEAM
+	learnset 33, SUNNY_DAY ; Lava Plume → Sunny Day
+	learnset 36, FOCUS_BLAST ; Sunny Day → TM move
+	learnset 40, FLAMETHROWER
+	learnset 43, FIRE_BLAST
+	learnset 55, HYPER_BEAM
 
 	evos_attacks Togekiss
 	learnset 1, DISARM_VOICE ; evolution move

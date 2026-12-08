@@ -12,20 +12,20 @@ LyraPhoneScript:
 	getstring .PokemonLeague, STRING_BUFFER_4
 .got_landmark
 	farwritetext LyraPhoneLandmarkText
-	ifless SHAMOUTI_LANDMARK, .not_shamouti
-	farwritetext LyraPhoneIslandsText
-	sjumpfwd .landmark_done
-.not_shamouti
-	ifless KANTO_LANDMARK, .not_kanto
-	farwritetext LyraPhoneKantoText
-	sjumpfwd .landmark_done
-.not_kanto
-	scalltable LyraPhoneScript_JohtoLandmarksTable
-.landmark_done
-	farwritetext LyraPhoneNextMoveQuestionText
-	yesorno
-	iftruefwd .describe_next_move
-	farwritetext LyraPhoneNextMoveRefusedText
+	; ifless SHAMOUTI_LANDMARK, .not_shamouti
+	; farwritetext LyraPhoneIslandsText
+	; sjumpfwd .landmark_done
+; .not_shamouti
+	; ifless KANTO_LANDMARK, .not_kanto
+	; farwritetext LyraPhoneKantoText
+	; sjumpfwd .landmark_done
+; .not_kanto
+	; scalltable LyraPhoneScript_JohtoLandmarksTable
+; .landmark_done
+	; farwritetext LyraPhoneNextMoveQuestionText
+	; yesorno
+	; iftruefwd .describe_next_move
+	; farwritetext LyraPhoneNextMoveRefusedText
 	sjumpfwd .done
 
 .describe_next_move
@@ -150,7 +150,7 @@ LyraPhoneScript_JohtoLandmarksTable:
 	dw .FastShip
 	dw .SinjohRuins ; no calls
 	dw .MystriStage ; no calls
-	assert_table_length KANTO_LANDMARK
+	; assert_table_length KANTO_LANDMARK
 .Generic:
 .NewBarkTown:
 .Route29:

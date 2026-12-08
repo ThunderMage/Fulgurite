@@ -301,7 +301,7 @@ ENDM
 
 	newgroup                                                     ; 12
 	map_const ROUTE_6,                                    14, 15 ;  1
-	map_const ROUTE_11,                                   26,  9 ;  2
+	map_const ROUTE_11,                                   25, 10 ;  2
 	map_const VERMILION_CITY,                             20, 20 ;  3
 	map_const VERMILION_HOUSE_FISHING_SPEECH_HOUSE,        4,  4 ;  4
 	map_const VERMILION_POKECENTER_1F,                     6,  4 ;  5

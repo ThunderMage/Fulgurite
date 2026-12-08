@@ -297,9 +297,11 @@ ENDM
 ;	connection south, Route13East, ROUTE_13_EAST, -13
 ;	connection west, Route11, ROUTE_11, 17
 
-	map_attributes Route11, ROUTE_11, $f, 0;WEST | EAST
+	map_attributes Route11, ROUTE_11, $f, NORTH | EAST ;WEST | EAST
 ;	connection west, VermilionCity, VERMILION_CITY, -5
 ;	connection east, Route12South, ROUTE_12_SOUTH, -17
+	connection north, Route10North, ROUTE_10_NORTH, 0
+	connection east, Route8, ROUTE_8, 6
 
 	map_attributes LavenderTown, LAVENDER_TOWN, $2c, 0;NORTH | SOUTH | WEST
 ;	connection north, Route10South, ROUTE_10_SOUTH, 0
@@ -343,9 +345,9 @@ ENDM
 	map_attributes Route4, ROUTE_4, $5, SOUTH
 	connection south, Route18East, ROUTE_18_EAST, 0
 
-	map_attributes Route8, ROUTE_8, $5, NORTH ;WEST | EAST
+	map_attributes Route8, ROUTE_8, $5, NORTH | WEST; | EAST
 	connection north, Route9, ROUTE_9, 0
-;	connection west, SaffronCity, SAFFRON_CITY, -4
+	connection west, Route11, ROUTE_11, -6
 ;	connection east, LavenderTown, LAVENDER_TOWN, 0
 
 	map_attributes Route9, ROUTE_9, $5, SOUTH ;WEST | EAST
@@ -353,8 +355,8 @@ ENDM
 ;	connection west, CeruleanCity, CERULEAN_CITY, -4
 ;	connection east, Route10North, ROUTE_10_NORTH, -6
 
-	map_attributes Route10North, ROUTE_10_NORTH, $2c, 0;SOUTH | WEST
-;	connection south, Route10South, ROUTE_10_SOUTH, 0
+	map_attributes Route10North, ROUTE_10_NORTH, $2c, SOUTH ;| WEST
+	connection south, Route11, ROUTE_11, 0
 ;	connection west, Route9, ROUTE_9, 6
 
 	map_attributes Route10South, ROUTE_10_SOUTH, $2c, 0;NORTH | SOUTH

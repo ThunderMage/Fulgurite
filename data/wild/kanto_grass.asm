@@ -115,56 +115,56 @@
 	def_grass_wildmons ROCK_TUNNEL_1F
 	db 6 percent ; encounter rate
 	; morn
-	wildmon 24, MAROWAK ; CHANGE TO NACLI
-	wildmon 24, SLUGMA
-	wildmon 24, SANDSHREW
-	wildmon 24, ONIX ; CHANGE TO MAKUHITA
-	wildmon 24, GOLBAT ; CHANGE TO TRAPINCH
-	wildmon 24, MACHOKE
-	wildmon 24, MAROWAK
+	wildmon 24, MAROWAK ; NACLI
+	wildmon 24, SHELLDER
+	wildmon 24, GOLBAT
+	wildmon 24, DIGLETT
+	wildmon 24, LARVITAR
+	wildmon 24, LARVITAR
+	wildmon 24, LARVITAR
 	; day
-	wildmon 24, MAROWAK
-	wildmon 24, SLUGMA
-	wildmon 24, SANDSHREW
-	wildmon 24, ONIX
+	wildmon 24, MAROWAK ; NACLI
+	wildmon 24, SHELLDER
 	wildmon 24, GOLBAT
-	wildmon 24, MACHOKE
-	wildmon 24, MAROWAK
+	wildmon 24, DIGLETT
+	wildmon 24, LARVITAR
+	wildmon 24, LARVITAR
+	wildmon 24, LARVITAR
 	; nite
-	wildmon 24, MAROWAK
-	wildmon 24, SLUGMA
-	wildmon 24, SANDSHREW
-	wildmon 24, ONIX
-	wildmon 24, HAUNTER
+	wildmon 24, MAROWAK ; NACLI
+	wildmon 24, SHELLDER
 	wildmon 24, GOLBAT
-	wildmon 24, GOLBAT
+	wildmon 24, DIGLETT
+	wildmon 24, LARVITAR
+	wildmon 24, LARVITAR
+	wildmon 24, LARVITAR
 	end_grass_wildmons
 
 	def_grass_wildmons ROCK_TUNNEL_B1F
 	db 6 percent ; encounter rate
 	; morn
-	wildmon 25, MAROWAK
-	wildmon 25, GRAVELER
-	wildmon 25, ONIX
-	wildmon 25, GOLBAT
 	wildmon 25, MACHOKE
-	wildmon 25, GRAVELER
+	wildmon 25, SANDSLASH, ALOLAN_FORM
+	wildmon 25, JYNX
+	wildmon 25, TYROGUE
+	wildmon 25, STEELIX
+	wildmon 25, STEELIX
 	wildmon 25, STEELIX
 	; day
-	wildmon 25, MAROWAK
-	wildmon 25, GRAVELER
-	wildmon 25, ONIX
-	wildmon 25, GOLBAT
 	wildmon 25, MACHOKE
-	wildmon 25, GRAVELER
+	wildmon 25, SANDSLASH, ALOLAN_FORM
+	wildmon 25, JYNX
+	wildmon 25, TYROGUE
+	wildmon 25, STEELIX
+	wildmon 25, STEELIX
 	wildmon 25, STEELIX
 	; nite
-	wildmon 25, MAROWAK
-	wildmon 25, GRAVELER
-	wildmon 25, ONIX
-	wildmon 25, HAUNTER
-	wildmon 25, GOLBAT
-	wildmon 25, GRAVELER
+	wildmon 25, MACHOKE
+	wildmon 25, SANDSLASH, ALOLAN_FORM
+	wildmon 25, JYNX
+	wildmon 25, TYROGUE
+	wildmon 25, STEELIX
+	wildmon 25, STEELIX
 	wildmon 25, STEELIX
 	end_grass_wildmons
 
