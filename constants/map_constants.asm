@@ -176,7 +176,7 @@ ENDM
 	map_const MOVE_DELETERS_HOUSE,                         4,  4 ;  7
 	map_const ROUTE_45,                                   12, 46 ;  8
 	map_const ROUTE_46,                                   10, 18 ;  9
-	map_const BLACKTHORN_CITY,                            20, 19 ; 10
+	map_const BLACKTHORN_CITY,                            16, 16 ; 10
 
 	newgroup                                                     ;  6
 	map_const CINNABAR_POKECENTER_1F,                      6,  4 ;  1
@@ -301,7 +301,7 @@ ENDM
 
 	newgroup                                                     ; 12
 	map_const ROUTE_6,                                    14, 15 ;  1
-	map_const ROUTE_11,                                   25, 10 ;  2
+	map_const ROUTE_11,                                   25, 11 ;  2
 	map_const VERMILION_CITY,                             20, 20 ;  3
 	map_const VERMILION_HOUSE_FISHING_SPEECH_HOUSE,        4,  4 ;  4
 	map_const VERMILION_POKECENTER_1F,                     6,  4 ;  5
@@ -391,7 +391,7 @@ ENDM
 	map_const LUCKY_ISLAND,                               23, 17 ; 21
 
 	newgroup                                                     ; 18
-	map_const ROUTE_8,                                    11, 16 ;  1
+	map_const ROUTE_8,                                    12, 16 ;  1
 	map_const ROUTE_8_SAFFRON_GATE,                        5,  4 ;  2
 	map_const ROUTE_10_SOUTH,                             10,  9 ;  3
 	map_const ROUTE_12_NORTH,                             10,  9 ;  4

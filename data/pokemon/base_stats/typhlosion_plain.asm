@@ -2,8 +2,7 @@
 	bst 535,  78,  84,  78, 110,  85, 100
 	;   bst   hp  atk  def  sat  sdf  spe
 
-
-	db FIRE, FIRE ; type
+	db FIRE, GROUND ; type
 	db 45 ; catch rate
 	db 209 ; base exp
 	db NO_ITEM, NO_ITEM ; held items

@@ -1,16 +1,8 @@
-if DEF(FAITHFUL)
-	bst 530,  79,  83, 100,  85, 105,  78
-	;   bst   hp  atk  def  sat  sdf  spe
-else
+
 	bst 535,  79,  83, 100,  90, 105,  78
 	;   bst   hp  atk  def  sat  sdf  spe
-endc
-
-if DEF(FAITHFUL)
-	db WATER, WATER ; type
-else
+	
 	db WATER, STEEL ; type
-endc
 	db 45 ; catch rate
 	db 210 ; base exp
 	db NO_ITEM, NO_ITEM ; held items
