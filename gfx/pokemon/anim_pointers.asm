@@ -320,6 +320,12 @@ AnimationPointers:
 	dw FarigirafAnimation
 	dw ClodsireAnimation
 	dw AnnihilapeAnimation
+	dw AronAnimation
+	dw LaironAnimation
+	dw AggronAnimation
+	dw TrapinchAnimation
+	dw VibravaAnimation
+	dw FlygonAnimation
 	dw RotomAnimation
 	dw TynamoAnimation
 	dw EelektrikAnimation
@@ -334,6 +340,9 @@ AnimationPointers:
 	dw DreepyAnimation
 	dw DrakloakAnimation
 	dw DragapultAnimation
+	dw NacliAnimation
+	dw NaclstackAnimation
+	dw GarganaclAnimation
 	dw IronBundleAnimation
 	dw IronThornsAnimation
 	dw CyclizarAnimation

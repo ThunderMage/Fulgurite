@@ -3630,7 +3630,67 @@ UrsalunaBloodmoonPokedexEntry::
 	page "itself with mud"
 	next "that is as hard as"
 	next "iron.@"
+
+SECTION "AronPokedexEntry", ROMX
+AronPokedexEntry::
+	db "Iron Armor@"
+	db   "Some have been"
+	next "known to eat rail-"
+	next "road tracks and"
+	page "cars. Usually"
+	next "they live deep in"
+	next "the mountains.@"
 	
+SECTION "LaironPokedexEntry", ROMX
+LaironPokedexEntry::
+	db "Iron Armor@"
+	db   "It drinks mineral"
+	next "rich springwater"
+	next "to temper its iron"
+	page "body. They often"
+	next "fight with humans"
+	next "mining iron ore.@"
+	
+SECTION "AggronPokedexEntry", ROMX
+AggronPokedexEntry::
+	db "Iron Armor@"
+	db   "It claims a whole"
+	next "mountain as its"
+	next "territory, and"
+	page "vigilantly"
+	next "patrols to "
+	next "protect it.@"
+	
+SECTION "TrapinchPokedexEntry", ROMX
+TrapinchPokedexEntry::
+	db "Ant Pit@"
+	db   "It makes an ines-"
+	next "capable conical"
+	next "pit and waits at"
+	page "the bottom for"
+	next "prey to come"
+	next "tumbling down.@"
+	
+SECTION "VibravaPokedexEntry", ROMX
+VibravaPokedexEntry::
+	db "Vibration@"
+	db   "The ultrasonic"
+	next "waves it generates"
+	next "by rubbing its two"
+	page "wings together"
+	next "cause severe"
+	next "headaches.@"
+	
+SECTION "FlygonPokedexEntry", ROMX
+FlygonPokedexEntry::
+	db "Mystic@"
+	db   "It is called the"
+	next "Desert Spirit"
+	next "because of the"
+	page "sound of its wings"
+	next "and that it hides"
+	next "in sandstorms.@"
+
 SECTION "RotomPokedexEntry", ROMX
 RotomPokedexEntry::
 	db "Plasma@"
@@ -3680,7 +3740,6 @@ XurkitreePokedexEntry::
 	page "like trees, with"
 	next "their limbs stuck"
 	next "into the ground.@"
-	
 	
 SECTION "VanillitePokedexEntry", ROMX
 VanillitePokedexEntry::
@@ -3770,7 +3829,37 @@ DragapultPokedexEntry::
 	next "transparent by"
 	page "clearing its mind"
 	next "and focusing.@"
+	
+SECTION "NacliPokedexEntry", ROMX
+NacliPokedexEntry::
+	db "Rock Salt@"
+	db   "Salt is constantly"
+	next "being replenished"
+	next "inside Nacli's"
+	page "body, leaving a"
+	next "trail behind it"
+	next "as it travels.@"
 
+SECTION "NaclstackPokedexEntry", ROMX
+NaclstackPokedexEntry::
+	db "Rock Salt@"
+	db   "It dehydrates its"
+	next "prey by spraying"
+	next "salt over them."
+	page "It can also shoot"
+	next "hardened salt as"
+	next "a projectile.@"
+	
+SECTION "GarganaclPokedexEntry", ROMX
+GarganaclPokedexEntry::
+	db "Rock Salt@"
+	db   "It is capable of"
+	next "healing injured"
+	next "#mon by"
+	page "sprinkling salt"
+	next "upon them from"
+	next "its fingertips.@"
+	
 SECTION "CyclizarPokedexEntry", ROMX
 CyclizarPokedexEntry::
 	db "Mount@"

@@ -1602,6 +1602,36 @@ AnnihilapeMini::     INCBIN "gfx/minis/annihilape.2bpp.lzp"
 AnnihilapeMiniMask:: INCBIN "gfx/minis/annihilape_mask.1bpp.lzp"
 AnnihilapeIcon::     INCBIN "gfx/icons/annihilape.2bpp.lzp"
 
+SECTION "Aron Mini Icon", ROMX
+AronMini::     INCBIN "gfx/minis/Aron.2bpp.lzp"
+AronMiniMask:: INCBIN "gfx/minis/Aron_mask.1bpp.lzp"
+AronIcon::     INCBIN "gfx/icons/Aron.2bpp.lzp"
+
+SECTION "Lairon Mini Icon", ROMX
+LaironMini::     INCBIN "gfx/minis/Lairon.2bpp.lzp"
+LaironMiniMask:: INCBIN "gfx/minis/Lairon_mask.1bpp.lzp"
+LaironIcon::     INCBIN "gfx/icons/Lairon.2bpp.lzp"
+
+SECTION "Aggron Mini Icon", ROMX
+AggronMini::     INCBIN "gfx/minis/Aggron.2bpp.lzp"
+AggronMiniMask:: INCBIN "gfx/minis/Aggron_mask.1bpp.lzp"
+AggronIcon::     INCBIN "gfx/icons/Aggron.2bpp.lzp"
+
+SECTION "Trapinch Mini Icon", ROMX
+TrapinchMini::     INCBIN "gfx/minis/Trapinch.2bpp.lzp"
+TrapinchMiniMask:: INCBIN "gfx/minis/Trapinch_mask.1bpp.lzp"
+TrapinchIcon::     INCBIN "gfx/icons/Trapinch.2bpp.lzp"
+
+SECTION "Vibrava Mini Icon", ROMX
+VibravaMini::     INCBIN "gfx/minis/Vibrava.2bpp.lzp"
+VibravaMiniMask:: INCBIN "gfx/minis/Vibrava_mask.1bpp.lzp"
+VibravaIcon::     INCBIN "gfx/icons/Vibrava.2bpp.lzp"
+
+SECTION "Flygon Mini Icon", ROMX
+FlygonMini::     INCBIN "gfx/minis/Flygon.2bpp.lzp"
+FlygonMiniMask:: INCBIN "gfx/minis/Flygon_mask.1bpp.lzp"
+FlygonIcon::     INCBIN "gfx/icons/Flygon.2bpp.lzp"
+
 SECTION "Rotom Mini Icon", ROMX
 RotomMini::     INCBIN "gfx/minis/Rotom.2bpp.lzp"
 RotomMiniMask:: INCBIN "gfx/minis/Rotom_mask.1bpp.lzp"
@@ -1671,6 +1701,21 @@ SECTION "Dragapult Mini Icon", ROMX
 DragapultMini::     INCBIN "gfx/minis/Dragapult.2bpp.lzp"
 DragapultMiniMask:: INCBIN "gfx/minis/Dragapult_mask.1bpp.lzp"
 DragapultIcon::     INCBIN "gfx/icons/Dragapult.2bpp.lzp"
+
+SECTION "Nacli Mini Icon", ROMX
+NacliMini::     INCBIN "gfx/minis/Nacli.2bpp.lzp"
+NacliMiniMask:: INCBIN "gfx/minis/Nacli_mask.1bpp.lzp"
+NacliIcon::     INCBIN "gfx/icons/Nacli.2bpp.lzp"
+
+SECTION "Naclstack Mini Icon", ROMX
+NaclstackMini::     INCBIN "gfx/minis/Naclstack.2bpp.lzp"
+NaclstackMiniMask:: INCBIN "gfx/minis/Naclstack_mask.1bpp.lzp"
+NaclstackIcon::     INCBIN "gfx/icons/Naclstack.2bpp.lzp"
+
+SECTION "Garganacl Mini Icon", ROMX
+GarganaclMini::     INCBIN "gfx/minis/Garganacl.2bpp.lzp"
+GarganaclMiniMask:: INCBIN "gfx/minis/Garganacl_mask.1bpp.lzp"
+GarganaclIcon::     INCBIN "gfx/icons/Garganacl.2bpp.lzp"
 
 SECTION "IronBundle Mini Icon", ROMX
 IronBundleMini::     INCBIN "gfx/minis/IronBundle.2bpp.lzp"

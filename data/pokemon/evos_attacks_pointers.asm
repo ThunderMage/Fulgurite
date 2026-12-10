@@ -324,6 +324,12 @@ EvosAttacksPointers::
 	dw FarigirafEvosAttacks
 	dw ClodsireEvosAttacks
 	dw AnnihilapeEvosAttacks
+	dw AronEvosAttacks
+	dw LaironEvosAttacks
+	dw AggronEvosAttacks
+	dw TrapinchEvosAttacks
+	dw VibravaEvosAttacks
+	dw FlygonEvosAttacks
 	dw RotomEvosAttacks
 	dw TynamoEvosAttacks
 	dw EelektrikEvosAttacks
@@ -338,6 +344,9 @@ EvosAttacksPointers::
 	dw DreepyEvosAttacks
 	dw DrakloakEvosAttacks
 	dw DragapultEvosAttacks
+	dw NacliEvosAttacks
+	dw NaclstackEvosAttacks
+	dw GarganaclEvosAttacks
 	dw IronBundleEvosAttacks
 	dw IronThornsEvosAttacks
 	dw CyclizarEvosAttacks

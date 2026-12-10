@@ -1302,6 +1302,30 @@ MunchlaxEggSpeciesMoves:
 	db GUNK_SHOT
 	db $ff
 
+AronEggSpeciesMoves: 
+	dp ARON, PLAIN_FORM
+	db CURSE
+	db BODY_SLAM
+	db IRON_HEAD
+	db REVERSAL
+	db SCREECH
+	db STOMP
+	db CLOSE_COMBAT
+	db SPIKES
+	db $ff
+
+TrapinchEggSpeciesMoves: 
+	dp TRAPINCH, PLAIN_FORM
+	db QUICK_ATTACK
+	db GUST
+	db REVERSAL
+	db BUG_BITE
+	db EARTH_POWER
+	db FOCUS_ENERGY
+	db MAGNITUDE
+	db SPIKES
+	db $ff
+
 RotomEggSpeciesMoves:
 	dp ROTOM, PLAIN_FORM
 	db THUNDERBOLT
@@ -1338,6 +1362,13 @@ ApplinEggSpeciesMoves:
 DreepyEggSpeciesMoves: 
 	dp DREEPY, PLAIN_FORM
 	db DRAGON_PULSE
+	db $ff
+	
+NacliEggSpeciesMoves: 
+	dp NACLI, PLAIN_FORM
+	db CURSE
+	db ANCIENTPOWER
+	db POWER_GEM
 	db $ff
 
 NoEggSpeciesMoves:

@@ -326,6 +326,12 @@ PokemonCries::
 	mon_cry CRY_GIRAFARIG,   $041,  $200 ; Farigiraf
 	mon_cry CRY_WOOPER,     -$0c6,  $140 ; Clodsire
 	mon_cry CRY_NIDOQUEEN,   $0af,  $0c0 ; Annihilape
+	mon_cry CRY_BULBASAUR,   $080,  $081 ; Aron
+	mon_cry CRY_BULBASAUR,   $020,  $100 ; Lairon
+	mon_cry CRY_BULBASAUR,   $000,  $140 ; Aggron
+	mon_cry CRY_BULBASAUR,   $060,  $0c0 ; Trapinch
+	mon_cry CRY_BULBASAUR,   $040,  $100 ; Vibrava
+	mon_cry CRY_BULBASAUR,   $03c,  $140 ; Flygon
 	mon_cry CRY_VOLTORB,     $0a8,  $110 ; Rotom
 	mon_cry CRY_METAPOD,     $080,  $0e0 ; Tynamo
 	mon_cry CRY_METAPOD,     $020,  $140 ; Eelektrik
@@ -340,6 +346,9 @@ PokemonCries::
 	mon_cry CRY_BULBASAUR,   $060,  $0c0 ; Dreepy
 	mon_cry CRY_GLIGAR,     -$102,  $100 ; Drakloak
 	mon_cry CRY_GLIGAR,     -$102,  $100 ; Dragapult
+	mon_cry CRY_GROWLITHE,   $0f0,  $081 ; Nacli
+	mon_cry CRY_GROWLITHE,   $0ff,  $0c0 ; Naclstack
+	mon_cry CRY_EKANS,       $0ff,  $140 ; Garganacl
 	mon_cry CRY_TEDDIURSA,   $002,  $06a ; Iron Bundle
 	mon_cry CRY_RAIKOU,     -$100,  $180 ; Iron Thorns
 	mon_cry CRY_RAIKOU,      $05f,  $0d0 ; Cyclizar

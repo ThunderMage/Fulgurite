@@ -327,6 +327,12 @@ PokemonBodyData:
 	body_data  32, 1600, QUADRUPED,    YELLOW ; FARIGIRAF
 	body_data  18, 2230, QUADRUPED,    BROWN  ; CLODSIRE
 	body_data  12,  560, BIPEDAL_TAIL, GRAY   ; ANNIHILAPE
+	body_data   4,  600, QUADRUPED,    GRAY   ; ARON
+	body_data   9, 1200, QUADRUPED,    GRAY   ; LAIRON
+	body_data  21, 3600, BIPEDAL_TAIL, GRAY   ; AGGRON
+	body_data   7,  150, INSECTOID,    BROWN  ; TRAPINCH
+	body_data  11,  153, MULTIWINGS,   GREEN  ; VIBRAVA
+	body_data  20,  820, WINGS,	       GREEN  ; FLYGON
 	body_data  03,    3, HEAD,         RED    ; ROTOM
 	body_data  02,    3, SERPENTINE,   WHITE  ; TYNAMO
 	body_data  12,  220, SERPENTINE,   BLUE   ; EELEKTRIK
@@ -341,6 +347,9 @@ PokemonBodyData:
 	body_data  05,   20, SERPENTINE,   GREEN  ; DREEPY
 	body_data  14,  110, SERPENTINE,   GREEN  ; DRAKLOAK
 	body_data  30,  500, SERPENTINE,   GREEN  ; DRAGAPULT
+	body_data   4,  160, HEAD,         BROWN  ; NACLI
+	body_data   6, 1050, QUADRUPED,    BROWN  ; NACLSTACK
+	body_data  23, 2400, BIPEDAL,      BROWN  ; GARGANACL
 	body_data   6,  110, WINGS,        RED    ; IRON BUNDLE
 	body_data  16, 3030, BIPEDAL_TAIL, GREEN  ; IRON THORNS
 	body_data  16,  630, QUADRUPED,    GREEN  ; CYCLIZAR

@@ -4,6 +4,7 @@ AlphabeticalPokedexOrder:
 	table_width 2
 	dp ABRA
 	dp AERODACTYL
+	dp AGGRON
 	dp AIPOM
 	dp ALAKAZAM
 	dp AMBIPOM
@@ -16,6 +17,7 @@ AlphabeticalPokedexOrder:
 	dp ARCEUS
 	dp ARIADOS
 	dp ARMAROUGE
+	dp ARON
 	dp ARTICUNO
 	dp AZUMARILL
 	dp AZURILL
@@ -91,10 +93,12 @@ AlphabeticalPokedexOrder:
 	dp FLAAFFY
 	dp FLAREON
 	dp FLUTTERMANE
+	dp FLYGON
 	dp FORRETRESS
 	dp FROSMOTH
 	dp FURRET
 	dp GALVANTULA
+	dp GARGANACL
 	dp GASTLY
 	dp GENGAR
 	dp GEODUDE
@@ -150,6 +154,7 @@ AlphabeticalPokedexOrder:
 	dp KOFFING
 	dp KORAIDON
 	dp KRABBY
+	dp LAIRON
 	dp LANTURN
 	dp LAPRAS
 	dp LARVESTA
@@ -198,6 +203,8 @@ AlphabeticalPokedexOrder:
 	dp MUK
 	dp MUNCHLAX
 	dp MURKROW
+	dp NACLI
+	dp NACLSTACK
 	dp NATU
 	dp NIDOKING
 	dp NIDOQUEEN
@@ -303,6 +310,7 @@ AlphabeticalPokedexOrder:
 	dp TOGEPI
 	dp TOGETIC
 	dp TOTODILE
+	dp TRAPINCH
 	dp TREVENANT
 	dp TYPHLOSION
 	dp TYNAMO
@@ -319,6 +327,7 @@ AlphabeticalPokedexOrder:
 	dp VENOMOTH
 	dp VENONAT
 	dp VENUSAUR
+	dp VIBRAVA
 	dp VICTREEBEL
 	dp VILEPLUME
 	dp VOLCARONA

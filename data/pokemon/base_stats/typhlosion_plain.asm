@@ -1,26 +1,15 @@
-if DEF(FAITHFUL)
-	bst 534,  78,  84,  78, 109,  85, 100
-	;   bst   hp  atk  def  sat  sdf  spe
-else
+
 	bst 535,  78,  84,  78, 110,  85, 100
 	;   bst   hp  atk  def  sat  sdf  spe
-endc
 
-if DEF(FAITHFUL)
+
 	db FIRE, FIRE ; type
-else
-	db FIRE, GROUND ; type
-endc
 	db 45 ; catch rate
 	db 209 ; base exp
 	db NO_ITEM, NO_ITEM ; held items
 	dn GENDER_F12_5, HATCH_MEDIUM_FAST ; gender ratio, step cycles to hatch
 
-if DEF(FAITHFUL)
-	abilities_for TYPHLOSION, BLAZE, BLAZE, FLASH_FIRE
-else
 	abilities_for TYPHLOSION, BLAZE, FLAME_BODY, FLASH_FIRE
-endc
 	db GROWTH_MEDIUM_SLOW ; growth rate
 	dn EGG_GROUND, EGG_GROUND ; egg groups
 

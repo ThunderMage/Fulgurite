@@ -324,6 +324,12 @@ PokemonPicPointers::
 	pics Farigiraf
 	pics Clodsire
 	pics Annihilape
+	pics Aron
+	pics Lairon
+	pics Aggron
+	pics Trapinch
+	pics Vibrava
+	pics Flygon
 	pics Rotom
 	pics Tynamo
 	pics Eelektrik
@@ -338,6 +344,9 @@ PokemonPicPointers::
 	pics Dreepy
 	pics Drakloak
 	pics Dragapult
+	pics Nacli
+	pics Naclstack
+	pics Garganacl
 	pics IronBundle
 	pics IronThorns
 	pics Cyclizar

@@ -320,6 +320,12 @@ FootprintPointers::
 	dw FarigirafFootprint
 	dw ClodsireFootprint
 	dw AnnihilapeFootprint
+	dw AronFootprint
+	dw LaironFootprint
+	dw AggronFootprint
+	dw TrapinchFootprint
+	dw VibravaFootprint
+	dw FlygonFootprint
 	dw RotomFootprint
 	dw TynamoFootprint
 	dw EelektrikFootprint
@@ -334,6 +340,9 @@ FootprintPointers::
 	dw DreepyFootprint
 	dw DrakloakFootprint
 	dw DragapultFootprint
+	dw NacliFootprint
+	dw NaclstackFootprint
+	dw GarganaclFootprint
 	dw IronBundleFootprint
 	dw IronThornsFootprint
 	dw CyclizarFootprint

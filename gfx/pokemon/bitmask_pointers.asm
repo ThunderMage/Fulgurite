@@ -320,6 +320,12 @@ BitmasksPointers:
 	dw FarigirafBitmasks
 	dw ClodsireBitmasks
 	dw AnnihilapeBitmasks
+	dw AronBitmasks
+	dw LaironBitmasks
+	dw AggronBitmasks
+	dw TrapinchBitmasks
+	dw VibravaBitmasks
+	dw FlygonBitmasks
 	dw RotomBitmasks
 	dw TynamoBitmasks
 	dw EelektrikBitmasks
@@ -334,6 +340,9 @@ BitmasksPointers:
 	dw DreepyBitmasks
 	dw DrakloakBitmasks
 	dw DragapultBitmasks
+	dw NacliBitmasks
+	dw NaclstackBitmasks
+	dw GarganaclBitmasks
 	dw IronBundleBitmasks
 	dw IronThornsBitmasks
 	dw CyclizarBitmasks

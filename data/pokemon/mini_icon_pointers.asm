@@ -324,6 +324,12 @@ MiniIconPointers:
 	mini_icon Farigiraf
 	mini_icon Clodsire
 	mini_icon Annihilape
+	mini_icon Aron
+	mini_icon Lairon
+	mini_icon Aggron
+	mini_icon Trapinch
+	mini_icon Vibrava
+	mini_icon Flygon
 	mini_icon Rotom
 	mini_icon Tynamo
 	mini_icon Eelektrik
@@ -338,6 +344,9 @@ MiniIconPointers:
 	mini_icon Dreepy
 	mini_icon Drakloak
 	mini_icon Dragapult
+	mini_icon Nacli
+	mini_icon Naclstack
+	mini_icon Garganacl
 	mini_icon IronBundle
 	mini_icon IronThorns
 	mini_icon Cyclizar

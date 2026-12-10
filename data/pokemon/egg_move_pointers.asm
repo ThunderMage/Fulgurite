@@ -320,6 +320,12 @@ EggSpeciesMovesPointers::
 	dw GirafarigEggSpeciesMoves         ; Farigiraf
 	dw WooperPaldeanEggSpeciesMoves     ; Clodsire
 	dw MankeyEggSpeciesMoves            ; Annihilape
+	dw AronEggSpeciesMoves              ; Aron
+	dw AronEggSpeciesMoves              ; Lairon
+	dw AronEggSpeciesMoves              ; Aggron
+	dw TrapinchEggSpeciesMoves          ; Trapinch
+	dw TrapinchEggSpeciesMoves          ; Vibrava
+	dw TrapinchEggSpeciesMoves          ; Flygon
 	dw RotomEggSpeciesMoves             ; Rotom
 	dw TynamoEggSpeciesMoves            ; Tynamo
 	dw TynamoEggSpeciesMoves            ; Eelektrik
@@ -334,6 +340,9 @@ EggSpeciesMovesPointers::
 	dw DreepyEggSpeciesMoves            ; Dreepy
 	dw DreepyEggSpeciesMoves            ; Drakloak
 	dw DreepyEggSpeciesMoves            ; Dragapult 
+	dw NacliEggSpeciesMoves             ; Nacli
+	dw NacliEggSpeciesMoves             ; Naclstack
+	dw NacliEggSpeciesMoves             ; Garganacl 
 	dw DelibirdEggSpeciesMoves          ; Iron Bundle
 	dw LarvitarEggSpeciesMoves          ; Iron Thorns
 	dw NoEggSpeciesMoves                ; Cyclizar

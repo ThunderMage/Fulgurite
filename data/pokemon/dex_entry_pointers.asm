@@ -321,6 +321,12 @@ PokedexDataPointerTable:
 	dba FarigirafPokedexEntry
 	dba ClodsirePokedexEntry
 	dba AnnihilapePokedexEntry
+	dba AronPokedexEntry
+	dba LaironPokedexEntry
+	dba AggronPokedexEntry
+	dba TrapinchPokedexEntry
+	dba VibravaPokedexEntry
+	dba FlygonPokedexEntry
 	dba RotomPokedexEntry
 	dba TynamoPokedexEntry
 	dba EelektrikPokedexEntry
@@ -335,6 +341,9 @@ PokedexDataPointerTable:
 	dba DreepyPokedexEntry
 	dba DrakloakPokedexEntry
 	dba DragapultPokedexEntry
+	dba NacliPokedexEntry
+	dba NaclstackPokedexEntry
+	dba GarganaclPokedexEntry
 	dba IronBundlePokedexEntry
 	dba IronThornsPokedexEntry
 	dba CyclizarPokedexEntry

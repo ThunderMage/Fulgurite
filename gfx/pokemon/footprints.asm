@@ -21,11 +21,13 @@ CorsolaFootprint::
 CursolaFootprint:: INCBIN "gfx/footprints/corsola_cursola.1bpp.lzp"
 
 BlankFootprint::
+AggronFootprint::
 ApplinFootprint::
 AraquanidFootprint::
 ArbokFootprint::
 ArceusFootprint::
 ArmarougeFootprint::
+AronFootprint::
 BellossomFootprint::
 CeruledgeFootprint::
 CharcadetFootprint::
@@ -55,9 +57,11 @@ ElectrodeFootprint::
 ExeggcuteFootprint::
 ; FeebasFootprint::
 FlutterManeFootprint::
+FlygonFootprint::
 ForretressFootprint::
 FrosmothFootprint::
 GalvantulaFootprint:: 
+GarganaclFootprint::
 GastlyFootprint::
 GeodudeFootprint::
 ; GoldeenFootprint::
@@ -77,6 +81,7 @@ KakunaFootprint::
 KingdraFootprint::
 KoffingFootprint::
 KoraidonFootprint::
+LaironFootprint::
 LanturnFootprint::
 LaprasFootprint::
 LarvestaFootprint::
@@ -94,6 +99,8 @@ MiraidonFootprint::
 MisdreavusFootprint::
 MismagiusFootprint::
 MukFootprint::
+NacliFootprint::
+NaclstackFootprint::
 OnixFootprint::
 OverqwilFootprint::
 PhantumpFootprint::
@@ -115,14 +122,16 @@ SolosisFootprint::
 SpiritombFootprint::
 SteelixFootprint::
 ; SunkernFootprint::
-TynamoFootprint::
 TentacoolFootprint::
 TentacruelFootprint::
+TrapinchFootprint::
 TrevenantFootprint::
+TynamoFootprint::
 UnownFootprint::
 VanillishFootprint::
 VanilliteFootprint::
 VanilluxeFootprint::
+VibravaFootprint::
 VictreebelFootprint::
 VolcaronaFootprint::
 VoltorbFootprint::

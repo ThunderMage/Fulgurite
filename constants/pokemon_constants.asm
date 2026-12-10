@@ -345,6 +345,12 @@
 	const FARIGIRAF  ; 121
 	const CLODSIRE   ; 122
 	const ANNIHILAPE ; 123
+	const ARON
+	const LAIRON
+	const AGGRON
+	const TRAPINCH
+	const VIBRAVA
+	const FLYGON
 	const ROTOM      ; 
 	const TYNAMO	 ; 
 	const EELEKTRIK  ; 
@@ -359,6 +365,9 @@
 	const DREEPY     ; 
 	const DRAKLOAK   ; 
 	const DRAGAPULT  ; 
+	const NACLI
+	const NACLSTACK
+	const GARGANACL
 	const IRONBUNDLE
 	const IRONTHORNS
 	const CYCLIZAR   ; 

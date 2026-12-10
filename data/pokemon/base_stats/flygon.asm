@@ -1,4 +1,4 @@
-	bst 600,  90, 110,  90, 120,  90 100
+	bst 600,  90, 110,  90, 120,  90, 100
 	;   bst   hp  atk  def  sat  sdf  spe
 
 	db GROUND, DRAGON ; type
@@ -8,7 +8,7 @@
 	dn GENDER_F50, HATCH_FAST ; gender ratio, step cycles to hatch
 
 	abilities_for TRAPINCH, LEVITATE, LEVITATE, LEVITATE
-	db GROWTH_MEDIUM_SLOW ; growth rate
+	db GROWTH_SLOW ; growth rate
 	dn EGG_BUG, EGG_DRAGON ; egg groups
 
 	ev_yield 2 SAt, 1 Spe

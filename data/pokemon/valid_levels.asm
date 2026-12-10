@@ -319,6 +319,12 @@ endc
 	db  32, 100 ; Farigiraf
 	db  20, 100 ; Clodsire
 	db  56, 100 ; Annihilape
+	db   1,  31 ; Aron
+	db  32,  44 ; Lairon
+	db  45, 100 ; Aggron
+	db   1,  34 ; Trapinch
+	db  35,  44 ; Vibrava
+	db  45, 100 ; Flygon
 	db   1, 100 ; Rotom
 	db   1,  19 ; Tynamo
 	db  20,  44 ; Eelektrik
@@ -333,6 +339,9 @@ endc
 	db   1,  29 ; Dreepy
 	db  30,  49 ; Drakloak
 	db  50, 100 ; Dragapult
+	db   1,  23 ; Nacli
+	db  24,  37 ; Naclstack
+	db  38, 100 ; Garganacl
 	db   1, 100 ; Iron Bundle
 	db  30, 100 ; Iron Thorns
 	db  40, 100 ; Cyclizar

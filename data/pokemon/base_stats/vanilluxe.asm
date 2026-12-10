@@ -1,4 +1,4 @@
-	bst 600, 125,  90,  85, 120,  85,  95
+	bst 600, 125,  80,  85, 120,  95,  95
 	;   bst   hp  atk  def  sat  sdf  spe
 
 	db ICE, ICE ; type

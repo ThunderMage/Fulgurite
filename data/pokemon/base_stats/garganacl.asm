@@ -1,4 +1,4 @@
-	bst 600, 100, 100, 130,  45,  90,  35
+	bst 500, 100, 100, 130,  45,  90,  35
 	;   bst   hp  atk  def  sat  sdf  spe
 
 	db ROCK, ROCK ; type

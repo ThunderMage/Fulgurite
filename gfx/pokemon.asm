@@ -1323,6 +1323,36 @@ UrsalunaBloodmoonFrontpic: INCBIN "gfx/pokemon/ursaluna_bloodmoon/front.animated
 UrsalunaBloodmoonBackpic:  INCBIN "gfx/pokemon/ursaluna_bloodmoon/back.2bpp.lzp"
 UrsalunaBloodmoonFrames:   INCLUDE "gfx/pokemon/ursaluna_bloodmoon/frames.asm"
 
+SECTION "Aron Pics", ROMX
+AronFrontpic: INCBIN "gfx/pokemon/Aron/front.animated.2bpp.lzp"
+AronBackpic:  INCBIN "gfx/pokemon/Aron/back.2bpp.lzp"
+AronFrames:   INCLUDE "gfx/pokemon/Aron/frames.asm"
+
+SECTION "Lairon Pics", ROMX
+LaironFrontpic: INCBIN "gfx/pokemon/Lairon/front.animated.2bpp.lzp"
+LaironBackpic:  INCBIN "gfx/pokemon/Lairon/back.2bpp.lzp"
+LaironFrames:   INCLUDE "gfx/pokemon/Lairon/frames.asm"
+
+SECTION "Aggron Pics", ROMX
+AggronFrontpic: INCBIN "gfx/pokemon/Aggron/front.animated.2bpp.lzp"
+AggronBackpic:  INCBIN "gfx/pokemon/Aggron/back.2bpp.lzp"
+AggronFrames:   INCLUDE "gfx/pokemon/Aggron/frames.asm"
+
+SECTION "Trapinch Pics", ROMX
+TrapinchFrontpic: INCBIN "gfx/pokemon/Trapinch/front.animated.2bpp.lzp"
+TrapinchBackpic:  INCBIN "gfx/pokemon/Trapinch/back.2bpp.lzp"
+TrapinchFrames:   INCLUDE "gfx/pokemon/Trapinch/frames.asm"
+
+SECTION "Vibrava Pics", ROMX
+VibravaFrontpic: INCBIN "gfx/pokemon/Vibrava/front.animated.2bpp.lzp"
+VibravaBackpic:  INCBIN "gfx/pokemon/Vibrava/back.2bpp.lzp"
+VibravaFrames:   INCLUDE "gfx/pokemon/Vibrava/frames.asm"
+
+SECTION "Flygon Pics", ROMX
+FlygonFrontpic: INCBIN "gfx/pokemon/Flygon/front.animated.2bpp.lzp"
+FlygonBackpic:  INCBIN "gfx/pokemon/Flygon/back.2bpp.lzp"
+FlygonFrames:   INCLUDE "gfx/pokemon/Flygon/frames.asm"
+
 SECTION "Rotom Pics", ROMX
 RotomFrontpic: INCBIN "gfx/pokemon/Rotom/front.animated.2bpp.lzp"
 RotomBackpic:  INCBIN "gfx/pokemon/Rotom/back.2bpp.lzp"
@@ -1392,6 +1422,21 @@ SECTION "Dragapult Pics", ROMX
 DragapultFrontpic: INCBIN "gfx/pokemon/Dragapult/front.animated.2bpp.lzp"
 DragapultBackpic:  INCBIN "gfx/pokemon/Dragapult/back.2bpp.lzp"
 DragapultFrames:   INCLUDE "gfx/pokemon/Dragapult/frames.asm"
+
+SECTION "Nacli Pics", ROMX
+NacliFrontpic: INCBIN "gfx/pokemon/Nacli/front.animated.2bpp.lzp"
+NacliBackpic:  INCBIN "gfx/pokemon/Nacli/back.2bpp.lzp"
+NacliFrames:   INCLUDE "gfx/pokemon/Nacli/frames.asm"
+
+SECTION "Naclstack Pics", ROMX
+NaclstackFrontpic: INCBIN "gfx/pokemon/Naclstack/front.animated.2bpp.lzp"
+NaclstackBackpic:  INCBIN "gfx/pokemon/Naclstack/back.2bpp.lzp"
+NaclstackFrames:   INCLUDE "gfx/pokemon/Naclstack/frames.asm"
+
+SECTION "Garganacl Pics", ROMX
+GarganaclFrontpic: INCBIN "gfx/pokemon/Garganacl/front.animated.2bpp.lzp"
+GarganaclBackpic:  INCBIN "gfx/pokemon/Garganacl/back.2bpp.lzp"
+GarganaclFrames:   INCLUDE "gfx/pokemon/Garganacl/frames.asm"
 
 SECTION "IronBundle Pics", ROMX
 IronBundleFrontpic: INCBIN "gfx/pokemon/IronBundle/front.animated.2bpp.lzp"

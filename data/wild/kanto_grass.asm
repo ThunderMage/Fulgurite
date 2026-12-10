@@ -115,7 +115,7 @@
 	def_grass_wildmons ROCK_TUNNEL_1F
 	db 6 percent ; encounter rate
 	; morn
-	wildmon 24, MAROWAK ; NACLI
+	wildmon 24, NACLI
 	wildmon 24, SHELLDER
 	wildmon 24, GOLBAT
 	wildmon 24, DIGLETT
@@ -123,7 +123,7 @@
 	wildmon 24, LARVITAR
 	wildmon 24, LARVITAR
 	; day
-	wildmon 24, MAROWAK ; NACLI
+	wildmon 24, NACLI
 	wildmon 24, SHELLDER
 	wildmon 24, GOLBAT
 	wildmon 24, DIGLETT
@@ -131,7 +131,7 @@
 	wildmon 24, LARVITAR
 	wildmon 24, LARVITAR
 	; nite
-	wildmon 24, MAROWAK ; NACLI
+	wildmon 24, NACLI
 	wildmon 24, SHELLDER
 	wildmon 24, GOLBAT
 	wildmon 24, DIGLETT
