@@ -29,7 +29,7 @@ Route6_MapScriptHeader:
 	object_event  4, 13, SPRITE_HIKER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, 0, OBJECTTYPE_GENERICTRAINER, 4, GenericTrainerHikerSidney, -1
 	itemball_event 21, 19, MAX_POTION, 1, EVENT_ROUTE_9_MAX_POTION
 	tmhmball_event  6,  6, TM_FLASH_CANNON, EVENT_ROUTE_9_TM_FLASH_CANNON
-	; cuttree_event  4, 16, EVENT_ROUTE_9_CUT_TREE
+	cuttree_event 13,  7, EVENT_ROUTE_9_CUT_TREE
 
 GenericTrainerCamperDean:
 	generictrainer CAMPER, DEAN, EVENT_BEAT_CAMPER_DEAN, CamperDeanSeenText, CamperDeanBeatenText

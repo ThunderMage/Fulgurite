@@ -15,7 +15,7 @@ Route11_MapScriptHeader:
 
 	def_bg_events
 	; bg_event 17,  1, BGEVENT_JUMPTEXT, Route11SignText
-	bg_event 28, 16, BGEVENT_ITEM + REVIVE, EVENT_ROUTE_11_HIDDEN_REVIVE
+	bg_event  7,  5, BGEVENT_ITEM + REVIVE, EVENT_ROUTE_11_HIDDEN_REVIVE
 
 	def_object_events
 	object_event 15, 14, SPRITE_YOUNGSTER, SPRITEMOVEDATA_SPINRANDOM_FAST, 0, 0, -1, 0, OBJECTTYPE_GENERICTRAINER, 3, GenericTrainerYoungsterOwen, -1

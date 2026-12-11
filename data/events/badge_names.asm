@@ -1,24 +1,19 @@
 BadgeNames:
     list_start
-    li "Zephyr"
-    li "Hive"
-    li "Plain"
-    li "Fog"
-    li "Mineral"
-    li "Storm"
-    li "Glacier"
-    li "Rising"
-    li "Boulder"
-    li "Cascade"
-    li "Thunder"
-    li "Rainbow"
-if DEF(FAITHFUL)
-    li "Soul"
-    li "Marsh"
-else
-    li "Marsh"
-    li "Soul"
-endc
-    li "Volcano"
-    li "Earth"
+    li "Zephyr" ; ZEPHYR -> PLAIN (NORMAL)
+    li "Hive"	; HIVE -> SOUL (PSYCHIC)
+    li "Plain"	; PLAIN -> CASCADE (WATER)
+    li "Fog"	; FOG -> THUNDER (ELECTRIC)
+    li "Mineral"; MINERAL -> RISING (DRAGON)
+    li "Storm"	; STORM -> BOULDER (ROCK)
+    li "Glacier"; GLACIER -> MARSH (POISON)
+    li "Rising" ; RISING -> ZEPHYR (FLYING)
+    li "Boulder"; BOULDER -> STORM (FIGHTING)
+    li "Cascade"; CASCADE -> HIVE (BUG)
+    li "Thunder"; THUNDER -> RAINBOW (FAIRY)
+    li "Rainbow"; RAINBOW -> MINERAL (STEEL)
+    li "Marsh"	; MARSH -> GLACIER (ICE)
+    li "Soul"	; SOUL -> FOG (GHOST)
+    li "Volcano"; VOLCANO -> EARTH (GROUND)
+    li "Earth"	; EARTH ->  (DARK)
     assert_list_length NUM_BADGES

@@ -1539,10 +1539,14 @@ endc
 	evos_attacks Abra
 	evo_data EVOLVE_LEVEL, 16, KADABRA
 	learnset 1, TELEPORT
+	learnset 1, HIDDEN_POWER
+	learnset 1, SWIFT
 
 	evos_attacks Kadabra
 	evo_data EVOLVE_LEVEL, 36, ALAKAZAM
 	learnset 1, TELEPORT
+	learnset 1, HIDDEN_POWER
+	learnset 1, SWIFT
 	learnset 1, FORESIGHT ; evolution move
 	learnset 16, CONFUSION
 	learnset 18, DISABLE
@@ -1561,6 +1565,8 @@ endc
 	evos_attacks Alakazam
 	learnset 1, TRI_ATTACK ; RBY TM move
 	learnset 1, TELEPORT
+	learnset 1, HIDDEN_POWER
+	learnset 1, SWIFT
 	learnset 1, FORESIGHT ; evolution move
 	learnset 16, CONFUSION
 	learnset 18, DISABLE
@@ -4145,12 +4151,12 @@ endc
 	evo_data EVOLVE_LEVEL, 16, PIKACHU
 	learnset 1, THUNDERSHOCK
 	learnset 1, CHARM
-	learnset 5, LEER ; Tail Whip → similar move
+	learnset 5, QUICK_ATTACK
 	learnset 10, SWEET_KISS
 	learnset 13, NASTY_PLOT
 	learnset 18, THUNDER_WAVE
 	learnset 23, SCARY_FACE ; event move
-	learnset 28, THUNDERBOLT
+	learnset 26, THUNDERBOLT
 	learnset 38, PETAL_DANCE ; event move
 
 	evos_attacks Cleffa

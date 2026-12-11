@@ -32,6 +32,7 @@ ViridianForest_MapScriptHeader:
 	object_event 15,  6, SPRITE_BUG_MANIAC, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, 0, OBJECTTYPE_GENERICTRAINER, 4, GenericTrainerBug_maniacAbner, -1
 	itemball_event 13,  7, DIRE_HIT, 1, EVENT_ROUTE_2_DIRE_HIT
 	itemball_event 18,  4, MAX_POTION, 1, EVENT_ROUTE_2_MAX_POTION
+	tmhmball_event 13, 22, HM_CUT, EVENT_GOT_HM01_CUT
 
 GenericTrainerBug_maniacDane:
 	generictrainer BUG_MANIAC, DANE, EVENT_BEAT_BUG_MANIAC_DANE, BugManiacDaneSeenText, BugManiacDaneBeatenText

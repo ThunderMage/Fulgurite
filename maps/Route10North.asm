@@ -43,6 +43,7 @@ Route10North_MapScriptHeader:
 	object_event 21, 14, SPRITE_HIKER, SPRITEMOVEDATA_SPINRANDOM_FAST, 0, 0, -1, 0, OBJECTTYPE_GENERICTRAINER, 3, GenericTrainerHikerErik, -1
 	object_event 19,  8, SPRITE_ACE_TRAINER_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, 0, OBJECTTYPE_GENERICTRAINER, 3, GenericTrainerCooltrainerfKelly, -1
 	object_event  8, 21, SPRITE_ACE_TRAINER_M, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, 0, OBJECTTYPE_GENERICTRAINER, 1, GenericTrainerCooltrainermRyan, -1
+	tmhmball_event 24, 28, TM_FLASH, EVENT_GOT_TM70_FLASH
 
 	object_const_def
 	; const ROUTE10_ZAPDOS

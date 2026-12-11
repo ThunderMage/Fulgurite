@@ -23,6 +23,7 @@ RockTunnelB1F_MapScriptHeader:
 	itemball_event  7, 25, PP_UP, 1, EVENT_ROCK_TUNNEL_B1F_PP_UP
 	itemball_event 15,  2, REVIVE, 1, EVENT_ROCK_TUNNEL_B1F_REVIVE
 	; strengthboulder_event 10, 25
+	; tmhmball_
 
 GenericTrainerFirebreatherCyd:
 	generictrainer FIREBREATHER, CYD, EVENT_BEAT_FIREBREATHER_CYD, FirebreatherCydSeenText, FirebreatherCydBeatenText

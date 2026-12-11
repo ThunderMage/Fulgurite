@@ -18,7 +18,7 @@ IcePath1F_MapScriptHeader:
 	object_event 16,  6, SPRITE_BOARDER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, 0, OBJECTTYPE_GENERICTRAINER, 4, GenericTrainerBoarderStefan, -1
 	tmhmball_event 16, 14, TM_FALSE_SWIPE, EVENT_GOT_TM54_FALSE_SWIPE
 	;itemball_event  7,  6, ELIXIR, 1, EVENT_ICE_PATH_1F_ELIXIR
-	itemball_event 16, 11, HEAT_ROCK, 1, EVENT_ICE_PATH_1F_HEAT_ROCK
+	itemball_event 16, 11, ICY_ROCK, 1, EVENT_ICE_PATH_1F_HEAT_ROCK
 
 GenericTrainerSkierMaria:
 	generictrainer SKIER, MARIA, EVENT_BEAT_SKIER_MARIA, SkierMariaSeenText, SkierMariaBeatenText

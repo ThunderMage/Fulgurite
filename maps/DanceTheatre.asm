@@ -109,9 +109,9 @@ DanceTheaterSurfGuy:
 	checkevent EVENT_BEAT_KIMONO_GIRL_MIKI
 	iffalsefwd .KimonoGirlsUndefeated
 	writetext SurfGuyLikeADanceText
-	promptbutton
-	verbosegivetmhm HM_SURF
-	setevent EVENT_GOT_HM03_SURF
+	; promptbutton
+	; verbosegivetmhm HM_SURF
+	; setevent EVENT_GOT_HM03_SURF
 	jumpthisopenedtext
 
 	text "That's Surf."

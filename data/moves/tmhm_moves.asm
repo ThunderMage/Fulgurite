@@ -70,23 +70,23 @@ TMHMMoves:
 	db AVALANCHE    ; TM67 (Pryce)
 	db GIGA_IMPACT  ; TM68 (Celadon Game Corner)
 	db U_TURN       ; TM69 (Bugsy)
-	db FLASH        ; TM70 (Sprout Tower)
+	db FLASH        ; TM70 (Sprout Tower -> Route 11)
 	db STONE_EDGE   ; TM71 (Blue)
 	db VOLT_SWITCH  ; TM72 (Route 10)
 	db THUNDER_WAVE ; TM73 (Rock Tunnel)
 	db GYRO_BALL    ; TM74 (Magnet Tunnel)
 	db SWORDS_DANCE ; TM75 (Celadon Dept. Store)
 	db AURA_SPHERE
-	db AURORA_BEAM
+	db AURORA_BEAM  ; TM77 (Rock Tunnel)
 	db POWER_GEM
 	; db EARTH_POWER
 	; db IRON_HEAD
 	; db SEED_BOMB
 	; db AIR_SLASH
 	assert_table_length NUM_TMS
-	db CUT          ; HM01 (Ilex Forest)
-	db FLY          ; HM02 (Yellow Forest)
-	db SURF         ; HM03 (Ecruteak City)
+	db CUT          ; HM01 (Ilex Forest -> Viridian Forest)
+	db FLY          ; HM02 (Yellow Forest -> Cianwood City)
+	db SURF         ; HM03 (Ecruteak City -> Blackthorn City)
 	db STRENGTH     ; HM04 (Cianwood City)
 	db WHIRLPOOL    ; HM05 (Route 42)
 	db WATERFALL    ; HM06 (Ice Path)

@@ -2,13 +2,6 @@
 *.o
 *.h.gch
 
-# compiled graphics
-*.1bpp
-*.2bpp
-*.2bpp.vram*
-*.lz
-*.lzp
-*.widths
 gfx/pokemon/*/*.dimensions
 gfx/pokemon/*/*.animated.tilemap
 gfx/pokemon/*/bitmask.asm
@@ -19,11 +12,6 @@ gfx/title/suicune_unowns.tilemap
 
 # compiled tilesets
 data/tilesets/*_collision.bin
-
-# compiled roms
-*.gbc
-*.pocket
-*.patch
 
 # compiled patch
 *.bsp
@@ -42,14 +30,6 @@ bank_ends.txt
 # precompiled python
 *.pyc
 *$py.class
-
-# save game files
-*.sgm
-*.sav
-*.rtc
-*.sn*
-*.sa*
-*.sg1
 
 # vim configuration
 # http://www.vim.org/scripts/script.php?script_id=441

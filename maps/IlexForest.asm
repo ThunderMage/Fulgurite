@@ -1,11 +1,11 @@
 IlexForest_MapScriptHeader:
 	def_scene_scripts
-	scene_script IlexForestFarfetchdQuestScene, SCENE_ILEXFOREST_FARFETCHD_QUEST
+	; scene_script IlexForestFarfetchdQuestScene, SCENE_ILEXFOREST_FARFETCHD_QUEST
 	; scene_script IlexForestCutSceneScene, SCENE_ILEXFOREST_CUT_SCENE
-	scene_const SCENE_ILEXFOREST_NOOP
+	; scene_const SCENE_ILEXFOREST_NOOP
 
 	def_callbacks
-	callback MAPCALLBACK_OBJECTS, IlexForestFarfetchdCallback
+	; callback MAPCALLBACK_OBJECTS, IlexForestFarfetchdCallback
 
 	def_warp_events
 	warp_event  3,  7, ROUTE_34_ILEX_FOREST_GATE, 3
@@ -14,11 +14,11 @@ IlexForest_MapScriptHeader:
 	warp_event 25, 24, HIDDEN_TREE_GROTTO, 1
 
 	def_coord_events
-	coord_event  9, 31, SCENE_ILEXFOREST_NOOP, IlexForestApprenticeTrigger
+	; coord_event  9, 31, SCENE_ILEXFOREST_NOOP, IlexForestApprenticeTrigger
 
 	def_bg_events
-	bg_event  5, 19, BGEVENT_JUMPTEXT, IlexForestSignpost
-	bg_event 17, 33, BGEVENT_JUMPTEXT, IlexForestTrainerTips
+	; bg_event  5, 19, BGEVENT_JUMPTEXT, IlexForestSignpost
+	; bg_event 17, 33, BGEVENT_JUMPTEXT, IlexForestTrainerTips
 	bg_event 13,  9, BGEVENT_ITEM + ETHER, EVENT_ILEX_FOREST_HIDDEN_ETHER
 	bg_event 24, 16, BGEVENT_ITEM + SUPER_POTION, EVENT_ILEX_FOREST_HIDDEN_SUPER_POTION
 	bg_event  3, 19, BGEVENT_ITEM + FULL_HEAL, EVENT_ILEX_FOREST_HIDDEN_FULL_HEAL
@@ -30,25 +30,25 @@ IlexForest_MapScriptHeader:
 	bg_event 26, 23, BGEVENT_JUMPSTD, treegrotto, HIDDENGROTTO_ILEX_FOREST
 
 	def_object_events
-	object_event 16, 33, SPRITE_FARFETCH_D, SPRITEMOVEDATA_SPINRANDOM_SLOW, 0, 0, -1, 0, OBJECTTYPE_SCRIPT, 0, IlexForestFarfetchdScript, EVENT_ILEX_FOREST_FARFETCHD
-	object_event  7, 30, SPRITE_BLACK_BELT, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, 0, OBJECTTYPE_SCRIPT, 0, IlexForestCharcoalMasterScript, EVENT_ILEX_FOREST_CHARCOAL_MASTER
+	; object_event 16, 33, SPRITE_FARFETCH_D, SPRITEMOVEDATA_SPINRANDOM_SLOW, 0, 0, -1, 0, OBJECTTYPE_SCRIPT, 0, IlexForestFarfetchdScript, EVENT_ILEX_FOREST_FARFETCHD
+	; object_event  7, 30, SPRITE_BLACK_BELT, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, 0, OBJECTTYPE_SCRIPT, 0, IlexForestCharcoalMasterScript, EVENT_ILEX_FOREST_CHARCOAL_MASTER
 	; object_event 10, 31, SPRITE_KURT, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, 0, OBJECTTYPE_SCRIPT, 0, ObjectEvent, EVENT_ILEX_FOREST_KURT
 	object_event  5, 26, SPRITE_PICNICKER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, 0, OBJECTTYPE_COMMAND, jumptextfaceplayer, Text_IlexForestLass, EVENT_ILEX_FOREST_LASS
 	; object_event 10, 26, SPRITE_CELEBI, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, 0, OBJECTTYPE_SCRIPT, 0, ObjectEvent, EVENT_ILEX_FOREST_CELEBI
 	; object_event  9, 25, SPRITE_LYRA, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, 0, OBJECTTYPE_SCRIPT, 0, IlexForestLyraScript, EVENT_ILEX_FOREST_LYRA
-	object_event  9, 30, SPRITE_SCHOOLBOY, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, IlexForestCharcoalApprenticeScript, EVENT_ILEX_FOREST_APPRENTICE
+	; object_event  9, 30, SPRITE_SCHOOLBOY, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, IlexForestCharcoalApprenticeScript, EVENT_ILEX_FOREST_APPRENTICE
 	object_event 17, 16, SPRITE_ROCKER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, IlexForestHeadbuttGuyScript, -1
 	object_event 14,  3, SPRITE_BUG_CATCHER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, 0, OBJECTTYPE_GENERICTRAINER, 0, GenericTrainerBugCatcherWayne, -1
 	object_event  4, 16, SPRITE_SCHOOLBOY, SPRITEMOVEDATA_SPINRANDOM_SLOW, 0, 0, -1, PAL_NPC_RED, OBJECTTYPE_COMMAND, jumptextfaceplayer, IlexForestHoneyBoyText, EVENT_ROUTE_34_ILEX_FOREST_GATE_LASS
-	cuttree_event 10, 27, EVENT_ILEX_FOREST_CUT_TREE
+	; cuttree_event 10, 27, EVENT_ILEX_FOREST_CUT_TREE
 	itemball_event 22, 34, REVIVE, 1, EVENT_ILEX_FOREST_REVIVE
 	itemball_event 11, 19, X_ATTACK, 1, EVENT_ILEX_FOREST_X_ATTACK
 	itemball_event 25, 17, ANTIDOTE, 1, EVENT_ILEX_FOREST_ANTIDOTE
 	itemball_event 29,  3, MULCH, 1, EVENT_ILEX_FOREST_MULCH
 
 	object_const_def
-	const ILEXFOREST_FARFETCHD
-	const ILEXFOREST_BLACK_BELT
+	; const ILEXFOREST_FARFETCHD
+	; const ILEXFOREST_BLACK_BELT
 	; const ILEXFOREST_KURT
 	const ILEXFOREST_LASS
 	; const ILEXFOREST_CELEBI
@@ -57,266 +57,266 @@ IlexForest_MapScriptHeader:
 
 ; IlexForestCutSceneScene:
 	; sdefer IlexForestFinishCelebiEventScript
-IlexForestFarfetchdQuestScene:
-	end
+; IlexForestFarfetchdQuestScene:
+	; end
 
-IlexForestFarfetchdCallback:
-	checkevent EVENT_GOT_HM01_CUT
-	iftruefwd .Static
-	readmem wFarfetchdPosition
-	ifequalfwd  1, .PositionOne
-	ifequalfwd  2, .PositionTwo
-	ifequalfwd  3, .PositionThree
-	ifequalfwd  4, .PositionFour
-	ifequalfwd  5, .PositionFive
-	ifequalfwd  6, .PositionSix
-	ifequalfwd  7, .PositionSeven
-	ifequalfwd  8, .PositionEight
-	ifequalfwd  9, .PositionNine
-	ifequalfwd 10, .PositionTen
-.Static:
-	endcallback
+; IlexForestFarfetchdCallback:
+	; checkevent EVENT_GOT_HM01_CUT
+	; iftruefwd .Static
+	; readmem wFarfetchdPosition
+	; ifequalfwd  1, .PositionOne
+	; ifequalfwd  2, .PositionTwo
+	; ifequalfwd  3, .PositionThree
+	; ifequalfwd  4, .PositionFour
+	; ifequalfwd  5, .PositionFive
+	; ifequalfwd  6, .PositionSix
+	; ifequalfwd  7, .PositionSeven
+	; ifequalfwd  8, .PositionEight
+	; ifequalfwd  9, .PositionNine
+	; ifequalfwd 10, .PositionTen
+; .Static:
+	; endcallback
 
-.PositionOne:
-	moveobject ILEXFOREST_FARFETCHD, 16, 33
-	appear ILEXFOREST_FARFETCHD
-	endcallback
+; .PositionOne:
+	; moveobject ILEXFOREST_FARFETCHD, 16, 33
+	; appear ILEXFOREST_FARFETCHD
+	; endcallback
 
-.PositionTwo:
-	moveobject ILEXFOREST_FARFETCHD, 17, 27
-	appear ILEXFOREST_FARFETCHD
-	endcallback
+; .PositionTwo:
+	; moveobject ILEXFOREST_FARFETCHD, 17, 27
+	; appear ILEXFOREST_FARFETCHD
+	; endcallback
 
-.PositionThree:
-	moveobject ILEXFOREST_FARFETCHD, 22, 26
-	appear ILEXFOREST_FARFETCHD
-	endcallback
+; .PositionThree:
+	; moveobject ILEXFOREST_FARFETCHD, 22, 26
+	; appear ILEXFOREST_FARFETCHD
+	; endcallback
 
-.PositionFour:
-	moveobject ILEXFOREST_FARFETCHD, 31, 24
-	appear ILEXFOREST_FARFETCHD
-	endcallback
+; .PositionFour:
+	; moveobject ILEXFOREST_FARFETCHD, 31, 24
+	; appear ILEXFOREST_FARFETCHD
+	; endcallback
 
-.PositionFive:
-	moveobject ILEXFOREST_FARFETCHD, 30, 33
-	appear ILEXFOREST_FARFETCHD
-	endcallback
+; .PositionFive:
+	; moveobject ILEXFOREST_FARFETCHD, 30, 33
+	; appear ILEXFOREST_FARFETCHD
+	; endcallback
 
-.PositionSix:
-	moveobject ILEXFOREST_FARFETCHD, 26, 37
-	appear ILEXFOREST_FARFETCHD
-	endcallback
+; .PositionSix:
+	; moveobject ILEXFOREST_FARFETCHD, 26, 37
+	; appear ILEXFOREST_FARFETCHD
+	; endcallback
 
-.PositionSeven:
-	moveobject ILEXFOREST_FARFETCHD, 24, 33
-	appear ILEXFOREST_FARFETCHD
-	endcallback
+; .PositionSeven:
+	; moveobject ILEXFOREST_FARFETCHD, 24, 33
+	; appear ILEXFOREST_FARFETCHD
+	; endcallback
 
-.PositionEight:
-	moveobject ILEXFOREST_FARFETCHD, 17, 31
-	appear ILEXFOREST_FARFETCHD
-	endcallback
+; .PositionEight:
+	; moveobject ILEXFOREST_FARFETCHD, 17, 31
+	; appear ILEXFOREST_FARFETCHD
+	; endcallback
 
-.PositionNine:
-	moveobject ILEXFOREST_FARFETCHD, 12, 37
-	appear ILEXFOREST_FARFETCHD
-	endcallback
+; .PositionNine:
+	; moveobject ILEXFOREST_FARFETCHD, 12, 37
+	; appear ILEXFOREST_FARFETCHD
+	; endcallback
 
-.PositionTen:
-	moveobject ILEXFOREST_FARFETCHD, 8, 30
-	appear ILEXFOREST_FARFETCHD
-	endcallback
+; .PositionTen:
+	; moveobject ILEXFOREST_FARFETCHD, 8, 30
+	; appear ILEXFOREST_FARFETCHD
+	; endcallback
 
-IlexForestCharcoalApprenticeScript:
-	checkevent EVENT_HERDED_FARFETCHD
-	iftrue_jumptextfaceplayer IlexForestApprenticeAfterText
-	setscene SCENE_ILEXFOREST_FARFETCHD_QUEST
-	jumpthistextfaceplayer
+; IlexForestCharcoalApprenticeScript:
+	; checkevent EVENT_HERDED_FARFETCHD
+	; iftrue_jumptextfaceplayer IlexForestApprenticeAfterText
+	; setscene SCENE_ILEXFOREST_FARFETCHD_QUEST
+	; jumpthistextfaceplayer
 
-	text "Oh, man… My boss"
-	line "is going to be"
-	cont "steaming…"
+	; text "Oh, man… My boss"
+	; line "is going to be"
+	; cont "steaming…"
 
-	para "The Farfetch'd"
-	line "that Cuts trees"
+	; para "The Farfetch'd"
+	; line "that Cuts trees"
 
-	para "for charcoal took"
-	line "off on me."
+	; para "for charcoal took"
+	; line "off on me."
 
-	para "I can't go looking"
-	line "for it here in the"
-	cont "Ilex Forest."
+	; para "I can't go looking"
+	; line "for it here in the"
+	; cont "Ilex Forest."
 
-	para "It's too big, dark"
-	line "and scary for me…"
-	done
+	; para "It's too big, dark"
+	; line "and scary for me…"
+	; done
 
-IlexForestFarfetchdScript:
-	faceplayer
-	readmem wFarfetchdPosition
-	ifequalfwd  0, .Position1
-	showcrytext Text_Kwaaaa, FARFETCH_D
-	readmem wFarfetchdPosition
-	ifequalfwd  2, .Position2
-	ifequalfwd  3, .Position3
-	ifequalfwd  4, .Position4
-	ifequalfwd  5, .Position5
-	ifequalfwd  6, .Position6
-	ifequalfwd  7, .Position7
-	ifequalfwd  8, .Position8
-	ifequalfwd  9, .Position9
-	ifequal 10, DoNothingScript
+; IlexForestFarfetchdScript:
+	; faceplayer
+	; readmem wFarfetchdPosition
+	; ifequalfwd  0, .Position1
+	; showcrytext Text_Kwaaaa, FARFETCH_D
+	; readmem wFarfetchdPosition
+	; ifequalfwd  2, .Position2
+	; ifequalfwd  3, .Position3
+	; ifequalfwd  4, .Position4
+	; ifequalfwd  5, .Position5
+	; ifequalfwd  6, .Position6
+	; ifequalfwd  7, .Position7
+	; ifequalfwd  8, .Position8
+	; ifequalfwd  9, .Position9
+	; ifequal 10, DoNothingScript
 
-.Position1:
-	faceplayer
-	opentext
-	writetext Text_ItsTheMissingPokemon
-	promptbutton
-	writetext Text_Kwaaaa
-	cry FARFETCH_D
-	waitbutton
-	closetext
-	applymovement ILEXFOREST_FARFETCHD, MovementData_Farfetchd_Pos1_Pos2
-.NewPosition2:
-	moveobject ILEXFOREST_FARFETCHD, 17, 27
-	setval 2
-.NewPosition:
-	disappear ILEXFOREST_FARFETCHD
-	appear ILEXFOREST_FARFETCHD
-	writemem wFarfetchdPosition
-	end
+; .Position1:
+	; faceplayer
+	; opentext
+	; writetext Text_ItsTheMissingPokemon
+	; promptbutton
+	; writetext Text_Kwaaaa
+	; cry FARFETCH_D
+	; waitbutton
+	; closetext
+	; applymovement ILEXFOREST_FARFETCHD, MovementData_Farfetchd_Pos1_Pos2
+; .NewPosition2:
+	; moveobject ILEXFOREST_FARFETCHD, 17, 27
+	; setval 2
+; .NewPosition:
+	; disappear ILEXFOREST_FARFETCHD
+	; appear ILEXFOREST_FARFETCHD
+	; writemem wFarfetchdPosition
+	; end
 
-.Position2:
-	readvar VAR_FACING
-	ifequalfwd DOWN, .Position2_Down
-	applymovement ILEXFOREST_FARFETCHD, MovementData_Farfetchd_Pos2_Pos3
-.NewPosition3:
-	moveobject ILEXFOREST_FARFETCHD, 22, 26
-	setval 3
-	sjump .NewPosition
+; .Position2:
+	; readvar VAR_FACING
+	; ifequalfwd DOWN, .Position2_Down
+	; applymovement ILEXFOREST_FARFETCHD, MovementData_Farfetchd_Pos2_Pos3
+; .NewPosition3:
+	; moveobject ILEXFOREST_FARFETCHD, 22, 26
+	; setval 3
+	; sjump .NewPosition
 
-.Position2_Down:
-	applymovement ILEXFOREST_FARFETCHD, MovementData_Farfetchd_Pos2_Pos8
-.NewPosition8:
-	moveobject ILEXFOREST_FARFETCHD, 17, 31
-	setval 8
-	sjump .NewPosition
+; .Position2_Down:
+	; applymovement ILEXFOREST_FARFETCHD, MovementData_Farfetchd_Pos2_Pos8
+; .NewPosition8:
+	; moveobject ILEXFOREST_FARFETCHD, 17, 31
+	; setval 8
+	; sjump .NewPosition
 
-.Position3:
-	readvar VAR_FACING
-	ifequalfwd LEFT, .Position3_Left
-	applymovement ILEXFOREST_FARFETCHD, MovementData_Farfetchd_Pos3_Pos4
-.NewPosition4:
-	moveobject ILEXFOREST_FARFETCHD, 31, 24
-	setval 4
-	sjump .NewPosition
+; .Position3:
+	; readvar VAR_FACING
+	; ifequalfwd LEFT, .Position3_Left
+	; applymovement ILEXFOREST_FARFETCHD, MovementData_Farfetchd_Pos3_Pos4
+; .NewPosition4:
+	; moveobject ILEXFOREST_FARFETCHD, 31, 24
+	; setval 4
+	; sjump .NewPosition
 
-.Position3_Left:
-	applymovement ILEXFOREST_FARFETCHD, MovementData_Farfetchd_Pos3_Pos2
-	sjump .NewPosition2
+; .Position3_Left:
+	; applymovement ILEXFOREST_FARFETCHD, MovementData_Farfetchd_Pos3_Pos2
+	; sjump .NewPosition2
 
-.Position4:
-	readvar VAR_FACING
-	ifequalfwd UP, .Position4_Up
-	applymovement ILEXFOREST_FARFETCHD, MovementData_Farfetchd_Pos4_Pos5
-.NewPosition5:
-	moveobject ILEXFOREST_FARFETCHD, 30, 33
-	setval 5
-	sjump .NewPosition
+; .Position4:
+	; readvar VAR_FACING
+	; ifequalfwd UP, .Position4_Up
+	; applymovement ILEXFOREST_FARFETCHD, MovementData_Farfetchd_Pos4_Pos5
+; .NewPosition5:
+	; moveobject ILEXFOREST_FARFETCHD, 30, 33
+	; setval 5
+	; sjump .NewPosition
 
-.Position4_Up:
-	applymovement ILEXFOREST_FARFETCHD, MovementData_Farfetchd_Pos4_Pos3
-	sjump .NewPosition3
+; .Position4_Up:
+	; applymovement ILEXFOREST_FARFETCHD, MovementData_Farfetchd_Pos4_Pos3
+	; sjump .NewPosition3
 
-.Position5:
-	readvar VAR_FACING
-	ifequalfwd UP, .Position5_Up
-	ifequalfwd LEFT, .Position5_Left
-	ifequalfwd RIGHT, .Position5_Right
-	applymovement ILEXFOREST_FARFETCHD, MovementData_Farfetchd_Pos5_Pos6
-.NewPosition6:
-	moveobject ILEXFOREST_FARFETCHD, 26, 37
-	setval 6
-	sjump .NewPosition
+; .Position5:
+	; readvar VAR_FACING
+	; ifequalfwd UP, .Position5_Up
+	; ifequalfwd LEFT, .Position5_Left
+	; ifequalfwd RIGHT, .Position5_Right
+	; applymovement ILEXFOREST_FARFETCHD, MovementData_Farfetchd_Pos5_Pos6
+; .NewPosition6:
+	; moveobject ILEXFOREST_FARFETCHD, 26, 37
+	; setval 6
+	; sjump .NewPosition
 
-.Position5_Left:
-	applymovement ILEXFOREST_FARFETCHD, MovementData_Farfetchd_Pos5_Pos7
-.NewPosition7:
-	moveobject ILEXFOREST_FARFETCHD, 24, 33
-	setval 7
-	sjump .NewPosition
+; .Position5_Left:
+	; applymovement ILEXFOREST_FARFETCHD, MovementData_Farfetchd_Pos5_Pos7
+; .NewPosition7:
+	; moveobject ILEXFOREST_FARFETCHD, 24, 33
+	; setval 7
+	; sjump .NewPosition
 
-.Position5_Up:
-	applymovement ILEXFOREST_FARFETCHD, MovementData_Farfetched_Pos5_Pos4_Up
-	sjump .NewPosition4
+; .Position5_Up:
+	; applymovement ILEXFOREST_FARFETCHD, MovementData_Farfetched_Pos5_Pos4_Up
+	; sjump .NewPosition4
 
-.Position5_Right:
-	applymovement ILEXFOREST_FARFETCHD, MovementData_Farfetched_Pos5_Pos4_Right
-	sjump .NewPosition4
+; .Position5_Right:
+	; applymovement ILEXFOREST_FARFETCHD, MovementData_Farfetched_Pos5_Pos4_Right
+	; sjump .NewPosition4
 
-.Position6:
-	readvar VAR_FACING
-	ifequalfwd RIGHT, .Position6_Right
-	applymovement ILEXFOREST_FARFETCHD, MovementData_Farfetched_Pos6_Pos7
-	sjump .NewPosition7
+; .Position6:
+	; readvar VAR_FACING
+	; ifequalfwd RIGHT, .Position6_Right
+	; applymovement ILEXFOREST_FARFETCHD, MovementData_Farfetched_Pos6_Pos7
+	; sjump .NewPosition7
 
-.Position6_Right:
-	applymovement ILEXFOREST_FARFETCHD, MovementData_Farfetched_Pos6_Pos5
-	sjump .NewPosition5
+; .Position6_Right:
+	; applymovement ILEXFOREST_FARFETCHD, MovementData_Farfetched_Pos6_Pos5
+	; sjump .NewPosition5
 
-.Position7:
-	readvar VAR_FACING
-	ifequalfwd DOWN, .Position7_Down
-	ifequalfwd LEFT, .Position7_Left
-	applymovement ILEXFOREST_FARFETCHD, MovementData_Farfetched_Pos7_Pos8
-	sjump .NewPosition8
+; .Position7:
+	; readvar VAR_FACING
+	; ifequalfwd DOWN, .Position7_Down
+	; ifequalfwd LEFT, .Position7_Left
+	; applymovement ILEXFOREST_FARFETCHD, MovementData_Farfetched_Pos7_Pos8
+	; sjump .NewPosition8
 
-.Position7_Left:
-	applymovement ILEXFOREST_FARFETCHD, MovementData_Farfetched_Pos7_Pos6
-	sjump .NewPosition6
+; .Position7_Left:
+	; applymovement ILEXFOREST_FARFETCHD, MovementData_Farfetched_Pos7_Pos6
+	; sjump .NewPosition6
 
-.Position7_Down:
-	applymovement ILEXFOREST_FARFETCHD, MovementData_Farfetched_Pos7_Pos5
-	sjump .NewPosition5
+; .Position7_Down:
+	; applymovement ILEXFOREST_FARFETCHD, MovementData_Farfetched_Pos7_Pos5
+	; sjump .NewPosition5
 
-.Position8:
-	readvar VAR_FACING
-	ifequalfwd UP, .Position8_Up
-	ifequalfwd LEFT, .Position8_Left
-	ifequalfwd RIGHT, .Position8_Right
-	applymovement ILEXFOREST_FARFETCHD, MovementData_Farfetched_Pos8_Pos9
-	moveobject ILEXFOREST_FARFETCHD, 12, 37
-	setval 9
-	sjump .NewPosition
+; .Position8:
+	; readvar VAR_FACING
+	; ifequalfwd UP, .Position8_Up
+	; ifequalfwd LEFT, .Position8_Left
+	; ifequalfwd RIGHT, .Position8_Right
+	; applymovement ILEXFOREST_FARFETCHD, MovementData_Farfetched_Pos8_Pos9
+	; moveobject ILEXFOREST_FARFETCHD, 12, 37
+	; setval 9
+	; sjump .NewPosition
 
-.Position8_Right:
-	applymovement ILEXFOREST_FARFETCHD, MovementData_Farfetched_Pos8_Pos7
-	sjump .NewPosition7
+; .Position8_Right:
+	; applymovement ILEXFOREST_FARFETCHD, MovementData_Farfetched_Pos8_Pos7
+	; sjump .NewPosition7
 
-.Position8_Up:
-.Position8_Left:
-	applymovement ILEXFOREST_FARFETCHD, MovementData_Farfetched_Pos8_Pos2
-	sjump .NewPosition2
+; .Position8_Up:
+; .Position8_Left:
+	; applymovement ILEXFOREST_FARFETCHD, MovementData_Farfetched_Pos8_Pos2
+	; sjump .NewPosition2
 
-.Position9:
-	readvar VAR_FACING
-	ifequalfwd DOWN, .Position9_Down
-	ifequalfwd RIGHT, .Position9_Right
-	applymovement ILEXFOREST_FARFETCHD, MovementData_Farfetched_Pos9_Pos10
-	appear ILEXFOREST_BLACK_BELT
-	setevent EVENT_CHARCOAL_KILN_BOSS
-	setevent EVENT_HERDED_FARFETCHD
-	moveobject ILEXFOREST_FARFETCHD, 8, 30
-	setval 10
-	sjump .NewPosition
+; .Position9:
+	; readvar VAR_FACING
+	; ifequalfwd DOWN, .Position9_Down
+	; ifequalfwd RIGHT, .Position9_Right
+	; applymovement ILEXFOREST_FARFETCHD, MovementData_Farfetched_Pos9_Pos10
+	; appear ILEXFOREST_BLACK_BELT
+	; setevent EVENT_CHARCOAL_KILN_BOSS
+	; setevent EVENT_HERDED_FARFETCHD
+	; moveobject ILEXFOREST_FARFETCHD, 8, 30
+	; setval 10
+	; sjump .NewPosition
 
-.Position9_Right:
-	applymovement ILEXFOREST_FARFETCHD, MovementData_Farfetched_Pos9_Pos8_Right
-	sjump .NewPosition8
+; .Position9_Right:
+	; applymovement ILEXFOREST_FARFETCHD, MovementData_Farfetched_Pos9_Pos8_Right
+	; sjump .NewPosition8
 
-.Position9_Down:
-	applymovement ILEXFOREST_FARFETCHD, MovementData_Farfetched_Pos9_Pos8_Down
-	sjump .NewPosition8
+; .Position9_Down:
+	; applymovement ILEXFOREST_FARFETCHD, MovementData_Farfetched_Pos9_Pos8_Down
+	; sjump .NewPosition8
 
 ; IlexForestFinishCelebiEventScript:
 	; setevent EVENT_TIME_TRAVEL_FINISHED
@@ -362,30 +362,30 @@ IlexForestFarfetchdScript:
 	; disappear ILEXFOREST_LYRA
 	; end
 
-IlexForestApprenticeTrigger:
-	showemote EMOTE_SHOCK, ILEXFOREST_YOUNGSTER, 15
-	turnobject PLAYER, UP
-	sjump IlexForestCharcoalApprenticeScript
+; IlexForestApprenticeTrigger:
+	; showemote EMOTE_SHOCK, ILEXFOREST_YOUNGSTER, 15
+	; turnobject PLAYER, UP
+	; sjump IlexForestCharcoalApprenticeScript
 
-IlexForestCharcoalMasterScript:
-	checkevent EVENT_GOT_HM01_CUT
-	iftrue_jumptextfaceplayer Text_CharcoalMasterTalkAfter
-	faceplayer
-	opentext
-	writetext Text_CharcoalMasterIntro
-	promptbutton
-	verbosegivetmhm HM_CUT
-	setevent EVENT_GOT_HM01_CUT
-	writetext Text_CharcoalMasterOutro
-	waitbutton
-	closetext
-	setevent EVENT_ILEX_FOREST_FARFETCHD
-	setevent EVENT_ILEX_FOREST_APPRENTICE
-	setevent EVENT_ILEX_FOREST_CHARCOAL_MASTER
-	clearevent EVENT_CHARCOAL_KILN_FARFETCH_D
-	clearevent EVENT_CHARCOAL_KILN_APPRENTICE
-	clearevent EVENT_CHARCOAL_KILN_BOSS
-	end
+; IlexForestCharcoalMasterScript:
+	; checkevent EVENT_GOT_HM01_CUT
+	; iftrue_jumptextfaceplayer Text_CharcoalMasterTalkAfter
+	; faceplayer
+	; opentext
+	; writetext Text_CharcoalMasterIntro
+	; promptbutton
+	; verbosegivetmhm HM_CUT
+	; setevent EVENT_GOT_HM01_CUT
+	; writetext Text_CharcoalMasterOutro
+	; waitbutton
+	; closetext
+	; setevent EVENT_ILEX_FOREST_FARFETCHD
+	; setevent EVENT_ILEX_FOREST_APPRENTICE
+	; setevent EVENT_ILEX_FOREST_CHARCOAL_MASTER
+	; clearevent EVENT_CHARCOAL_KILN_FARFETCH_D
+	; clearevent EVENT_CHARCOAL_KILN_APPRENTICE
+	; clearevent EVENT_CHARCOAL_KILN_BOSS
+	; end
 
 IlexForestHeadbuttGuyScript:
 	faceplayer
@@ -567,206 +567,206 @@ IlexForestShrineScript:
 	; warp ROUTE_22_PAST, 6, 7
 	; end
 
-MovementData_Farfetchd_Pos1_Pos2:
-	big_step_up
-MovementData_Farfetched_Pos8_Pos2:
-	big_step_up
-	big_step_up
-	big_step_up
-	big_step_up
-	step_end
+; MovementData_Farfetchd_Pos1_Pos2:
+	; big_step_up
+; MovementData_Farfetched_Pos8_Pos2:
+	; big_step_up
+	; big_step_up
+	; big_step_up
+	; big_step_up
+	; step_end
 
-MovementData_Farfetchd_Pos2_Pos3:
-	run_step_up
-	run_step_up
-	run_step_right
-	run_step_right
-	run_step_right
-	run_step_right
-	run_step_right
-	run_step_down
-	step_end
+; MovementData_Farfetchd_Pos2_Pos3:
+	; run_step_up
+	; run_step_up
+	; run_step_right
+	; run_step_right
+	; run_step_right
+	; run_step_right
+	; run_step_right
+	; run_step_down
+	; step_end
 
-MovementData_Farfetchd_Pos4_Pos5:
-	big_step_down
-MovementData_Farfetchd_Pos2_Pos8:
-	run_step_down
-	run_step_down
-	run_step_down
-	run_step_down
-	run_step_down
-	step_end
+; MovementData_Farfetchd_Pos4_Pos5:
+	; big_step_down
+; MovementData_Farfetchd_Pos2_Pos8:
+	; run_step_down
+	; run_step_down
+	; run_step_down
+	; run_step_down
+	; run_step_down
+	; step_end
 
-MovementData_Farfetchd_Pos3_Pos4:
-MovementData_Farfetched_Pos7_Pos5:
-	big_step_right
-MovementData_Farfetched_Pos8_Pos7:
-	big_step_right
-	big_step_right
-	big_step_right
-	big_step_right
-	big_step_right
-	step_end
+; MovementData_Farfetchd_Pos3_Pos4:
+; MovementData_Farfetched_Pos7_Pos5:
+	; big_step_right
+; MovementData_Farfetched_Pos8_Pos7:
+	; big_step_right
+	; big_step_right
+	; big_step_right
+	; big_step_right
+	; big_step_right
+	; step_end
 
-MovementData_Farfetchd_Pos3_Pos2:
-	run_step_up
-	run_step_left
-	run_step_left
-	run_step_left
-	run_step_left
-	step_end
+; MovementData_Farfetchd_Pos3_Pos2:
+	; run_step_up
+	; run_step_left
+	; run_step_left
+	; run_step_left
+	; run_step_left
+	; step_end
 
-MovementData_Farfetchd_Pos4_Pos3:
-	run_step_left
-	jump_step_left
-	run_step_left
-	run_step_left
-	step_end
+; MovementData_Farfetchd_Pos4_Pos3:
+	; run_step_left
+	; jump_step_left
+	; run_step_left
+	; run_step_left
+	; step_end
 
-MovementData_Farfetchd_Pos5_Pos6:
-	big_step_down
-	big_step_down
-	big_step_down
-	big_step_down
-	big_step_down
-MovementData_Farfetchd_Pos5_Pos7:
-	run_step_left
-	run_step_left
-	run_step_left
-	run_step_left
-	step_end
+; MovementData_Farfetchd_Pos5_Pos6:
+	; big_step_down
+	; big_step_down
+	; big_step_down
+	; big_step_down
+	; big_step_down
+; MovementData_Farfetchd_Pos5_Pos7:
+	; run_step_left
+	; run_step_left
+	; run_step_left
+	; run_step_left
+	; step_end
 
-MovementData_Farfetched_Pos5_Pos4_Up:
-	run_step_up
-	run_step_up
-	run_step_up
-	run_step_right
-	run_step_up
-	step_end
+; MovementData_Farfetched_Pos5_Pos4_Up:
+	; run_step_up
+	; run_step_up
+	; run_step_up
+	; run_step_right
+	; run_step_up
+	; step_end
 
-MovementData_Farfetched_Pos5_Pos4_Right:
-	run_step_right
-	turn_head_up
-	step_sleep_1
-	turn_head_down
-	step_sleep_1
-	turn_head_up
-	step_sleep_1
-	run_step_down
-	run_step_down
-	fix_facing
-	jump_step_up
-	step_sleep_8
-	step_sleep_8
-	remove_fixed_facing
-	run_step_up
-	run_step_up
-	run_step_up
-	run_step_up
-	run_step_up
-	step_end
+; MovementData_Farfetched_Pos5_Pos4_Right:
+	; run_step_right
+	; turn_head_up
+	; step_sleep_1
+	; turn_head_down
+	; step_sleep_1
+	; turn_head_up
+	; step_sleep_1
+	; run_step_down
+	; run_step_down
+	; fix_facing
+	; jump_step_up
+	; step_sleep_8
+	; step_sleep_8
+	; remove_fixed_facing
+	; run_step_up
+	; run_step_up
+	; run_step_up
+	; run_step_up
+	; run_step_up
+	; step_end
 
-MovementData_Farfetched_Pos6_Pos7:
-	run_step_left
-	run_step_left
-	run_step_left
-	run_step_up
-	run_step_up
-	run_step_right
-	run_step_up
-	run_step_up
-	step_end
+; MovementData_Farfetched_Pos6_Pos7:
+	; run_step_left
+	; run_step_left
+	; run_step_left
+	; run_step_up
+	; run_step_up
+	; run_step_right
+	; run_step_up
+	; run_step_up
+	; step_end
 
-MovementData_Farfetched_Pos6_Pos5:
-	run_step_right
-	run_step_right
-	run_step_right
-	run_step_right
-	run_step_up
-	run_step_up
-	run_step_up
-	run_step_up
-	step_end
+; MovementData_Farfetched_Pos6_Pos5:
+	; run_step_right
+	; run_step_right
+	; run_step_right
+	; run_step_right
+	; run_step_up
+	; run_step_up
+	; run_step_up
+	; run_step_up
+	; step_end
 
-MovementData_Farfetched_Pos7_Pos8:
-	run_step_up
-	run_step_up
-	run_step_left
-	run_step_left
-	run_step_left
-	run_step_left
-	run_step_left
-	step_end
+; MovementData_Farfetched_Pos7_Pos8:
+	; run_step_up
+	; run_step_up
+	; run_step_left
+	; run_step_left
+	; run_step_left
+	; run_step_left
+	; run_step_left
+	; step_end
 
-MovementData_Farfetched_Pos7_Pos6:
-	run_step_down
-	run_step_down
-	run_step_left
-	run_step_down
-	run_step_down
-	run_step_right
-	run_step_right
-	run_step_right
-	step_end
+; MovementData_Farfetched_Pos7_Pos6:
+	; run_step_down
+	; run_step_down
+	; run_step_left
+	; run_step_down
+	; run_step_down
+	; run_step_right
+	; run_step_right
+	; run_step_right
+	; step_end
 
-MovementData_Farfetched_Pos8_Pos9:
-	run_step_down
-	run_step_left
-	run_step_down
-	run_step_down
-	run_step_down
-	run_step_down
-	run_step_down
-	step_end
+; MovementData_Farfetched_Pos8_Pos9:
+	; run_step_down
+	; run_step_left
+	; run_step_down
+	; run_step_down
+	; run_step_down
+	; run_step_down
+	; run_step_down
+	; step_end
 
-MovementData_Farfetched_Pos9_Pos10:
-	run_step_left
-	run_step_left
-	fix_facing
-	jump_step_right
-	step_sleep_8
-	step_sleep_8
-	remove_fixed_facing
-	run_step_left
-	run_step_left
-	run_step_up
-	run_step_up
-	run_step_up
-	run_step_up
-	run_step_up
-	run_step_up
-	step_end
+; MovementData_Farfetched_Pos9_Pos10:
+	; run_step_left
+	; run_step_left
+	; fix_facing
+	; jump_step_right
+	; step_sleep_8
+	; step_sleep_8
+	; remove_fixed_facing
+	; run_step_left
+	; run_step_left
+	; run_step_up
+	; run_step_up
+	; run_step_up
+	; run_step_up
+	; run_step_up
+	; run_step_up
+	; step_end
 
-MovementData_Farfetched_Pos9_Pos8_Right:
-	run_step_right
-	run_step_right
-	run_step_right
-	run_step_right
-	run_step_up
-	run_step_up
-	run_step_up
-	run_step_up
-	run_step_up
-	step_end
+; MovementData_Farfetched_Pos9_Pos8_Right:
+	; run_step_right
+	; run_step_right
+	; run_step_right
+	; run_step_right
+	; run_step_up
+	; run_step_up
+	; run_step_up
+	; run_step_up
+	; run_step_up
+	; step_end
 
-MovementData_Farfetched_Pos9_Pos8_Down:
-	run_step_left
-	run_step_left
-	fix_facing
-	jump_step_right
-	step_sleep_8
-	step_sleep_8
-	remove_fixed_facing
-	run_step_right
-	run_step_right
-	run_step_right
-	run_step_right
-	run_step_up
-	run_step_up
-	run_step_up
-	run_step_up
-	run_step_up
-	step_end
+; MovementData_Farfetched_Pos9_Pos8_Down:
+	; run_step_left
+	; run_step_left
+	; fix_facing
+	; jump_step_right
+	; step_sleep_8
+	; step_sleep_8
+	; remove_fixed_facing
+	; run_step_right
+	; run_step_right
+	; run_step_right
+	; run_step_right
+	; run_step_up
+	; run_step_up
+	; run_step_up
+	; run_step_up
+	; run_step_up
+	; step_end
 
 ; IlexForestKurtStepsUpMovement:
 	; step_up
@@ -855,81 +855,81 @@ MovementData_Farfetched_Pos9_Pos8_Down:
 	; step_end
 
 
-IlexForestApprenticeAfterText:
-	text "Wow! Thanks a"
-	line "whole bunch!"
+; IlexForestApprenticeAfterText:
+	; text "Wow! Thanks a"
+	; line "whole bunch!"
 
-	para "My boss's #mon"
-	line "won't obey me be-"
-	cont "cause I don't have"
-	cont "a Badge."
-	done
+	; para "My boss's #mon"
+	; line "won't obey me be-"
+	; cont "cause I don't have"
+	; cont "a Badge."
+	; done
 
-Text_ItsTheMissingPokemon:
-	text "It's the missing"
-	line "#mon!"
-	done
+; Text_ItsTheMissingPokemon:
+	; text "It's the missing"
+	; line "#mon!"
+	; done
 
-Text_Kwaaaa:
-	text "Farfetch'd: Kwaa!"
-	done
+; Text_Kwaaaa:
+	; text "Farfetch'd: Kwaa!"
+	; done
 
-Text_CharcoalMasterIntro:
-	text "Ah! My Farfetch'd!"
+; Text_CharcoalMasterIntro:
+	; text "Ah! My Farfetch'd!"
 
-	para "You found it for"
-	line "us, kid?"
+	; para "You found it for"
+	; line "us, kid?"
 
-	para "Without it, we"
-	line "wouldn't be able"
+	; para "Without it, we"
+	; line "wouldn't be able"
 
-	para "to Cut trees for"
-	line "charcoal."
+	; para "to Cut trees for"
+	; line "charcoal."
 
-	para "Thanks, kid!"
+	; para "Thanks, kid!"
 
-	para "Now, how can I"
-	line "thank you…"
+	; para "Now, how can I"
+	; line "thank you…"
 
-	para "I know! Here, take"
-	line "this."
-	done
+	; para "I know! Here, take"
+	; line "this."
+	; done
 
-Text_CharcoalMasterOutro:
-	text "That's the Cut HM."
-	line "Any #mon you"
+; Text_CharcoalMasterOutro:
+	; text "That's the Cut HM."
+	; line "Any #mon you"
 
-	para "have that's compat-"
-	line "ible with it can"
+	; para "have that's compat-"
+	; line "ible with it can"
 
-	para "use Cut to clear"
-	line "small trees."
+	; para "use Cut to clear"
+	; line "small trees."
 
-	para "You don't have to"
-	line "teach it to them"
+	; para "You don't have to"
+	; line "teach it to them"
 
-	para "unless you want"
-	line "them to use Cut"
-	cont "in a battle."
+	; para "unless you want"
+	; line "them to use Cut"
+	; cont "in a battle."
 
-	para "Of course, you"
-	line "have to have the"
+	; para "Of course, you"
+	; line "have to have the"
 
-	para "Gym Badge from"
-	line "Azalea to use it"
-	cont "outside of battle."
-	done
+	; para "Gym Badge from"
+	; line "Azalea to use it"
+	; cont "outside of battle."
+	; done
 
-Text_CharcoalMasterTalkAfter:
-	text "Do you want to"
-	line "apprentice as a"
+; Text_CharcoalMasterTalkAfter:
+	; text "Do you want to"
+	; line "apprentice as a"
 
-	para "charcoal maker"
-	line "with me?"
+	; para "charcoal maker"
+	; line "with me?"
 
-	para "You'll be first-"
-	line "rate in ten years!"
-	done
+	; para "You'll be first-"
+	; line "rate in ten years!"
+	; done
 
 Text_HeadbuttIntro:
 	text "What am I doing?"
@@ -998,37 +998,37 @@ Text_IlexForestMossRock:
 	line "ly cool."
 	done
 
-IlexForestSignpost:
-	text "Ilex Forest is"
-	line "so overgrown with"
+; IlexForestSignpost:
+	; text "Ilex Forest is"
+	; line "so overgrown with"
 
-	para "trees that you"
-	line "can't see the sky."
+	; para "trees that you"
+	; line "can't see the sky."
 
-	para "Please watch out"
-	line "for items that may"
-	cont "have been dropped."
-	done
+	; para "Please watch out"
+	; line "for items that may"
+	; cont "have been dropped."
+	; done
 
-IlexForestTrainerTips:
-	text "Trainer Tips"
+; IlexForestTrainerTips:
+	; text "Trainer Tips"
 
-	para "As long as you"
-	line "have an HM in"
-	cont "your Bag,"
+	; para "As long as you"
+	; line "have an HM in"
+	; cont "your Bag,"
 
-	para "and a #mon in"
-	line "your party that's"
+	; para "and a #mon in"
+	; line "your party that's"
 
-	para "compatible with"
-	line "it, you can use"
+	; para "compatible with"
+	; line "it, you can use"
 
-	para "the move outside"
-	line "of battle."
+	; para "the move outside"
+	; line "of battle."
 
-	para "You don't even"
-	line "have to teach it!"
-	done
+	; para "You don't even"
+	; line "have to teach it!"
+	; done
 
 Text_IlexForestShrine:
 	text "Ilex Forest"

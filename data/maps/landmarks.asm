@@ -7,47 +7,98 @@ ENDM
 Landmarks:
 	table_width 4
 	landmark  -8, -16, SpecialMapName
-	; Johto landmarks
-	landmark  92,  44, NewBarkTownName
-	landmark  92,  52, Route1Name
-	landmark  92,  60, CherrygroveCityName
-	landmark 100,  60, Route2Name
-	landmark 100,  56, IcePathName
-	landmark 100,  68, VioletCityName
-	landmark  84,  64, Route3Name
-	landmark 100,  76, Route4Name
-	landmark 108,  84, AzaleaTownName
-	landmark 108,  96, Route5Name
-	landmark 100, 100, ViridianForestName
-	landmark  92, 100, GoldenrodCityName
-	landmark  84,  92, Route6Name
-	landmark  84,  76, EcruteakCityName
-	landmark  72,  72, Route7Name
-	landmark  60,  76, OlivineCityName
-	landmark  68,  60, CianwoodCityName
-	landmark  60,  56, Route8Name
-	landmark  60,  44, Route9Name
-	landmark  52,  44, MahoganyTownName
-	landmark  36,  44, Route10Name
-	landmark  44,  52, RockTunnelName
-	landmark  44,  60, Route11Name
-	landmark  44,  68, BlackthornCityName
-	landmark  28,  52, PalletTownName
-	landmark  20,  52, Route12Name
-	landmark 100,  84, Route18Name
-	
+	landmark 140, 100, NewBarkTownName
+	landmark 120, 100, Route29Name
+	landmark 100, 100, CherrygroveCityName
+	landmark  92, 100, CherrygroveBayName
+	landmark 100,  80, Route30Name
+	landmark  96,  60, Route31Name
+	landmark  84,  60, VioletCityName
+	landmark  86,  58, SproutTowerName
+	landmark  84,  52, VioletOutskirtsName
+	landmark  76,  76, RuinsOfAlphName
+	landmark  84,  92, Route32Name
+	landmark  92, 112, Route32CoastName
+	landmark  84, 124, UnionCaveName
+	landmark  76, 124, Route33Name
+	landmark  68, 124, AzaleaTownName
+	landmark  76, 116, SlowpokeWellName
+	landmark  52, 124, IlexForestName
+	landmark  52, 108, Route34Name
+	landmark  36, 120, Route34CoastName
+	landmark  44, 132, StormyBeachName
+	landmark  52, 132, MurkySwampName
+	landmark  52,  92, GoldenrodCityName
+	landmark  50,  92, RadioTowerName
+	landmark  44,  92, GoldenrodHarborName
+	landmark  68,  92, MagnetTunnelName
+	landmark  52,  76, Route35Name
+	landmark  44,  76, Route35CoastName
+	landmark  52,  60, NationalParkName
+	landmark  64,  60, Route36Name
+	landmark  68,  52, Route37Name
+	landmark  68,  44, EcruteakCityName
+	landmark  69,  42, BellchimeTrailName
+	landmark  70,  42, TinTowerName
+	landmark  66,  42, BurnedTowerName
+	landmark  52,  44, Route38Name
+	landmark  36,  48, Route39Name
+	landmark  36,  36, RuggedRoadName
+	landmark  36,  28, SnowtopMountainName
+	landmark  36,  60, OlivineCityName
+	landmark  38,  62, LighthouseName
+	landmark  28,  64, Route40Name
+	landmark  28,  52, BattleTowerName
+	landmark  28,  92, WhirlIslandsName
+	landmark  28, 100, Route41Name
+	landmark  20, 100, CianwoodCityName
+	landmark  18,  98, CliffEdgeGateName
+	landmark  12, 100, Route47Name
+	landmark  12,  96, CliffCaveName
+	landmark  12,  92, Route48Name
+	landmark  12,  84, YellowForestName
+	landmark  12, 108, QuietCaveName
+	landmark  92,  44, Route42Name
+	landmark  84,  44, MtMortarName
+	landmark 108,  44, MahoganyTownName
+	landmark 108,  36, Route43Name
+	landmark 108,  28, LakeOfRageName
+	landmark 120,  44, Route44Name
+	landmark 128,  40, IcePathName
+	landmark 132,  44, BlackthornCityName
+	landmark 132,  36, DragonsDenName
+	landmark 132,  64, Route45Name
+	landmark 116,  68, DarkCaveName
+	landmark 124,  88, Route46Name
+	landmark 144,  60, SilverCaveName
+	landmark 102, 124, FastShipName
+	landmark 120,  28, SinjohRuinsName
+	landmark 120,  28, MystriStageName
 	assert_table_length KANTO_LANDMARK
+	landmark  52, 100, PalletTownName
+	landmark  52,  88, Route1Name
 	landmark  52,  76, ViridianCityName
+	landmark  52,  68, Route2Name
+	landmark  52,  60, ViridianForestName
 	landmark  52,  44, PewterCityName
+	landmark  64,  44, Route3Name
 	landmark  76,  44, MtMoonName
+	landmark  92,  44, Route4Name
 	landmark 108,  44, CeruleanCityName
 	landmark 100,  36, CeruleanCaveName
 	landmark 108,  36, Route24Name
 	landmark 124,  28, Route25Name
 	landmark 140,  28, CeruleanCapeName
+	landmark 108,  52, Route5Name
 	landmark 114,  66, UndergroundPathName
+	landmark 108,  68, Route6Name
 	landmark 108,  76, VermilionCityName
 	landmark 116,  68, DiglettsCaveName
+	landmark  96,  60, Route7Name
+	landmark 124,  60, Route8Name
+	landmark 124,  44, Route9Name
+	landmark 140,  52, Route10Name
+	landmark 140,  44, RockTunnelName
 	landmark 148,  52, PowerPlantName
 	landmark 148,  44, DimCaveName
 	landmark 140,  60, LavenderTownName
@@ -56,12 +107,15 @@ Landmarks:
 	landmark  84,  60, CeladonCityName
 	landmark  82,  62, CeladonUniversityName
 	landmark 108,  60, SaffronCityName
+	landmark 124,  76, Route11Name
+	landmark 140,  76, Route12Name
 	landmark 132,  92, Route13Name
 	landmark 124, 100, Route14Name
 	landmark 108, 108, Route15Name
 	landmark 136, 104, LuckyIslandName
 	landmark  68,  60, Route16Name
 	landmark  76,  88, Route17Name
+	landmark  80, 108, Route18Name
 	landmark  92, 108, FuchsiaCityName
 	landmark  92, 100, SafariZoneName
 	landmark  64, 108, UragaChannelName
@@ -98,62 +152,6 @@ Landmarks:
 	landmark  76, 116, ValenciaIslandName
 	landmark 132, 100, NavelRockName
 	landmark  24, 120, FarawayIslandName
-	landmark 120, 100, Route29Name
-	landmark  92, 100, CherrygroveBayName
-	landmark 100,  80, Route30Name
-	landmark  96,  60, Route31Name
-	landmark  86,  58, SproutTowerName
-	landmark  84,  52, VioletOutskirtsName
-	landmark  76,  76, RuinsOfAlphName
-	landmark  84,  92, Route32Name
-	landmark  92, 112, Route32CoastName
-	landmark  84, 124, UnionCaveName
-	landmark  76, 124, Route33Name
-	landmark  76, 116, SlowpokeWellName
-	landmark  52, 124, IlexForestName
-	landmark  52, 108, Route34Name
-	landmark  36, 120, Route34CoastName
-	landmark  44, 132, StormyBeachName
-	landmark  52, 132, MurkySwampName
-	landmark  50,  92, RadioTowerName
-	landmark  44,  92, GoldenrodHarborName
-	landmark  68,  92, MagnetTunnelName
-	landmark  52,  76, Route35Name
-	landmark  44,  76, Route35CoastName
-	landmark  52,  60, NationalParkName
-	landmark  64,  60, Route36Name
-	landmark  68,  52, Route37Name
-	landmark  69,  42, BellchimeTrailName
-	landmark  70,  42, TinTowerName
-	landmark  66,  42, BurnedTowerName
-	landmark  52,  44, Route38Name
-	landmark  36,  48, Route39Name
-	landmark  36,  36, RuggedRoadName
-	landmark  36,  28, SnowtopMountainName
-	landmark  38,  62, LighthouseName
-	landmark  28,  64, Route40Name
-	landmark  28,  52, BattleTowerName
-	landmark  28,  92, WhirlIslandsName
-	landmark  28, 100, Route41Name
-	landmark  18,  98, CliffEdgeGateName
-	landmark  12, 100, Route47Name
-	landmark  12,  96, CliffCaveName
-	landmark  12,  92, Route48Name
-	landmark  12,  84, YellowForestName
-	landmark  12, 108, QuietCaveName
-	landmark  92,  44, Route42Name
-	landmark  84,  44, MtMortarName
-	landmark 108,  36, Route43Name
-	landmark 108,  28, LakeOfRageName
-	landmark 120,  44, Route44Name
-	landmark 132,  36, DragonsDenName
-	landmark 132,  64, Route45Name
-	landmark 116,  68, DarkCaveName
-	landmark 124,  88, Route46Name
-	landmark 144,  60, SilverCaveName
-	landmark 102, 124, FastShipName
-	landmark 120,  28, SinjohRuinsName
-	landmark 120,  28, MystriStageName
 	assert_table_length NUM_LANDMARKS
 
 NewBarkTownName:       rawchar "New Bark¯Town@"

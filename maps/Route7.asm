@@ -23,6 +23,7 @@ Route7_MapScriptHeader:
 	object_event 18,  7, SPRITE_AROMA_LADY, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, 0, OBJECTTYPE_GENERICTRAINER, 2, GenericTrainerAromaLadyPeony, -1
 	object_event 23, 12, SPRITE_SIGHTSEER_M, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, 0, OBJECTTYPE_GENERICTRAINER, 3, GenericTrainerSightseermHari, -1
 	itemball_event 24,  3, MENTAL_HERB, 1, EVENT_ROUTE_7_MENTAL_HERB
+	cuttree_event 28, 14, EVENT_ILEX_FOREST_CUT_TREE
 
 	object_const_def
 	; const ROUTE7_BIG_SNORLAX
