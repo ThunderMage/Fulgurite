@@ -2486,10 +2486,10 @@ endc
 
 	evos_attacks Krabby
 	evo_data EVOLVE_LEVEL, 28, KINGLER
-	learnset 1, AQUA_JET ; Bubble → new move
+	learnset 1, WATER_GUN ; Bubble → new move
 	learnset 5, SCRATCH ; Vice Grip → new move
 	learnset 9, LEER
-	learnset 11, DEFENSE_CURL ; Harden → similar move
+	learnset 11, AQUA_JET ; Harden → similar move
 	learnset 15, BUBBLE_BEAM
 	learnset 19, DIG ; Mud Shot → egg move
 	learnset 21, METAL_CLAW
@@ -2502,10 +2502,10 @@ endc
 	learnset 45, REVERSAL ; Flail → similar move
 
 	evos_attacks Kingler
-	learnset 1, AQUA_JET ; Bubble → new move
+	learnset 1, WATER_GUN ; Bubble → new move
 	learnset 5, SCRATCH ; Vice Grip → new move
 	learnset 9, LEER
-	learnset 11, DEFENSE_CURL ; Harden → similar move
+	learnset 11, AQUA_JET ; Harden → similar move
 	learnset 15, BUBBLE_BEAM
 	learnset 19, DIG ; Mud Shot → egg move
 	learnset 21, METAL_CLAW
@@ -3059,11 +3059,11 @@ endc
 	learnset 4, WATER_GUN
 	learnset 7, RAPID_SPIN
 	learnset 10, RECOVER
-	learnset 13, HYPNOSIS ; Psywave → new move
+	learnset 13, CONFUSION ; Psywave → new move
 	learnset 16, SWIFT
 	learnset 18, BUBBLE_BEAM
 	learnset 22, AGILITY ; Camouflage → new move
-	learnset 24, GYRO_BALL
+	learnset 24, PSYBEAM
 	learnset 28, PAIN_SPLIT ; Brine → HGSS tutor move
 	learnset 31, MINIMIZE
 	learnset 35, REFLECT ; Reflect Type → new move
@@ -3074,17 +3074,18 @@ endc
 	learnset 49, HYDRO_PUMP ; Cosmic Power → Hydro Pump
 
 	evos_attacks Starmie
+	learnset 1, HYPNOSIS
 	learnset 1, HYDRO_PUMP
 	learnset 1, TACKLE
 	learnset 1, DEFENSE_CURL ; Harden → similar move
 	learnset 4, WATER_GUN
 	learnset 7, RAPID_SPIN
 	learnset 10, RECOVER
-	learnset 13, HYPNOSIS ; Psywave → new move
+	learnset 13, CONFUSION ; Psywave → new move
 	learnset 16, SWIFT
 	learnset 18, BUBBLE_BEAM
 	learnset 22, AGILITY ; Camouflage → new move
-	learnset 24, GYRO_BALL
+	learnset 24, PSYBEAM
 	learnset 28, PAIN_SPLIT ; Brine → HGSS tutor move
 	learnset 31, MINIMIZE
 	learnset 35, REFLECT ; Reflect Type → new move
@@ -3339,7 +3340,7 @@ endc
 	evo_data EVOLVE_ITEM, SHINY_STONE, SYLVEON
 	learnset 1, GROWL
 	learnset 1, TACKLE
-	learnset 1, LEER ; Tail Whip → similar move
+	learnset 1, DISARM_VOICE ; Tail Whip → similar move
 	learnset 5, MUD_SLAP ; Sand Attack → similar move
 	learnset 9, DOUBLE_KICK ; Baby-Doll Eyes → LGPE move
 	learnset 10, SWIFT
@@ -3357,7 +3358,7 @@ endc
 	evos_attacks Vaporeon
 	learnset 1, GROWL
 	learnset 1, TACKLE
-	learnset 1, LEER ; Tail Whip → similar move
+	learnset 1, DISARM_VOICE ; Tail Whip → similar move
 	learnset 1, WATER_GUN ; evolution move
 	learnset 5, MUD_SLAP ; Sand Attack → similar move
 	learnset 9, DOUBLE_KICK ; Baby-Doll Eyes → LGPE move
@@ -3374,7 +3375,7 @@ endc
 	evos_attacks Jolteon
 	learnset 1, GROWL
 	learnset 1, TACKLE
-	learnset 1, LEER ; Tail Whip → similar move
+	learnset 1, DISARM_VOICE ; Tail Whip → similar move
 	learnset 1, THUNDERSHOCK ; evolution move
 	learnset 1, AGILITY
 	learnset 5, MUD_SLAP ; Sand Attack → similar move
@@ -3392,7 +3393,7 @@ endc
 	evos_attacks Flareon
 	learnset 1, GROWL
 	learnset 1, TACKLE
-	learnset 1, LEER ; Tail Whip → similar move
+	learnset 1, DISARM_VOICE ; Tail Whip → similar move
 	learnset 1, EMBER ; evolution move
 	learnset 1, DRAGON_RAGE
 	learnset 5, MUD_SLAP ; Sand Attack → similar move
@@ -4613,7 +4614,7 @@ endc
 	evos_attacks Espeon
 	learnset 1, GROWL
 	learnset 1, TACKLE
-	learnset 1, LEER ; Tail Whip → similar move
+	learnset 1, DISARM_VOICE ; Tail Whip → similar move
 	learnset 1, CONFUSION ; evolution move
 	learnset 5, MUD_SLAP ; Sand Attack → similar move
 	learnset 9, DOUBLE_KICK ; Baby-Doll Eyes → LGPE move
@@ -4630,7 +4631,7 @@ endc
 	evos_attacks Umbreon
 	learnset 1, GROWL
 	learnset 1, TACKLE
-	learnset 1, LEER ; Tail Whip → similar move
+	learnset 1, DISARM_VOICE ; Tail Whip → similar move
 	learnset 1, PURSUIT ; evolution move
 	learnset 5, MUD_SLAP ; Sand Attack → similar move
 	learnset 9, DOUBLE_KICK ; Baby-Doll Eyes → LGPE move
@@ -6157,7 +6158,7 @@ endc
 	evos_attacks Leafeon
 	learnset 1, GROWL
 	learnset 1, TACKLE
-	learnset 1, LEER ; Tail Whip → similar move
+	learnset 1, DISARM_VOICE ; Tail Whip → similar move
 	learnset 1, RAZOR_LEAF ; evolution move
 	learnset 5, MUD_SLAP ; Sand Attack → similar move
 	learnset 9, DOUBLE_KICK ; Baby-Doll Eyes → LGPE move
@@ -6174,7 +6175,7 @@ endc
 	evos_attacks Glaceon
 	learnset 1, GROWL
 	learnset 1, TACKLE
-	learnset 1, LEER ; Tail Whip → similar move
+	learnset 1, DISARM_VOICE ; Tail Whip → similar move
 	learnset 1, ICY_WIND ; evolution move
 	learnset 5, MUD_SLAP ; Sand Attack → similar move
 	learnset 9, DOUBLE_KICK ; Baby-Doll Eyes → LGPE move
@@ -6228,8 +6229,8 @@ endc
 	evos_attacks Sylveon
 	learnset 1, GROWL
 	learnset 1, TACKLE
-	learnset 1, LEER ; Tail Whip → similar move
-	learnset 1, DISARM_VOICE ; evolution move
+	learnset 1, DISARM_VOICE ; Tail Whip → similar move
+	learnset 1, CHARM ; evolution move
 	learnset 5, MUD_SLAP ; Sand Attack → similar move
 	learnset 9, DOUBLE_KICK ; Baby-Doll Eyes → LGPE move
 	learnset 13, QUICK_ATTACK

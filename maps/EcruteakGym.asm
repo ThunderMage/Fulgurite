@@ -109,8 +109,8 @@ EcruteakGymMortyScript:
 	setevent EVENT_BEAT_MEDIUM_GRACE
 	writetext MortyText_FogBadgeSpeech
 	promptbutton
-	verbosegivetmhm TM_SHADOW_BALL
-	setevent EVENT_GOT_TM30_SHADOW_BALL
+	verbosegivetmhm TM_VOLT_SWITCH
+	setevent EVENT_ROUTE_10_TM_VOLT_SWITCH
 	jumpthisopenedtext
 
 	text "It's Shadow Ball."

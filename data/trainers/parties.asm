@@ -109,9 +109,9 @@ FalknerGroup:
 	tr_mon 11, EEVEE, MALE
 		tr_extra RUN_AWAY
 		tr_moves TACKLE, LEER, QUICK_ATTACK, SWIFT
-	tr_mon 12, RATICATE, MALE | ALOLAN_FORM
-		tr_extra THICK_FAT
-		tr_moves TACKLE, LEER, SWIFT, PURSUIT
+	tr_mon 12, PORYGON
+		tr_extra TRACE
+		tr_moves TACKLE, CONVERSION, SWIFT, CONFUSION
 	end_trainer
 
 	def_trainer 2, "Falkner"
@@ -190,18 +190,10 @@ WhitneyGroup:
 
 	def_trainer_class WHITNEY
 	def_trainer 1, "Whitney"
-	tr_mon 18, CROCONAW, FEMALE
-		;tr_extra CUTE_CHARM
-		;tr_moves METRONOME, DISARM_VOICE, DOUBLE_SLAP, ATTRACT
-	tr_mon 19, CHINCHOU, FEMALE
-		;tr_extra PICKUP
-		;tr_moves SCRATCH, ATTRACT, LICK, FEINT_ATTACK
-	tr_mon 18, SEADRA, FEMALE
-		;tr_extra THICK_FAT
-		;tr_moves ATTRACT, METRONOME, DEFENSE_CURL, ROLLOUT
-	tr_mon 20, TENTACRUEL @ LUM_BERRY, FEMALE
-		;tr_extra SCRAPPY
-		;tr_moves DEFENSE_CURL, STOMP, FRESH_SNACK, ROLLOUT
+	tr_mon 17, CHINCHOU, FEMALE
+	tr_mon 17, CROCONAW, FEMALE
+	tr_mon 17, SEADRA, FEMALE
+	tr_mon 18, VAPOREON @ LUM_BERRY, FEMALE
 	end_trainer
 
 	def_trainer 2, "Whitney"
@@ -2212,11 +2204,15 @@ YoungsterGroup:
 	end_trainer
 
 	def_trainer WARREN, "Warren"
-	tr_mon  4, HOPPIP
+	tr_mon  3, HOPPIP
+	tr_mon  3, VULPIX
+	tr_mon  3, SHELLDER
 	end_trainer
 
 	def_trainer JIMMY, "Jimmy"
-	tr_mon  4, KRABBY
+	tr_mon  3, KRABBY
+	tr_mon  3, CHARCADET
+	tr_mon  3, SENTRET
 	end_trainer
 
 	def_trainer OWEN, "Owen"
@@ -2236,7 +2232,9 @@ YoungsterGroup:
 	end_trainer
 
 	def_trainer REGIS, "Regis"
-	tr_mon  4, MURKROW
+	tr_mon  3, MURKROW
+	tr_mon  3, BELLSPROUT
+	tr_mon  3, PICHU
 	end_trainer
 
 	def_trainer ALFIE, "Alfie"
@@ -2245,8 +2243,9 @@ YoungsterGroup:
 	end_trainer
 
 	def_trainer OLIVER, "Oliver"
-	tr_mon  7, DUNSPARCE
+	tr_mon  7, MAREEP
 	tr_mon  7, POLIWAG
+	tr_mon  7, ODDISH
 	end_trainer
 
 	def_trainer CHAZ, "Chaz"
@@ -3005,12 +3004,15 @@ BirdKeeperGroup:
 	end_trainer
 
 	def_trainer ROD, "Rod"
-	tr_mon 7, SENTRET
-	tr_mon 8, HOOTHOOT
+	tr_mon 8, SENTRET
+	tr_mon 8, MUNCHLAX
+	tr_mon 8, EEVEE
 	end_trainer
 
 	def_trainer ABE, "Abe"
-	tr_mon 9, MEOWTH
+	tr_mon 8, MEOWTH, MALE
+	tr_mon 8, JIGGLYPUFF, MALE
+	tr_mon 8, RATTATA, MALE | ALOLAN_FORM
 	end_trainer
 
 	def_trainer THEO, "Theo"
@@ -3312,14 +3314,15 @@ HikerGroup:
 	end_trainer
 
 	def_trainer BRUCE, "Bruce"
-	tr_mon  9, ONIX, MALE
-	tr_mon  9, SWINUB, MALE
-	tr_mon  9, WOOPER, MALE | PALDEAN_FORM
+	tr_mon  9, ONIX
+	tr_mon  9, SWINUB
+	tr_mon  9, NACLI
 	end_trainer
 
 	def_trainer DWIGHT, "Dwight"
-	tr_mon 10, ZUBAT
-	tr_mon 10, EKANS
+	tr_mon  9, ZUBAT
+	tr_mon  9, EKANS
+	tr_mon  9, GRIMER
 	end_trainer
 
 	def_trainer LESTER, "Lester"
@@ -3796,12 +3799,13 @@ PokemaniacGroup:
 	end_trainer
 
 	def_trainer ISSAC, "Issac"
-	tr_mon 15, MAKUHITA
+	tr_mon  6, MAKUHITA
+	tr_mon  6, SNOM
 	end_trainer
 
 	def_trainer DONALD, "Donald"
-	tr_mon 13, SLOWPOKE
-	tr_mon 13, NIDORAN_M
+	tr_mon  6, JOLTIK
+	tr_mon  6, STARYU
 	end_trainer
 
 	def_trainer ZACH, "Zach"
@@ -3830,8 +3834,8 @@ CosplayerGroup:
 
 	def_trainer_class COSPLAYER
 	def_trainer CLARA, "Clara"
-	tr_mon 14, VULPIX
-	tr_mon 14, VULPIX
+	tr_mon  6, VULPIX, FEMALE
+	tr_mon  6, VULPIX, FEMALE | ALOLAN_FORM
 	end_trainer
 
 	def_trainer CHLOE, "Chloe"
@@ -3866,8 +3870,8 @@ SuperNerdGroup:
 	end_trainer
 
 	def_trainer ERIC, "Eric"
-	tr_mon 13, GRIMER
-	tr_mon 14, PORYGON
+	tr_mon  6, GRIMER
+	tr_mon  6, PORYGON
 	end_trainer
 
 	def_trainer SAM, "Sam"
@@ -3892,10 +3896,8 @@ SuperNerdGroup:
 	end_trainer
 
 	def_trainer TERU, "Teru"
-	tr_mon 9, MAGNEMITE
-	tr_mon 13, VOLTORB
-	tr_mon 9, MAGNEMITE
-	tr_mon 11, MAGNEMITE
+	tr_mon  6, MAGNEMITE
+	tr_mon  6, VOLTORB
 	end_trainer
 
 	def_trainer HUGH, "Hugh"
@@ -4239,6 +4241,7 @@ BugManiacGroup:
 	def_trainer ROB, "Rob"
 	tr_mon 6, WEEDLE
 	tr_mon 6, YANMA
+	tr_mon 6, PINECO
 	end_trainer
 
 	def_trainer ED, "Ed"
@@ -4250,6 +4253,7 @@ BugManiacGroup:
 	def_trainer DOUG, "Doug"
 	tr_mon 4, SPINARAK
 	tr_mon 4, WEEDLE
+	tr_mon 4, VENONAT
 	end_trainer
 
 	def_trainer DANE, "Dane"
@@ -4346,7 +4350,8 @@ FirebreatherGroup:
 
 	def_trainer_class FIREBREATHER
 	def_trainer OTIS, "Otis"
-	tr_mon  4, CYNDAQUIL
+	tr_mon  3, CYNDAQUIL
+	tr_mon  3, CHARMANDER
 	end_trainer
 
 	def_trainer DICK, "Dick"
@@ -4360,8 +4365,9 @@ FirebreatherGroup:
 	end_trainer
 
 	def_trainer BURT, "Burt"
-	tr_mon 10, GROWLITHE, MALE | HISUIAN_FORM
-	tr_mon 10, MAGBY
+	tr_mon  8, GROWLITHE
+	tr_mon  8, MAGBY
+	tr_mon  8, CHARCADET
 	end_trainer
 
 	def_trainer BILL, "Bill"
@@ -4558,7 +4564,8 @@ SchoolboyGroup:
 	end_trainer
 
 	def_trainer DANNY, "Danny"
-	tr_mon 3, SENTRET
+	tr_mon 3, SENTRET, MALE
+	tr_mon 3, RATTATA, MALE | ALOLAN_FORM
 	end_trainer
 
 	def_trainer TOMMY, "Tommy"
@@ -4593,7 +4600,8 @@ SchoolboyGroup:
 	end_trainer
 
 	def_trainer SHERMAN, "Sherman"
-	tr_mon 3, MEOWTH
+	tr_mon 3, MEOWTH, MALE 
+	tr_mon 3, MEOWTH, MALE | ALOLAN_FORM
 	end_trainer
 
 	def_trainer SCHOOLBOY_CONNOR, "Connor"
@@ -5332,10 +5340,10 @@ SailorGroup:
 	end_trainer
 
 	def_trainer PARKER, "Parker"
-	tr_mon 16, KRABBY
-	tr_mon 16, MARILL
-	tr_mon 16, KABUTO
-	tr_mon 16, POLIWHIRL
+	tr_mon 15, KRABBY
+	tr_mon 15, SLOWPOKE
+	tr_mon 15, KABUTO
+	tr_mon 15, POLIWHIRL
 	end_trainer
 
 	def_trainer EDDIE, "Eddie"
@@ -5591,21 +5599,24 @@ SwimmerFGroup:
 	end_trainer
 
 	def_trainer DIANA, "Diana"
-	tr_mon 16, WOOPER
-	tr_mon 16, WARTORTLE
-	tr_mon 16, OCTILLERY
+	tr_mon 15, WOOPER
+	tr_mon 15, SQUIRTLE
+	tr_mon 15, REMORAID
+	tr_mon 15, MARILL
 	end_trainer
 
 	def_trainer BRIANA, "Briana"
-	tr_mon 16, STARYU
-	tr_mon 16, TOTODILE
-	tr_mon 16, TENTACRUEL
+	tr_mon 15, DEWPIDER
+	tr_mon 15, STARYU
+	tr_mon 15, TOTODILE
+	tr_mon 15, TENTACOOL
 	end_trainer
 
 	def_trainer VIOLA, "Viola"
-	tr_mon 16, REMORAID
-	tr_mon 16, SHELLDER
-	tr_mon 16, OMANYTE
+	tr_mon 15, CHINCHOU
+	tr_mon 15, SHELLDER
+	tr_mon 15, OMANYTE
+	tr_mon 15, QWILFISH
 	end_trainer
 
 	def_trainer KATIE, "Lisa" ; MISMATCH
@@ -5862,11 +5873,13 @@ BoarderGroup:
 	end_trainer
 
 	def_trainer STEFAN, "Stefan"
-	tr_mon 5, MACHOP
+	tr_mon 5, MACHOP, MALE
+	tr_mon 5, SANDSHREW, MALE | ALOLAN_FORM
 	end_trainer
 
 	def_trainer MAX, "Max"
 	tr_mon 5, SWINUB
+	tr_mon 5, ZUBAT
 	end_trainer
 
 
@@ -5888,10 +5901,12 @@ SkierGroup:
 
 	def_trainer MARIA, "Maria"
 	tr_mon 5, SMOOCHUM
+	tr_mon 5, VANILLISH
 	end_trainer
 
 	def_trainer BECKY, "Becky"
 	tr_mon 5, SLOWPOKE
+	tr_mon 5, SHELLDER
 	end_trainer
 
 
@@ -5959,13 +5974,15 @@ BlackbeltGroup:
 	end_trainer
 
 	def_trainer MANFORD, "Manford"
-	tr_mon 11, MACHOP
+	tr_mon  9, MACHOP, MALE
+	tr_mon  9, MAKUHITA, MALE
+	tr_mon  9, FARFETCH_D, MALE | GALARIAN_FORM
 	end_trainer
 
 	def_trainer ANDER, "Ander"
 	tr_mon  9, TYROGUE, MALE
 	tr_mon  9, GEODUDE, MALE | ALOLAN_FORM
-	tr_mon  9, MACHOP, MALE
+	tr_mon  9, MANKEY, MALE
 	end_trainer
 
 	def_trainer TAKEO, "Takeo"
@@ -6905,6 +6922,7 @@ endc
 
 	def_trainer QUINN, "Quinn"
 	tr_mon 3, NATU
+	tr_mon 3, HOPPIP
 	end_trainer
 
 	def_trainer EMMA, "Emma"
@@ -7005,13 +7023,17 @@ AceDuoGroup:
 	end_trainer
 
 	def_trainer ZACANDJEN1, "Zac & Jen"
-	tr_mon  4, NIDORAN_M
-	tr_mon  4, NIDORAN_F
+	tr_mon  3, NIDORAN_M
+	tr_mon  3, NIDORAN_F
+	tr_mon  3, TYROGUE
+	tr_mon  3, SOLOSIS
 	end_trainer
 
 	def_trainer ZACANDJEN2, "Zac & Jen"
-	tr_mon  4, NIDORAN_M
-	tr_mon  4, NIDORAN_F
+	tr_mon  3, NIDORAN_M
+	tr_mon  3, NIDORAN_F
+	tr_mon  3, SOLOSIS
+	tr_mon  3, TYROGUE
 	end_trainer
 
 	def_trainer JAKEANDBRI1, "Jake & Bri"
@@ -8795,22 +8817,14 @@ PiersGroup:
 
 	def_trainer_class PIERS
 	def_trainer 1, "Piers"
-	tr_mon 16, MURKROW, MALE
+	tr_mon  7, MURKROW, MALE
 		tr_extra SUPER_LUCK
-		tr_evs 96 Spe
-		tr_moves WING_ATTACK, PURSUIT, HAZE, ASTONISH
-	tr_mon 17, QWILFISH, MALE | HISUIAN_FORM
+	tr_mon  7, QWILFISH, MALE | HISUIAN_FORM
 		tr_extra POISON_POINT
-		tr_evs 96 Spe
-		tr_moves DEFENSE_CURL, ROLLOUT, POISON_STING, AQUA_JET
-	tr_mon 17, MUK, MALE | ALOLAN_FORM
+	tr_mon  7, GRIMER, MALE | ALOLAN_FORM
 		tr_extra POISON_TOUCH
-		tr_evs 96 HP
-		tr_moves VENOSHOCK, BITE, ACID, DEFENSE_CURL
-	tr_mon 19, FURRET @ ORAN_BERRY, MALE
-		tr_extra FRISK
-		tr_evs 96 Atk
-		tr_moves HYPER_FANG, SUCKER_PUNCH, PURSUIT, FOCUS_ENERGY
+	tr_mon  7, SNEASEL @ ORAN_BERRY, MALE
+		tr_extra KEEN_EYE
 	end_trainer
 
 	def_trainer 2, "Piers"

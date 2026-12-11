@@ -62,8 +62,8 @@ GoldenrodGymWhitneyScript:
 	setevent EVENT_BEAT_SR_AND_JR_JO_AND_CATH
 	writetext WhitneyPlainBadgeText
 	promptbutton
-	verbosegivetmhm TM_ATTRACT
-	setevent EVENT_GOT_TM45_ATTRACT
+	verbosegivetmhm TM_WATER_PULSE
+	setevent EVENT_GOT_TM63_WATER_PULSE
 	jumpthisopenedtext
 
 	text "It's Attract!"

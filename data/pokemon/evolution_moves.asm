@@ -144,7 +144,7 @@ EvolutionMoves::
 	db NO_MOVE		; HARIYAMA
 	db THUNDERPUNCH ; IRON HANDS
 	db NO_MOVE      ; STARYU
-	db NO_MOVE      ; STARMIE
+	db HYPNOSIS      ; STARMIE
 	db NO_MOVE      ; MR__MIME
 	db NO_MOVE      ; SCYTHER
 	db NO_MOVE      ; JYNX
@@ -310,7 +310,7 @@ EvolutionMoves::
 	db NO_MOVE      ; GLISCOR
 	db NO_MOVE      ; MAMOSWINE
 	db NASTY_PLOT   ; PORYGON_Z
-	db DISARM_VOICE ; SYLVEON
+	db CHARMANDER	; SYLVEON
 	db IRON_HEAD    ; PERRSERKER
 	db NO_MOVE      ; CURSOLA
 	db COUNTER      ; SIRFETCH_D
