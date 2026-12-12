@@ -4676,7 +4676,7 @@ PsychicGroup:
 	end_trainer
 
 	def_trainer HERMAN, "Herman"
-	tr_mon 27, KADABRA
+	tr_mon 27, KADABRA, MALE
 	tr_mon 27, SLOWBRO, MALE | GALARIAN_FORM
 	tr_mon 27, EXEGGUTOR, MALE
 	end_trainer
