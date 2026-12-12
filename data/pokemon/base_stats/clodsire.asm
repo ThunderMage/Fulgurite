@@ -1,10 +1,5 @@
-if DEF(FAITHFUL)
-	bst 430, 130,  75,  60,  45, 100,  20
+	bst 440, 130,  85,  60,  45, 100,  20
 	;   bst   hp  atk  def  sat  sdf  spe
-else
-	bst 450, 130,  85,  70,  45, 100,  20
-	;   bst   hp  atk  def  sat  sdf  spe
-endc
 
 	db POISON, GROUND ; type
 	db 90 ; catch rate

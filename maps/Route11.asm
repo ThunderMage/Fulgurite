@@ -9,13 +9,12 @@ Route11_MapScriptHeader:
 	warp_event 26, 17, BLACKTHORN_CITY, 8
 	warp_event 45, 14, ROUTE_8, 3
 	warp_event 45, 15, ROUTE_8, 4
-	
+	warp_event  9,  5, ROUTE_10_NORTH, 4
 
 	def_coord_events
 
 	def_bg_events
 	; bg_event 17,  1, BGEVENT_JUMPTEXT, Route11SignText
-	bg_event  7,  5, BGEVENT_ITEM + REVIVE, EVENT_ROUTE_11_HIDDEN_REVIVE
 
 	def_object_events
 	object_event 15, 14, SPRITE_YOUNGSTER, SPRITEMOVEDATA_SPINRANDOM_FAST, 0, 0, -1, 0, OBJECTTYPE_GENERICTRAINER, 3, GenericTrainerYoungsterOwen, -1
@@ -24,12 +23,12 @@ Route11_MapScriptHeader:
 	object_event 39,  6, SPRITE_PSYCHIC, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, 0, OBJECTTYPE_GENERICTRAINER, 3, GenericTrainerPsychicHerman, -1
 	object_event 12,  9, SPRITE_PSYCHIC, SPRITEMOVEDATA_SPINRANDOM_FAST, 0, 0, -1, 0, OBJECTTYPE_GENERICTRAINER, 3, GenericTrainerPsychicFidel, -1
 	object_event 22, 14, SPRITE_PSYCHIC, SPRITEMOVEDATA_SPINRANDOM_FAST, 0, 0, -1, 0, OBJECTTYPE_GENERICTRAINER, 3, GenericTrainerPsychicUri, -1
-	object_event 18, 10, SPRITE_ENGINEER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, 0, OBJECTTYPE_GENERICTRAINER, 3, GenericTrainerEngineerBernie, -1
 	object_event 41, 12, SPRITE_ENGINEER, SPRITEMOVEDATA_SPINCOUNTERCLOCKWISE, 0, 0, -1, 0, OBJECTTYPE_GENERICTRAINER, 2, GenericTrainerEngineerCamden, -1
 	object_event 34, 14, SPRITE_ROCKER, SPRITEMOVEDATA_SPINCLOCKWISE, 0, 0, -1, 0, OBJECTTYPE_GENERICTRAINER, 3, GenericTrainerGuitaristmRoger, -1
 	object_event  6,  7, SPRITE_BATTLE_GIRL, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, PAL_NPC_RED, OBJECTTYPE_GENERICTRAINER, 4, GenericTrainerGuitaristfRitsuko, -1
 	fruittree_event 40,  6, FRUITTREE_ROUTE_11, GANLON_BERRY, PAL_NPC_PURPLE
 	tmhmball_event  9, 12, TM_VENOSHOCK, EVENT_ROUTE_11_TM_VENOSHOCK
+	itemball_event 27,  6, REVIVE, 1, EVENT_ROUTE_11_HIDDEN_REVIVE
 
 GenericTrainerYoungsterOwen:
 	generictrainer YOUNGSTER, OWEN, EVENT_BEAT_YOUNGSTER_OWEN, YoungsterOwenSeenText, YoungsterOwenBeatenText
@@ -149,24 +148,6 @@ GenericTrainerPsychicUri:
 .BeatenText:
 	text "Urban legend?"
 	line "What's that?"
-	done
-
-GenericTrainerEngineerBernie:
-	generictrainer ENGINEER, BERNIE, EVENT_BEAT_ENGINEER_BERNIE, .SeenText, .BeatenText
-
-	text "Spread the word"
-	line "to save energy!"
-	done
-
-.SeenText:
-	text "Careful!"
-	line "I'm laying down"
-	cont "some cables!"
-	done
-
-.BeatenText:
-	text "That was"
-	line "electric!"
 	done
 
 GenericTrainerEngineerCamden:

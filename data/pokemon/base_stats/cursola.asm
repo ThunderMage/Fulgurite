@@ -1,11 +1,7 @@
 	bst 510,  60,  95,  50, 145, 130,  30
 	;   bst   hp  atk  def  sat  sdf  spe
 
-if DEF(FAITHFUL)
-	db GHOST, GHOST ; type
-else
 	db GHOST, ROCK ; type
-endc
 	db 30 ; catch rate
 	db 196 ; base exp
 	db NO_ITEM, NO_ITEM ; held items

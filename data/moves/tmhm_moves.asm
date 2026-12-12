@@ -4,7 +4,7 @@ TMHMMoves:
 	db DYNAMICPUNCH ; TM01 (Chuck)
 	db DRAGON_CLAW  ; TM02 (Route 27)
 	db CURSE        ; TM03 (Celadon Mansion)
-	db CALM_MIND    ; TM04 (Celadon Dept. Store)
+	db CALM_MIND    ; TM04 (Celadon Dept. Store -> BUGSY)
 	db ROAR         ; TM05 (Route 32)
 	db TOXIC        ; TM06 (Celadon Game Corner)
 	db HAIL         ; TM07 (Celadon Dept. Store)
@@ -12,7 +12,7 @@ TMHMMoves:
 	db VENOSHOCK    ; TM09 (Route 11)
 	db HIDDEN_POWER ; TM10 (Lake of Rage)
 	db SUNNY_DAY    ; TM11 (Celadon Dept. Store)
-	db HONE_CLAWS   ; TM12 (Route 35)
+	db HONE_CLAWS   ; TM12 (Route 35 -> GOLDENROD UNDERGROUND)
 	db ICE_BEAM     ; TM13 (Goldenrod Game Corner)
 	db BLIZZARD     ; TM14 (Goldenrod Dept. Store)
 	db HYPER_BEAM   ; TM15 (Goldenrod Dept. Store)
@@ -39,7 +39,7 @@ TMHMMoves:
 	db SLUDGE_BOMB  ; TM36 (Route 43)
 	db SANDSTORM    ; TM37 (Celadon Dept. Store)
 	db FIRE_BLAST   ; TM38 (Goldenrod Dept. Store)
-	db SWIFT        ; TM39 (Union Cave)
+	db SWIFT        ; TM39 (Union Cave -> FALKNER)
 	db AERIAL_ACE   ; TM40 (Mount Mortar)
 	db SUBSTITUTE   ; TM41 (Lake of Rage)
 	db FACADE       ; TM42 (Dim Cave)
@@ -48,7 +48,7 @@ TMHMMoves:
 	db ATTRACT      ; TM45 (Whitney)
 	db THIEF        ; TM46 (Team Rocket Base)
 	db STEEL_WING   ; TM47 (Route 28)
-	db ROCK_SLIDE   ; TM48 (Brock)
+	db ROCK_SLIDE   ; TM48 (Brock -> JASMINE)
 	db DAZZLINGLEAM ; TM49 (Bellchime Trail)
 	db LEECH_LIFE   ; TM50 (Yellow Forest)
 	db ROOST        ; TM51 (Falkner)
@@ -59,7 +59,7 @@ TMHMMoves:
 	db X_SCISSOR    ; TM56 (Underground Warehouse)
 	db WILD_CHARGE  ; TM57 (Lt. Surge)
 	db DARK_PULSE   ; TM58 (Dark Cave)
-	db DRAGON_PULSE ; TM59 (Clair)
+	db DRAGON_PULSE ; TM59 (Clair -> CHUCK)
 	db DRAIN_PUNCH  ; TM60 (Noisy Forest)
 	db WILL_O_WISP  ; TM61 (Blaine)
 	db ACROBATICS   ; TM62 (Route 39 Farmhouse)
@@ -77,7 +77,7 @@ TMHMMoves:
 	db GYRO_BALL    ; TM74 (Magnet Tunnel)
 	db SWORDS_DANCE ; TM75 (Celadon Dept. Store)
 	db AURA_SPHERE
-	db AURORA_BEAM  ; TM77 (Rock Tunnel)
+	db AURORA_BEAM  ; TM77 
 	db POWER_GEM
 	; db EARTH_POWER
 	; db IRON_HEAD

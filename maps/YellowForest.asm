@@ -41,7 +41,7 @@ YellowForest_MapScriptHeader:
 	object_event  4, 38, SPRITE_TEACHER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, 0, OBJECTTYPE_GENERICTRAINER, 3, GenericTrainerTeacherKathryn, -1
 	object_event 43, 42, SPRITE_BREEDER, SPRITEMOVEDATA_SPINCLOCKWISE, 0, 0, -1, 0, OBJECTTYPE_GENERICTRAINER, 3, GenericTrainerBreederSophie, -1
 	object_event 15, 18, SPRITE_ACE_TRAINER_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, 0, OBJECTTYPE_SCRIPT, 0, YellowForestCooltrainerMScript, -1
-	tmhmball_event 25, 18, TM_LEECH_LIFE, EVENT_YELLOW_FOREST_TM_LEECH_LIFE
+	; tmhmball_event 25, 18, TM_LEECH_LIFE, EVENT_YELLOW_FOREST_TM_LEECH_LIFE
 	itemball_event 32, 26, MIRACLE_SEED, 1, EVENT_YELLOW_FOREST_MIRACLE_SEED
 	itemball_event 11, 23, BIG_ROOT, 1, EVENT_YELLOW_FOREST_BIG_ROOT
 	itemball_event 50, 13, LEMONADE, 1, EVENT_YELLOW_FOREST_LEMONADE
@@ -147,8 +147,8 @@ YellowForestWalkerScript:
 	opentext
 	writetext YellowForestWalkerAfterText
 	promptbutton
-	verbosegivetmhm HM_FLY
-	setevent EVENT_GOT_HM02_FLY
+	; verbosegivetmhm HM_FLY
+	; setevent EVENT_GOT_HM02_FLY
 	writetext YellowForestWalkerFinalText
 	waitbutton
 	closetext

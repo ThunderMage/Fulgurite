@@ -376,7 +376,7 @@ ENDM
 	; map_const ROUTE_18_EAST,                              13,  7 ;  6
 	map_const FUCHSIA_CITY,                               20, 18 ;  7
 	map_const FUCHSIA_MART,                                6,  4 ;  8
-	map_const FUCHSIA_GYM,                                 5,  9 ;  9
+	map_const FUCHSIA_GYM,                                10,  4 ;  9
 	map_const FUCHSIA_BILL_SPEECH_HOUSE,                   4,  4 ; 10
 	map_const FUCHSIA_SAFARI_BALL_HOUSE,                   4,  4 ; 11
 	map_const FUCHSIA_POKECENTER_1F,                       6,  4 ; 12

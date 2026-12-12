@@ -1,10 +1,5 @@
-if DEF(FAITHFUL)
-	bst 500,  60,  65,  60, 130,  75, 110
+	bst 505,  65,  60,  65, 130,  75, 110
 	;   bst   hp  atk  def  sat  sdf  spe
-else
-	bst 510,  65,  60,  70, 130,  75, 110
-	;   bst   hp  atk  def  sat  sdf  spe
-endc
 
 	db GHOST, POISON ; type
 	db 45 ; catch rate
@@ -12,11 +7,7 @@ endc
 	db NO_ITEM, SPELL_TAG ; held items
 	dn GENDER_F50, HATCH_MEDIUM_FAST ; gender ratio, step cycles to hatch
 
-if DEF(FAITHFUL)
-	abilities_for GENGAR, CURSED_BODY, CURSED_BODY, SHADOW_TAG
-else
 	abilities_for GENGAR, CURSED_BODY, LEVITATE, SHADOW_TAG
-endc
 	db GROWTH_MEDIUM_SLOW ; growth rate
 	dn EGG_INDETERMINATE, EGG_INDETERMINATE ; egg groups
 

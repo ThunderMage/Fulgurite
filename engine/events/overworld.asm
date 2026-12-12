@@ -726,9 +726,9 @@ FlyFunction:
 
 .TryFly:
 ; Fly
-	ld de, ENGINE_STORMBADGE
-	call CheckBadge
-	jr c, .nostormbadge
+	; ld de, ENGINE_STORMBADGE
+	; call CheckBadge
+	; jr c, .nostormbadge
 	call CheckFlyAllowedOnMap
 	jr nz, .indoors
 
@@ -748,9 +748,9 @@ FlyFunction:
 	ld a, $1
 	ret
 
-.nostormbadge
-	ld a, $82
-	ret
+; .nostormbadge
+	; ld a, $82
+	; ret
 
 .indoors
 	ld a, $2
@@ -1246,9 +1246,9 @@ Jumptable_cdae:
 	dw .FailWhirlpool
 
 .TryWhirlpool:
-	ld de, ENGINE_GLACIERBADGE
-	call CheckBadge
-	jr c, .noglacierbadge
+	; ld de, ENGINE_GLACIERBADGE
+	; call CheckBadge
+	; jr c, .noglacierbadge
 	call TryWhirlpoolMenu
 	jr c, .failed
 	ld a, $1

@@ -1,7 +1,7 @@
 ; Kanto Pokémon in grass
 
 	def_grass_wildmons DIGLETTS_CAVE
-	db 6 percent ; encounter rate
+	db 5 percent ; encounter rate
 	; morn
 	wildmon 54, DIGLETT
 	wildmon 56, DIGLETT
@@ -29,7 +29,7 @@
 	end_grass_wildmons
 
 	def_grass_wildmons MOUNT_MOON_1F
-	db 6 percent ; encounter rate
+	db 5 percent ; encounter rate
 	; morn
 	wildmon 55, GOLBAT
 	wildmon 56, GRAVELER
@@ -57,7 +57,7 @@
 	end_grass_wildmons
 
 	def_grass_wildmons MOUNT_MOON_B1F
-	db 6 percent ; encounter rate
+	db 5 percent ; encounter rate
 	; morn
 	wildmon 55, GOLBAT
 	wildmon 56, GRAVELER
@@ -85,7 +85,7 @@
 	end_grass_wildmons
 
 	def_grass_wildmons MOUNT_MOON_B2F
-	db 6 percent ; encounter rate
+	db 5 percent ; encounter rate
 	; morn
 	wildmon 55, GOLBAT
 	wildmon 56, GRAVELER
@@ -113,7 +113,7 @@
 	end_grass_wildmons
 
 	def_grass_wildmons ROCK_TUNNEL_1F
-	db 6 percent ; encounter rate
+	db 5 percent ; encounter rate
 	; morn
 	wildmon 24, NACLI
 	wildmon 24, SHELLDER
@@ -141,7 +141,7 @@
 	end_grass_wildmons
 
 	def_grass_wildmons ROCK_TUNNEL_B1F
-	db 6 percent ; encounter rate
+	db 5 percent ; encounter rate
 	; morn
 	wildmon 25, MACHOKE
 	wildmon 25, SANDSLASH, ALOLAN_FORM
@@ -169,7 +169,7 @@
 	end_grass_wildmons
 
 	def_grass_wildmons ROCK_TUNNEL_2F
-	db 6 percent ; encounter rate
+	db 5 percent ; encounter rate
 	; morn
 	wildmon 25, MAROWAK
 	wildmon 25, GRAVELER
@@ -197,7 +197,7 @@
 	end_grass_wildmons
 
 	def_grass_wildmons VICTORY_ROAD_1F
-	db 6 percent ; encounter rate
+	db 5 percent ; encounter rate
 	; morn
 	wildmon 43, GRAVELER
 	wildmon 42, RHYHORN
@@ -225,7 +225,7 @@
 	end_grass_wildmons
 
 	def_grass_wildmons VICTORY_ROAD_2F
-	db 6 percent ; encounter rate
+	db 5 percent ; encounter rate
 	; morn
 	wildmon 46, GRAVELER
 	wildmon 45, RHYHORN
@@ -253,7 +253,7 @@
 	end_grass_wildmons
 
 	def_grass_wildmons VICTORY_ROAD_3F
-	db 6 percent ; encounter rate
+	db 5 percent ; encounter rate
 	; morn
 	wildmon 48, GRAVELER
 	wildmon 47, RHYHORN
@@ -281,7 +281,7 @@
 	end_grass_wildmons
 
 	def_grass_wildmons TOHJO_FALLS
-	db 6 percent ; encounter rate
+	db 5 percent ; encounter rate
 	; morn
 	wildmon 22, ZUBAT
 	wildmon 22, FURRET
@@ -309,7 +309,7 @@
 	end_grass_wildmons
 
 	def_grass_wildmons ROUTE_1
-	db 12 percent ; encounter rate
+	db 10 percent ; encounter rate
 	; morn
 	wildmon  3, SENTRET
 	wildmon  3, RATTATA, ALOLAN_FORM
@@ -337,7 +337,7 @@
 	end_grass_wildmons
 
 	def_grass_wildmons ROUTE_2_NORTH
-	db 12 percent ; encounter rate
+	db 10 percent ; encounter rate
 	; morn
 	wildmon 55, VENOMOTH
 	wildmon 54, FROSMOTH
@@ -365,7 +365,7 @@
 	end_grass_wildmons
 
 	def_grass_wildmons ROUTE_2_SOUTH
-	db 12 percent ; encounter rate
+	db 10 percent ; encounter rate
 	; morn
 	wildmon  4, HOPPIP
 	wildmon  4, WEEDLE
@@ -393,7 +393,7 @@
 	end_grass_wildmons
 
 	def_grass_wildmons VIRIDIAN_FOREST
-	db 12 percent ; encounter rate
+	db 10 percent ; encounter rate
 	; morn
 	wildmon 10, VENONAT
 	wildmon 10, PHANTUMP
@@ -421,7 +421,7 @@
 	end_grass_wildmons
 
 	def_grass_wildmons ROUTE_3
-	db 12 percent ; encounter rate
+	db 10 percent ; encounter rate
 	; morn
 	wildmon  4, NIDORAN_M
 	wildmon  4, NIDORAN_F
@@ -449,7 +449,7 @@
 	end_grass_wildmons
 
 	def_grass_wildmons ROUTE_4
-	db 12 percent ; encounter rate
+	db 10 percent ; encounter rate
 	; morn
 	wildmon  7, WOOPER, PALDEAN_FORM
 	wildmon  7, MAREEP
@@ -477,7 +477,7 @@
 	end_grass_wildmons
 
 	def_grass_wildmons ROUTE_5
-	db 12 percent ; encounter rate
+	db 10 percent ; encounter rate
 	; morn
 	wildmon  9, ELEKID
 	wildmon  9, MAGBY
@@ -505,7 +505,7 @@
 	end_grass_wildmons
 
 	def_grass_wildmons ROUTE_6
-	db 12 percent ; encounter rate
+	db 10 percent ; encounter rate
 	; morn
 	wildmon 12, CLEFFA
 	wildmon 12, BONSLY
@@ -533,7 +533,7 @@
 	end_grass_wildmons
 
 	def_grass_wildmons ROUTE_7
-	db 12 percent ; encounter rate
+	db 10 percent ; encounter rate
 	; morn
 	wildmon 14, PHANPY
 	wildmon 14, HOUNDOUR
@@ -561,7 +561,7 @@
 	end_grass_wildmons
 
 	def_grass_wildmons ROUTE_8
-	db 12 percent ; encounter rate
+	db 10 percent ; encounter rate
 	; morn
 	wildmon 16, SCYTHER
 	wildmon 16, PINSIR
@@ -589,7 +589,7 @@
 	end_grass_wildmons
 
 	def_grass_wildmons ROUTE_9
-	db 12 percent ; encounter rate
+	db 10 percent ; encounter rate
 	; morn
 	wildmon 18, STANTLER
 	wildmon 18, CUBONE
@@ -617,7 +617,7 @@
 	end_grass_wildmons
 
 	def_grass_wildmons ROUTE_10_NORTH
-	db 12 percent ; encounter rate
+	db 10 percent ; encounter rate
 	; morn
 	wildmon 20, LARVESTA
 	wildmon 20, GRIMER
@@ -645,7 +645,7 @@
 	end_grass_wildmons
 
 	def_grass_wildmons ROUTE_11
-	db 12 percent ; encounter rate
+	db 10 percent ; encounter rate
 	; morn
 	wildmon 23, FURRET
 	wildmon 23, DIGLETT
@@ -673,7 +673,7 @@
 	end_grass_wildmons
 
 	def_grass_wildmons ROUTE_12_SOUTH
-	db 12 percent ; encounter rate
+	db 10 percent ; encounter rate
 	; morn
 	wildmon 25, MEOWTH, ALOLAN_FORM
 	wildmon 25, TEDDIURSA
@@ -701,7 +701,7 @@
 	end_grass_wildmons
 
 	def_grass_wildmons ROUTE_13_EAST
-	db 12 percent ; encounter rate
+	db 10 percent ; encounter rate
 	; morn
 	wildmon 50, NIDORINO
 	wildmon 50, NIDORINA
@@ -729,7 +729,7 @@
 	end_grass_wildmons
 
 	def_grass_wildmons ROUTE_14
-	db 12 percent ; encounter rate
+	db 10 percent ; encounter rate
 	; morn
 	wildmon 52, NIDORINO
 	wildmon 52, NIDORINA
@@ -757,7 +757,7 @@
 	end_grass_wildmons
 
 	def_grass_wildmons LUCKY_ISLAND
-	db 12 percent ; encounter rate
+	db 10 percent ; encounter rate
 	; morn
 	wildmon LEVEL_FROM_BADGES - 1, TOGETIC
 	wildmon LEVEL_FROM_BADGES - 2, CHANSEY
@@ -785,7 +785,7 @@
 	end_grass_wildmons
 
 	def_grass_wildmons ROUTE_15
-	db 12 percent ; encounter rate
+	db 10 percent ; encounter rate
 	; morn
 	wildmon 52, NIDORINO
 	wildmon 52, NIDORINA
@@ -813,7 +813,7 @@
 	end_grass_wildmons
 
 	def_grass_wildmons ROUTE_16_WEST
-	db 12 percent ; encounter rate
+	db 10 percent ; encounter rate
 	; morn
 	wildmon 53, GRIMER
 	wildmon 50, HONCHKROW
@@ -841,7 +841,7 @@
 	end_grass_wildmons
 
 	def_grass_wildmons ROUTE_16_NORTH
-	db 12 percent ; encounter rate
+	db 10 percent ; encounter rate
 	; morn
 	wildmon 53, GRIMER
 	wildmon 50, HONCHKROW
@@ -869,7 +869,7 @@
 	end_grass_wildmons
 
 	def_grass_wildmons ROUTE_18_EAST
-	db 12 percent ; encounter rate
+	db 10 percent ; encounter rate
 	; morn
 	wildmon 52, HONCHKROW
 	wildmon 56, TOGETIC
@@ -897,7 +897,7 @@
 	end_grass_wildmons
 
 	def_grass_wildmons ROUTE_18_WEST
-	db 12 percent ; encounter rate
+	db 10 percent ; encounter rate
 	; morn
 	wildmon 52, HONCHKROW
 	wildmon 56, TOGETIC
@@ -925,7 +925,7 @@
 	end_grass_wildmons
 
 	def_grass_wildmons ROUTE_21
-	db 6 percent ; encounter rate
+	db 5 percent ; encounter rate
 	; morn
 	wildmon 57, TANGELA
 	wildmon 55, FURRET
@@ -953,7 +953,7 @@
 	end_grass_wildmons
 
 	def_grass_wildmons ROUTE_22
-	db 12 percent ; encounter rate
+	db 10 percent ; encounter rate
 	; morn
 	wildmon 56, FURRET
 	wildmon 56, HONCHKROW
@@ -981,7 +981,7 @@
 	end_grass_wildmons
 
 	def_grass_wildmons ROUTE_23_NORTH
-	db 12 percent ; encounter rate
+	db 10 percent ; encounter rate
 	; morn
 	wildmon 37, XATU
 	wildmon 38, SANDSLASH
@@ -1009,7 +1009,7 @@
 	end_grass_wildmons
 
 	def_grass_wildmons ROUTE_24
-	db 12 percent ; encounter rate
+	db 10 percent ; encounter rate
 	; morn
 	wildmon 48, VENOMOTH
 	wildmon 48, BEEDRILL
@@ -1037,7 +1037,7 @@
 	end_grass_wildmons
 
 	def_grass_wildmons ROUTE_25
-	db 12 percent ; encounter rate
+	db 10 percent ; encounter rate
 	; morn
 	wildmon 48, VENOMOTH
 	wildmon 48, BEEDRILL
@@ -1065,7 +1065,7 @@
 	end_grass_wildmons
 
 	def_grass_wildmons ROUTE_26
-	db 12 percent ; encounter rate
+	db 10 percent ; encounter rate
 	; morn
 	wildmon 38, TOGETIC
 	wildmon 38, SANDSLASH
@@ -1093,7 +1093,7 @@
 	end_grass_wildmons
 
 	def_grass_wildmons ROUTE_27
-	db 12 percent ; encounter rate
+	db 10 percent ; encounter rate
 	; morn
 	wildmon 37, GLIGAR
 	wildmon 37, ARBOK, ARBOK_KANTO_FORM
@@ -1121,7 +1121,7 @@
 	end_grass_wildmons
 
 	def_grass_wildmons ROUTE_28
-	db 12 percent ; encounter rate
+	db 10 percent ; encounter rate
 	; morn
 	wildmon 66, TANGELA
 	wildmon 67, PONYTA
@@ -1149,7 +1149,7 @@
 	end_grass_wildmons
 
 	def_grass_wildmons CERULEAN_CAPE
-	db 12 percent ; encounter rate
+	db 10 percent ; encounter rate
 	; morn
 	wildmon 48, VENOMOTH
 	wildmon 48, BEEDRILL
@@ -1177,7 +1177,7 @@
 	end_grass_wildmons
 
 	def_grass_wildmons CERULEAN_CAVE_1F
-	db 6 percent ; encounter rate
+	db 5 percent ; encounter rate
 	; morn
 	wildmon 65, CROBAT
 	wildmon 65, VENOMOTH
@@ -1205,7 +1205,7 @@
 	end_grass_wildmons
 
 	def_grass_wildmons CERULEAN_CAVE_2F
-	db 6 percent ; encounter rate
+	db 5 percent ; encounter rate
 	; morn
 	wildmon 67, CROBAT
 	wildmon 67, VENOMOTH
@@ -1233,7 +1233,7 @@
 	end_grass_wildmons
 
 	def_grass_wildmons CERULEAN_CAVE_B1F
-	db 6 percent ; encounter rate
+	db 5 percent ; encounter rate
 	; morn
 	wildmon 69, VENOMOTH
 	wildmon 69, MAGNEZONE
@@ -1261,7 +1261,7 @@
 	end_grass_wildmons
 
 	def_grass_wildmons DIM_CAVE_1F
-	db 6 percent ; encounter rate
+	db 5 percent ; encounter rate
 	; morn
 	wildmon 49, GRAVELER, ALOLAN_FORM
 	wildmon 50, GOLBAT
@@ -1289,7 +1289,7 @@
 	end_grass_wildmons
 
 	def_grass_wildmons DIM_CAVE_2F
-	db 6 percent ; encounter rate
+	db 5 percent ; encounter rate
 	; morn
 	wildmon 51, GOLBAT
 	wildmon 50, GRAVELER, ALOLAN_FORM
@@ -1317,7 +1317,7 @@
 	end_grass_wildmons
 
 	def_grass_wildmons DIM_CAVE_3F
-	db 6 percent ; encounter rate
+	db 5 percent ; encounter rate
 	; morn
 	wildmon 52, GRAVELER, ALOLAN_FORM
 	wildmon 54, GOLBAT
@@ -1345,7 +1345,7 @@
 	end_grass_wildmons
 
 	def_grass_wildmons DIM_CAVE_4F
-	db 6 percent ; encounter rate
+	db 5 percent ; encounter rate
 	; morn
 	wildmon 51, GOLBAT
 	wildmon 50, GRAVELER, ALOLAN_FORM
@@ -1373,7 +1373,7 @@
 	end_grass_wildmons
 
 	def_grass_wildmons DIM_CAVE_5F
-	db 6 percent ; encounter rate
+	db 5 percent ; encounter rate
 	; morn
 	wildmon 49, GRAVELER, ALOLAN_FORM
 	wildmon 50, SNEASEL, HISUIAN_FORM
@@ -1401,7 +1401,7 @@
 	end_grass_wildmons
 
 	def_grass_wildmons SOUL_HOUSE_B1F
-	db 6 percent ; encounter rate
+	db 5 percent ; encounter rate
 	; morn
 	wildmon 47, GASTLY
 	wildmon 48, GASTLY
@@ -1429,7 +1429,7 @@
 	end_grass_wildmons
 
 	def_grass_wildmons SOUL_HOUSE_B2F
-	db 6 percent ; encounter rate
+	db 5 percent ; encounter rate
 	; morn
 	wildmon 48, GASTLY
 	wildmon 49, GASTLY
@@ -1457,7 +1457,7 @@
 	end_grass_wildmons
 
 	def_grass_wildmons SOUL_HOUSE_B3F
-	db 6 percent ; encounter rate
+	db 5 percent ; encounter rate
 	; morn
 	wildmon 49, GASTLY
 	wildmon 50, HAUNTER
@@ -1485,7 +1485,7 @@
 	end_grass_wildmons
 
 	def_grass_wildmons SAFARI_ZONE_HUB
-	db 12 percent ; encounter rate
+	db 10 percent ; encounter rate
 	; morn
 	wildmon 55, GLIGAR
 	wildmon 58, SKARMORY
@@ -1513,7 +1513,7 @@
 	end_grass_wildmons
 
 	def_grass_wildmons SAFARI_ZONE_EAST
-	db 12 percent ; encounter rate
+	db 10 percent ; encounter rate
 	; morn
 	wildmon 55, VENONAT
 	wildmon 57, NIDORINA
@@ -1541,7 +1541,7 @@
 	end_grass_wildmons
 
 	def_grass_wildmons SAFARI_ZONE_NORTH
-	db 12 percent ; encounter rate
+	db 10 percent ; encounter rate
 	; morn
 	wildmon 55, VENONAT
 	wildmon 58, VENOMOTH
@@ -1569,7 +1569,7 @@
 	end_grass_wildmons
 
 	def_grass_wildmons SAFARI_ZONE_WEST
-	db 12 percent ; encounter rate
+	db 10 percent ; encounter rate
 	; morn
 	wildmon 55, VENONAT
 	wildmon 58, NIDORINA
@@ -1597,7 +1597,7 @@
 	end_grass_wildmons
 
 	def_grass_wildmons SCARY_CAVE_1F
-	db 6 percent ; encounter rate
+	db 5 percent ; encounter rate
 	; morn
 	wildmon 56, ZUBAT
 	wildmon 59, GOLBAT
@@ -1625,7 +1625,7 @@
 	end_grass_wildmons
 
 	def_grass_wildmons SCARY_CAVE_B1F
-	db 6 percent ; encounter rate
+	db 5 percent ; encounter rate
 	; morn
 	wildmon 57, GOLBAT
 	wildmon 60, KINGLER
@@ -1653,7 +1653,7 @@
 	end_grass_wildmons
 
 	def_grass_wildmons SCARY_CAVE_SHIPWRECK
-	db 6 percent ; encounter rate
+	db 5 percent ; encounter rate
 	; morn
 	wildmon 57, MISDREAVUS
 	wildmon 60, CORSOLA, GALARIAN_FORM
@@ -1681,7 +1681,7 @@
 	end_grass_wildmons
 
 	def_grass_wildmons SEAFOAM_ISLANDS_1F
-	db 6 percent ; encounter rate
+	db 5 percent ; encounter rate
 	; morn
 	wildmon 56, ZUBAT
 	wildmon 59, GOLBAT
@@ -1709,7 +1709,7 @@
 	end_grass_wildmons
 
 	def_grass_wildmons SEAFOAM_ISLANDS_B1F
-	db 6 percent ; encounter rate
+	db 5 percent ; encounter rate
 	; morn
 	wildmon 57, SHELLDER
 	wildmon 60, GOLBAT
@@ -1737,7 +1737,7 @@
 	end_grass_wildmons
 
 	def_grass_wildmons SEAFOAM_ISLANDS_B2F
-	db 6 percent ; encounter rate
+	db 5 percent ; encounter rate
 	; morn
 	wildmon 58, SHELLDER
 	wildmon 61, GOLBAT
@@ -1765,7 +1765,7 @@
 	end_grass_wildmons
 
 	def_grass_wildmons SEAFOAM_ISLANDS_B3F
-	db 6 percent ; encounter rate
+	db 5 percent ; encounter rate
 	; morn
 	wildmon 59, GOLBAT
 	wildmon 62, CLOYSTER
@@ -1793,7 +1793,7 @@
 	end_grass_wildmons
 
 	def_grass_wildmons SEAFOAM_ISLANDS_B4F
-	db 6 percent ; encounter rate
+	db 5 percent ; encounter rate
 	; morn
 	wildmon 60, GOLBAT
 	wildmon 63, CLOYSTER
@@ -1821,7 +1821,7 @@
 	end_grass_wildmons
 
 	def_grass_wildmons POKEMON_MANSION_1F
-	db 6 percent ; encounter rate
+	db 5 percent ; encounter rate
 	; morn
 	wildmon 58, FURRET
 	wildmon 56, WEEZING
@@ -1849,7 +1849,7 @@
 	end_grass_wildmons
 
 	def_grass_wildmons POKEMON_MANSION_B1F
-	db 6 percent ; encounter rate
+	db 5 percent ; encounter rate
 	; morn
 	wildmon 58, FURRET
 	wildmon 56, WEEZING
@@ -1877,7 +1877,7 @@
 	end_grass_wildmons
 
 	def_grass_wildmons CINNABAR_VOLCANO_1F
-	db 6 percent ; encounter rate
+	db 5 percent ; encounter rate
 	; morn
 	wildmon 56, KOFFING
 	wildmon 58, GRAVELER
@@ -1905,7 +1905,7 @@
 	end_grass_wildmons
 
 	def_grass_wildmons CINNABAR_VOLCANO_B1F
-	db 6 percent ; encounter rate
+	db 5 percent ; encounter rate
 	; morn
 	wildmon 58, GRAVELER
 	wildmon 60, WEEZING
@@ -1933,7 +1933,7 @@
 	end_grass_wildmons
 
 	def_grass_wildmons CINNABAR_VOLCANO_B2F
-	db 6 percent ; encounter rate
+	db 5 percent ; encounter rate
 	; morn
 	wildmon 60, MAGCARGO
 	wildmon 62, WEEZING

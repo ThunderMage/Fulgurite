@@ -5,10 +5,10 @@ RockTunnel1F_MapScriptHeader:
 
 	def_warp_events
 	warp_event 14,  3, ROUTE_10_NORTH, 3
-	warp_event 10, 25, ROUTE_10_SOUTH, 1
-	warp_event  5,  3, ROCK_TUNNEL_B1F, 1
-	warp_event 15,  9, ROCK_TUNNEL_B1F, 2
-	warp_event 27,  3, ROCK_TUNNEL_B1F, 3
+	warp_event 10, 25, ROUTE_11, 1
+	warp_event 27,  3, ROCK_TUNNEL_B1F, 1
+	warp_event  5,  3, ROCK_TUNNEL_B1F, 2
+	warp_event 15,  9, ROCK_TUNNEL_B1F, 3
 	warp_event 27, 13, ROCK_TUNNEL_B1F, 4
 	; warp_event  4, 15, ROCK_TUNNEL_B1F, 5
 	; warp_event  5, 15, ROCK_TUNNEL_2F, 2
@@ -16,7 +16,6 @@ RockTunnel1F_MapScriptHeader:
 	def_coord_events
 
 	def_bg_events
-	bg_event 24,  4, BGEVENT_ITEM + X_ACCURACY, EVENT_ROCK_TUNNEL_1F_HIDDEN_X_ACCURACY
 	bg_event  4, 19, BGEVENT_ITEM + X_DEFEND, EVENT_ROCK_TUNNEL_1F_HIDDEN_X_DEFEND
 
 	def_object_events
@@ -25,6 +24,7 @@ RockTunnel1F_MapScriptHeader:
 	object_event  8, 11, SPRITE_CAMPER, SPRITEMOVEDATA_SPINRANDOM_SLOW, 0, 0, -1, 0, OBJECTTYPE_GENERICTRAINER, 2, GenericTrainerCamperQuentin, -1
 	itemball_event 21, 15, ELIXIR, 1, EVENT_ROCK_TUNNEL_1F_ELIXIR
 	itemball_event 10, 15, HP_UP, 1, EVENT_ROCK_TUNNEL_1F_HP_UP
+	itemball_event 24,  4, X_ACCURACY, 1, EVENT_ROCK_TUNNEL_1F_HIDDEN_X_ACCURACY
 
 GenericTrainerHikerSeamus:
 	generictrainer HIKER, SEAMUS, EVENT_BEAT_HIKER_SEAMUS, HikerSeamusSeenText, HikerSeamusBeatenText

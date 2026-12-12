@@ -305,21 +305,21 @@ JasmineGroup:
 
 	def_trainer_class JASMINE
 	def_trainer 1, "Jasmine"
-	tr_mon 29, GOLEM, MALE | ALOLAN_FORM
-		tr_extra STURDY
-		tr_moves WILD_CHARGE, STONE_EDGE, BULLDOZE, GYRO_BALL
+	tr_mon 29, KLEAVOR, MALE
+		tr_extra SHARPNESS
+		tr_moves X_SCISSOR, ROCK_SLIDE, U_TURN, AERIAL_ACE
 	tr_mon 29, CRADILY, MALE
 		tr_extra WATER_ABSORB
 		tr_moves LEECH_SEED, GIGA_DRAIN, POWER_GEM, WATER_PULSE
 	tr_mon 29, AERODACTYL, MALE
 		tr_extra UNNERVE
 		tr_moves DRAGON_RAGE, ROCK_SLIDE, WING_ATTACK, CRUNCH
-	tr_mon 30, SUDOWOODO, MALE
+	tr_mon 29, GARGANACL, MALE
 		tr_extra STURDY
-		tr_moves THUNDERPUNCH, ICE_PUNCH, STONE_EDGE, BULLDOZE
-	tr_mon 31, RHYPERIOR @ LEFTOVERS, MALE
-		tr_extra SOLID_ROCK
-		tr_moves CLOSE_COMBAT, EARTHQUAKE, STONE_EDGE, MEGAHORN
+		tr_moves FIRE_PUNCH, ICE_PUNCH, STONE_EDGE, BULLDOZE
+	tr_mon 30, IRONTHORNS @ LEFTOVERS, GENDERLESS
+		tr_extra STURDY
+		tr_moves THUNDERPUNCH, DRAGON_DANCE, STONE_EDGE, ICE_PUNCH
 	end_trainer
 
 	def_trainer 2, "Jasmine"
@@ -358,26 +358,24 @@ PryceGroup:
 
 	def_trainer_class PRYCE
 	def_trainer 1, "Pryce"
-	; tr_mon 39, DEWGONG @ CHESTO_BERRY, MALE
-		; tr_extra HYDRATION
-		; tr_evs 224 HP
-		; tr_moves WATERFALL, REST, RAIN_DANCE, AURORA_BEAM
-	tr_mon 38, SNEASEL, MALE
+	tr_mon 34, CROBAT, FEMALE
 		tr_extra INNER_FOCUS
-		tr_evs 224 Atk
-		tr_moves SWORDS_DANCE, ICICLE_CRASH, SCREECH, SLASH
-	tr_mon 38, CLOYSTER, MALE
-		tr_extra SHELL_ARMOR
-		tr_evs 224 HP
-		tr_moves DEFENSE_CURL, SUPERSONIC, WATER_PULSE, ICE_SHARD
-	tr_mon 40, LAPRAS, MALE
-		tr_extra WATER_ABSORB
-		tr_evs 224 HP
-		tr_moves SING, CONFUSE_RAY, ANCIENTPOWER, ICE_BEAM
-	tr_mon 42, MAMOSWINE @ SITRUS_BERRY, MALE
-		tr_extra OBLIVIOUS
-		tr_evs 224 Atk
-		tr_moves MAGNITUDE, ANCIENTPOWER, AVALANCHE, FURY_STRIKES
+		tr_moves POISON_JAB, ACROBATICS, STEEL_WING, LEECH_SEED
+	tr_mon 34, SNEASLER, FEMALE
+		tr_extra POISON_TOUCH
+		tr_moves POISON_JAB, DRAIN_PUNCH, FIRE_PUNCH, U_TURN
+	tr_mon 34, CLODSIRE, FEMALE
+		tr_extra UNAWARE
+		tr_moves BULLDOZE, POISON_JAB, BODY_SLAM, TOXIC
+	tr_mon 34, GENGAR, FEMALE
+		tr_extra LEVITATE
+		tr_moves SLUDGE_BOMB, CONFUSE_RAY, SHADOW_BALL, THUNDERBOLT
+	tr_mon 34, WEEZING, FEMALE | GALARIAN_FORM
+		tr_extra NEUTRALIZING_GAS
+		tr_moves SLUDGE_BOMB, MOONBLAST, EXPLOSION, PAIN_SPLIT
+	tr_mon 35, IRONMOTH @ SITRUS_BERRY, GENDERLESS
+		tr_extra LEVITATE
+		tr_moves FLAMETHROWER, SLUDGE_BOMB, ENERGY_BALL, WILL_O_WISP
 	end_trainer
 
 	def_trainer 2, "Pryce"
@@ -2216,13 +2214,15 @@ YoungsterGroup:
 	end_trainer
 
 	def_trainer OWEN, "Owen"
-	tr_mon 53, GROWLITHE
-	tr_mon 54, GROWLITHE
+	tr_mon 27, GROWLITHE
+	tr_mon 27, POLIWHIRL
+	tr_mon 27, WIGGLYTUFF
 	end_trainer
 
 	def_trainer JASON, "Jason"
-	tr_mon 55, SANDSLASH
-	tr_mon 55, CROBAT
+	tr_mon 27, WEEPINBELL
+	tr_mon 27, GOLBAT
+	tr_mon 27, HERACROSS
 	end_trainer
 
 	def_trainer YOUNGSTER_JOSH, "Josh"
@@ -2238,8 +2238,9 @@ YoungsterGroup:
 	end_trainer
 
 	def_trainer ALFIE, "Alfie"
-	tr_mon 54, SANDSLASH
-	tr_mon 55, QUAGSIRE
+	tr_mon 27, DIPPLIN
+	tr_mon 27, QUAGSIRE
+	tr_mon 27, CERULEDGE
 	end_trainer
 
 	def_trainer OLIVER, "Oliver"
@@ -2423,7 +2424,9 @@ CamperGroup:
 	end_trainer
 
 	def_trainer BARRY, "Barry"
-	tr_mon 60, NIDOKING
+	tr_mon 33, MUK, MALE | ALOLAN_FORM
+	tr_mon 33, OVERQWIL, MALE
+	tr_mon 33, NIDOKING, MALE
 	end_trainer
 
 	def_trainer LLOYD, "Lloyd"
@@ -2613,7 +2616,9 @@ PicnickerGroup:
 	end_trainer
 
 	def_trainer CINDY, "Cindy"
-	tr_mon 61, NIDOQUEEN
+	tr_mon 33, VICTREEBEL, FEMALE
+	tr_mon 33, SLOWBRO, FEMALE | GALARIAN_FORM
+	tr_mon 33, VENOMOTH
 	end_trainer
 
 	def_trainer HOPE, "Hope"
@@ -4017,9 +4022,9 @@ endc
 	end_trainer
 
 	def_trainer AMANDA, "Amanda"
-	tr_mon 57, GLOOM
-	tr_mon 60, ARBOK
-	tr_mon 57, GLOOM
+	tr_mon 33, GLOOM
+	tr_mon 33, ARBOK
+	tr_mon 33, GOLBAT
 	end_trainer
 
 	def_trainer KRISE, "Krise"
@@ -4040,9 +4045,9 @@ endc
 	; end_trainer
 
 	def_trainer LINDA, "Linda"
-	tr_mon 57, BULBASAUR
-	tr_mon 59, IVYSAUR
-	tr_mon 61, VENUSAUR
+	tr_mon 33, BEEDRILL
+	tr_mon 33, IVYSAUR
+	tr_mon 33, NIDOQUEEN
 	end_trainer
 
 	def_trainer LAURA, "Laura"
@@ -4671,13 +4676,14 @@ PsychicGroup:
 	end_trainer
 
 	def_trainer HERMAN, "Herman"
-	tr_mon 53, EXEGGCUTE
-	tr_mon 53, EXEGGCUTE
-	tr_mon 55, EXEGGUTOR
+	tr_mon 27, KADABRA
+	tr_mon 27, SLOWBRO, MALE | GALARIAN_FORM
+	tr_mon 27, EXEGGUTOR, MALE
 	end_trainer
 
 	def_trainer FIDEL, "Fidel"
-	tr_mon 57, XATU
+	tr_mon 28, XATU
+	tr_mon 28, WYRDEER
 	end_trainer
 
 	def_trainer GREG, "Greg"
@@ -4734,8 +4740,9 @@ PsychicGroup:
 	end_trainer
 
 	def_trainer URI, "Uri"
-	tr_mon 57, "Hocus", KADABRA
-	tr_mon 57, "Pocus", KADABRA
+	tr_mon 27, HYPNO
+	tr_mon 27, FARIGIRAF
+	tr_mon 27, SLOWKING
 	end_trainer
 
 	def_trainer VIRGIL, "Virgil"
@@ -6129,14 +6136,14 @@ EngineerGroup:
 	end_trainer
 
 	def_trainer BERNIE, "Bernie"
-	tr_mon 54, MAGNEMITE
-	tr_mon 56, MAGNETON
-	tr_mon 54, MAGNEMITE
+	tr_mon 25, ROTOM
+	tr_mon 25, RAICHU
+	tr_mon 25, GALVANTULA
 	end_trainer
 
 	def_trainer CAMDEN, "Camden"
-	tr_mon 56, MAGNETON
-	tr_mon 56, ELECTRODE
+	tr_mon 27, LANTURN, MALE
+	tr_mon 27, ELECTRODE, MALE | HISUIAN_FORM
 	end_trainer
 
 	def_trainer LANG, "Lang"
@@ -6252,8 +6259,9 @@ GuitaristMGroup:
 	end_trainer
 
 	def_trainer ROGER, "Roger"
-	tr_mon 56, RAICHU
-	tr_mon 58, ELECTABUZZ
+	tr_mon 27, JOLTEON, MALE
+	tr_mon 27, ELECTABUZZ, MALE
+	tr_mon 27, GOLEM, MALE | ALOLAN_FORM
 	end_trainer
 
 	def_trainer EZEKIEL, "Ezekiel"
@@ -6289,8 +6297,9 @@ GuitaristFGroup:
 	end_trainer
 
 	def_trainer RITSUKO, "Ritsuko"
-	tr_mon 56, JOLTEON
-	tr_mon 58, JOLTEON
+	tr_mon 27, RAICHU, FEMALE | ALOLAN_FORM
+	tr_mon 27, ELECTRODE, GENDERLESS | HISUIAN_FORM
+	tr_mon 27, JOLTEON, FEMALE
 	end_trainer
 
 	def_trainer WANDA, "Wanda"

@@ -19,11 +19,11 @@ RockTunnelB1F_MapScriptHeader:
 	object_event 27, 14, SPRITE_FIREBREATHER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, 0, OBJECTTYPE_GENERICTRAINER, 3, GenericTrainerFirebreatherCyd, -1
 	object_event 23, 24, SPRITE_HEX_MANIAC, SPRITEMOVEDATA_SPINRANDOM_FAST, 0, 0, -1, 0, OBJECTTYPE_GENERICTRAINER, 2, GenericTrainerHexManiacVivian, -1
 	object_event 10, 10, SPRITE_HIKER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, 0, OBJECTTYPE_GENERICTRAINER, 2, GenericTrainerHikerTimothy, -1
-	itemball_event  7, 17, NUGGET, 1, EVENT_ROCK_TUNNEL_B1F_IRON
-	itemball_event  7, 25, PP_UP, 1, EVENT_ROCK_TUNNEL_B1F_PP_UP
+	itemball_event 15, 17, NUGGET, 1, EVENT_ROCK_TUNNEL_B1F_IRON
+	itemball_event  8, 24, PP_UP, 1, EVENT_ROCK_TUNNEL_B1F_PP_UP
 	itemball_event 15,  2, REVIVE, 1, EVENT_ROCK_TUNNEL_B1F_REVIVE
 	; strengthboulder_event 10, 25
-	; tmhmball_
+	tmhmball_event  7, 17, TM_DIG, EVENT_NATIONAL_PARK_TM_DIG
 
 GenericTrainerFirebreatherCyd:
 	generictrainer FIREBREATHER, CYD, EVENT_BEAT_FIREBREATHER_CYD, FirebreatherCydSeenText, FirebreatherCydBeatenText

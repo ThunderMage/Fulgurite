@@ -5677,7 +5677,7 @@ endc
 	evos_attacks Tyranitar
 	learnset 1, DRAGON_RAGE ; evolution move
 	learnset 1, LOW_KICK ; HGSS tutor move
-	learnset 1, DRAGONBREATH ; GSC TM move
+	learnset 1, DRAGON_DANCE
 	learnset 1, TACKLE ; Sw/Sh move
 	learnset 1, BITE
 	learnset 1, LEER
@@ -5699,7 +5699,7 @@ endc
 	evos_attacks IronThorns
 	learnset 1, SPARK ; evolution move
 	learnset 1, LOW_KICK ; HGSS tutor move
-	learnset 1, DRAGONBREATH ; GSC TM move
+	learnset 1, DRAGON_DANCE
 	learnset 1, TACKLE ; Sw/Sh move
 	learnset 1, BITE
 	learnset 1, LEER

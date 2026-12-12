@@ -15,6 +15,7 @@ MahoganyTown_MapScriptHeader:
 	warp_event 23, 15, ROUTE_9, 3
 	warp_event  4, 12, ROUTE_10_NORTH, 1
 	warp_event  4, 13, ROUTE_10_NORTH, 2
+	warp_event  9, 11, GOLDENROD_NAME_RATER, 1
 	
 	def_coord_events
 	; coord_event  5,  5, SCENE_MAHOGANYTOWN_TRY_RAGECANDYBAR, MahoganyTownTryARageCandyBarScript

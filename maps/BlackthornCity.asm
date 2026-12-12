@@ -6,7 +6,7 @@ BlackthornCity_MapScriptHeader:
 	callback MAPCALLBACK_OBJECTS, BlackthornCitySantosCallback
 
 	def_warp_events
-	warp_event 18, 13, BLACKTHORN_GYM_1F, 1
+	warp_event 18, 13, FUCHSIA_GYM, 1
 	warp_event  5, 19, BLACKTHORN_DRAGON_SPEECH_HOUSE, 1
 	warp_event 17, 17, BLACKTHORN_EMYS_HOUSE, 1
 	warp_event 11, 15, BLACKTHORN_MART, 2

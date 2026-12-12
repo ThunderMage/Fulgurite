@@ -45,8 +45,3 @@ bank_ends.txt
 # local tools
 rgbds/
 deploy.sh
-
-# emulator save states
-*.ss1
-*.ss2
-*.ss3
