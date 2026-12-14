@@ -158,76 +158,76 @@ MahoganyGymGuyScript:
 ; .LyraToo
 	; jumpstd gymstatue3
 
-PryceText_Intro:
-	text "#mon have many"
-	line "experiences in"
+; PryceText_Intro:
+	; text "#mon have many"
+	; line "experiences in"
 
-	para "their lives, just"
-	line "like we do."
+	; para "their lives, just"
+	; line "like we do."
 
-	para "I, too, have seen"
-	line "and suffered much"
-	cont "in my life."
+	; para "I, too, have seen"
+	; line "and suffered much"
+	; cont "in my life."
 
-	para "Since I am your"
-	line "elder, let me show"
-	cont "you what I mean."
+	; para "Since I am your"
+	; line "elder, let me show"
+	; cont "you what I mean."
 
-	para "I have been with"
-	line "#mon since"
+	; para "I have been with"
+	; line "#mon since"
 
-	para "before you were"
-	line "born."
+	; para "before you were"
+	; line "born."
 
-	para "I do not lose"
-	line "easily."
+	; para "I do not lose"
+	; line "easily."
 
-	para "I, Pryce--the"
-	line "winter trainer--"
+	; para "I, Pryce--the"
+	; line "winter trainer--"
 
-	para "shall demonstrate"
-	line "my power!"
-	done
+	; para "shall demonstrate"
+	; line "my power!"
+	; done
 
-PryceText_Impressed:
-	text "Ah, I am impressed"
-	line "by your prowess."
+; PryceText_Impressed:
+	; text "Ah, I am impressed"
+	; line "by your prowess."
 
-	para "With your strong"
-	line "will, I know you"
+	; para "With your strong"
+	; line "will, I know you"
 
-	para "will overcome all"
-	line "life's obstacles."
+	; para "will overcome all"
+	; line "life's obstacles."
 
-	para "You are worthy of"
-	line "this Badge!"
-	done
+	; para "You are worthy of"
+	; line "this Badge!"
+	; done
 
-PryceText_GlacierBadgeSpeech:
-	text "That Badge will"
-	line "let your #mon"
+; PryceText_GlacierBadgeSpeech:
+	; text "That Badge will"
+	; line "let your #mon"
 
-	para "use Whirlpool to"
-	line "cross whirlpools."
+	; para "use Whirlpool to"
+	; line "cross whirlpools."
 
-	para "And this… This is"
-	line "a gift from me!"
-	done
+	; para "And this… This is"
+	; line "a gift from me!"
+	; done
 
-PryceText_CherishYourPokemon:
-	text "When the ice and"
-	line "snow melt, spring"
-	cont "arrives."
+; PryceText_CherishYourPokemon:
+	; text "When the ice and"
+	; line "snow melt, spring"
+	; cont "arrives."
 
-	para "You and your #-"
-	line "mon will be to-"
+	; para "You and your #-"
+	; line "mon will be to-"
 
-	para "gether for many"
-	line "years to come."
+	; para "gether for many"
+	; line "years to come."
 
-	para "Cherish your time"
-	line "together!"
-	done
+	; para "Cherish your time"
+	; line "together!"
+	; done
 
 BoarderRonaldSeenText:
 	text "I'll freeze your"

@@ -5626,7 +5626,7 @@ endc
 	evos_attacks Suicune
 	learnset 1, GUST
 	learnset 1, LEER
-	learnset 1, MIST
+	learnset 1, HAZE
 	learnset 1, WATER_GUN
 	learnset 6, WATER_PULSE
 	learnset 12, BITE
