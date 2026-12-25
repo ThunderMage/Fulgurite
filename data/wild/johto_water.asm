@@ -140,25 +140,32 @@
 	wildmon 20, TENTACRUEL
 	end_water_wildmons
 
+	def_water_wildmons ROUTE_29
+	db 2 percent ; encounter rate
+	wildmon 30, TENTACOOL
+	wildmon 30, HORSEA
+	wildmon 30, DRATINI
+	end_water_wildmons
+
 	def_water_wildmons ROUTE_30
 	db 2 percent ; encounter rate
-	wildmon 20, POLIWAG
-	wildmon 15, POLIWAG
-	wildmon 20, POLIWHIRL
+	wildmon 30, TENTACOOL
+	wildmon 30, HORSEA
+	wildmon 30, DRATINI
 	end_water_wildmons
 
 	def_water_wildmons ROUTE_31
 	db 2 percent ; encounter rate
-	wildmon 20, POLIWAG
-	wildmon 15, POLIWAG
-	wildmon 20, POLIWHIRL
+	wildmon 30, SHELLDER
+	wildmon 30, STARYU
+	wildmon 30, TYNAMO
 	end_water_wildmons
 
 	def_water_wildmons ROUTE_32
 	db 4 percent ; encounter rate
-	wildmon 15, TENTACOOL
-	wildmon 20, QUAGSIRE
-	wildmon 20, TENTACRUEL
+	wildmon 30, TENTACOOL
+	wildmon 30, HORSEA
+	wildmon 30, DRATINI
 	end_water_wildmons
 
 	def_water_wildmons ROUTE_34
@@ -233,51 +240,58 @@
 
 	def_water_wildmons NEW_BARK_TOWN
 	db 6 percent ; encounter rate
-	wildmon 20, TENTACOOL
-	wildmon 15, TENTACOOL
-	wildmon 20, TENTACRUEL
+	wildmon 30, SHELLDER
+	wildmon 30, STARYU
+	wildmon 30, TYNAMO
 	end_water_wildmons
 
 	def_water_wildmons CHERRYGROVE_CITY
 	db 6 percent ; encounter rate
-	wildmon 20, TENTACOOL
-	wildmon 15, TENTACOOL
-	wildmon 20, TENTACRUEL
+	wildmon 30, MAGIKARP
+	wildmon 30, CHINCHOU
+	wildmon 30, DREEPY
 	end_water_wildmons
 
 	def_water_wildmons VIOLET_CITY
 	db 2 percent ; encounter rate
-	wildmon 20, POLIWAG
-	wildmon 15, POLIWAG
-	wildmon 20, POLIWHIRL
+	wildmon 30, MAGIKARP
+	wildmon 30, CHINCHOU
+	wildmon 30, DREEPY
+	end_water_wildmons
+	
+	def_water_wildmons AZALEA_TOWN
+	db 2 percent ; encounter rate
+	wildmon 30, MAGIKARP
+	wildmon 30, CHINCHOU
+	wildmon 30, DREEPY
 	end_water_wildmons
 
 	def_water_wildmons CIANWOOD_CITY
 	db 6 percent ; encounter rate
-	wildmon 20, TENTACOOL
-	wildmon 20, STARYU
-	wildmon 20, REMORAID
+	wildmon 30, MAGIKARP
+	wildmon 30, CHINCHOU
+	wildmon 30, DREEPY
 	end_water_wildmons
 
 	def_water_wildmons GOLDENROD_CITY
 	db 4 percent ; encounter rate
-	wildmon 20, REMORAID
-	wildmon 15, REMORAID
-	wildmon 20, OCTILLERY
+	wildmon 30, MAGIKARP
+	wildmon 30, CHINCHOU
+	wildmon 30, DREEPY
 	end_water_wildmons
 
 	def_water_wildmons OLIVINE_CITY
 	db 6 percent ; encounter rate
-	wildmon 20, TENTACOOL
-	wildmon 15, TENTACOOL
-	wildmon 20, TENTACRUEL
+	wildmon 30, SHELLDER
+	wildmon 30, STARYU
+	wildmon 30, TYNAMO
 	end_water_wildmons
 
 	def_water_wildmons ECRUTEAK_CITY
 	db 2 percent ; encounter rate
-	wildmon 20, POLIWAG
-	wildmon 15, POLIWAG
-	wildmon 20, POLIWHIRL
+	wildmon 30, MAGIKARP
+	wildmon 30, CHINCHOU
+	wildmon 30, DREEPY
 	end_water_wildmons
 
 	def_water_wildmons ECRUTEAK_SHRINE_OUTSIDE
@@ -296,9 +310,9 @@
 
 	def_water_wildmons BLACKTHORN_CITY
 	db 4 percent ; encounter rate
-	wildmon 15, MAGIKARP
-	wildmon 10, MAGIKARP
-	wildmon 5, MAGIKARP
+	wildmon 30, SHELLDER
+	wildmon 30, STARYU
+	wildmon 30, TYNAMO
 	end_water_wildmons
 
 	def_water_wildmons SILVER_CAVE_OUTSIDE

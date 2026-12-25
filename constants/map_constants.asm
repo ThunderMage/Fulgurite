@@ -186,7 +186,7 @@ ENDM
 	map_const SEAFOAM_ISLANDS_B2F,                        20, 10 ;  5
 	map_const SEAFOAM_ISLANDS_B3F,                        20, 10 ;  6
 	map_const SEAFOAM_ISLANDS_B4F,                        20, 10 ;  7
-	map_const ROUTE_19,                                   10, 29 ;  8
+	map_const ROUTE_19,                                   16, 18 ;  8
 	map_const ROUTE_20,                                   55,  9 ;  9
 	map_const ROUTE_21,                                   10, 48 ; 10
 	map_const URAGA_CHANNEL_WEST,                         10, 15 ; 11

@@ -2990,7 +2990,7 @@ endc
 	learnset 1, TACKLE
 	learnset 1, FOCUS_ENERGY
 	learnset 4, MUD_SLAP
-	learnset 7, MACH_PUNCH
+	learnset 7, ENDURE
 	learnset 10, KARATE_CHOP
 	learnset 13, BULLET_PUNCH
 	learnset 16, ROAR
@@ -3000,7 +3000,7 @@ endc
 	learnset 28, ROCK_SMASH
 	learnset 31, SEISMIC_TOSS
 	learnset 34, DRAIN_PUNCH
-	learnset 37, ENDURE
+	learnset 37, MACH_PUNCH
 	learnset 40, CLOSE_COMBAT
 	learnset 43, BELLY_DRUM
 	learnset 46, IRON_HEAD
@@ -3011,7 +3011,7 @@ endc
 	learnset 1, TACKLE
 	learnset 1, FOCUS_ENERGY
 	learnset 1, MUD_SLAP
-	learnset 1, MACH_PUNCH
+	learnset 1, ENDURE
 	learnset 1, KARATE_CHOP
 	learnset 1, BULLET_PUNCH
 	learnset 1, ROAR
@@ -3021,7 +3021,7 @@ endc
 	learnset 28, ROCK_SMASH
 	learnset 31, SEISMIC_TOSS
 	learnset 34, DRAIN_PUNCH
-	learnset 37, ENDURE
+	learnset 37, MACH_PUNCH
 	learnset 40, CLOSE_COMBAT
 	learnset 43, BELLY_DRUM
 	learnset 46, IRON_HEAD
@@ -3031,7 +3031,7 @@ endc
 	learnset 1, TACKLE
 	learnset 1, FOCUS_ENERGY
 	learnset 1, MUD_SLAP
-	learnset 1, MACH_PUNCH
+	learnset 1, ENDURE
 	learnset 1, KARATE_CHOP
 	learnset 1, BULLET_PUNCH
 	learnset 1, ROAR
@@ -3042,7 +3042,7 @@ endc
 	learnset 28, ROCK_SMASH
 	learnset 31, SEISMIC_TOSS
 	learnset 34, DRAIN_PUNCH
-	learnset 37, ENDURE
+	learnset 37, MACH_PUNCH
 	learnset 40, CLOSE_COMBAT
 	learnset 43, BELLY_DRUM
 	learnset 46, IRON_HEAD

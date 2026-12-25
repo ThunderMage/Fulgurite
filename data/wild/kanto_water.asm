@@ -20,12 +20,26 @@
 	wildmon  55, REMORAID
 	wildmon  57, OCTILLERY
 	end_water_wildmons
+	
+	def_water_wildmons ROUTE_3
+	db 4 percent ; encounter rate
+	wildmon  30, MAGIKARP
+	wildmon  30, CHINCHOU
+	wildmon  30, DREEPY
+	end_water_wildmons
 
 	def_water_wildmons ROUTE_4
 	db 4 percent ; encounter rate
-	wildmon  55, REMORAID
-	wildmon  60, OCTILLERY
-	wildmon  55, REMORAID
+	wildmon  30, REMORAID
+	wildmon  30, QWILFISH, HISUIAN_FORM
+	wildmon  30, QWILFISH
+	end_water_wildmons
+	
+	def_water_wildmons ROUTE_5
+	db 4 percent ; encounter rate
+	wildmon  30, REMORAID
+	wildmon  30, QWILFISH, HISUIAN_FORM
+	wildmon  30, QWILFISH
 	end_water_wildmons
 
 	def_water_wildmons ROUTE_6
@@ -35,53 +49,53 @@
 	wildmon  45, REMORAID
 	end_water_wildmons
 
-	def_water_wildmons ROUTE_9
+	def_water_wildmons ROUTE_7
 	db 4 percent ; encounter rate
-	wildmon  47, REMORAID
-	wildmon  42, REMORAID
-	wildmon  47, OCTILLERY
+	wildmon  30, MAGIKARP
+	wildmon  30, CHINCHOU
+	wildmon  30, DREEPY
 	end_water_wildmons
 
 	def_water_wildmons ROUTE_10_NORTH
 	db 4 percent ; encounter rate
-	wildmon  47, REMORAID
-	wildmon  47, REMORAID
-	wildmon  52, OCTILLERY
+	wildmon  30, SHELLDER
+	wildmon  30, STARYU
+	wildmon  30, TYNAMO
 	end_water_wildmons
 
 	def_water_wildmons ROUTE_12_NORTH
 	db 6 percent ; encounter rate
-	wildmon  48, TENTACOOL
-	wildmon  52, QUAGSIRE
-	wildmon  54, TENTACRUEL
+	wildmon  30, MAGIKARP
+	wildmon  30, CHINCHOU
+	wildmon  30, DREEPY
 	end_water_wildmons
 
 	def_water_wildmons ROUTE_12_SOUTH
 	db 6 percent ; encounter rate
-	wildmon  48, TENTACOOL
-	wildmon  52, QUAGSIRE
-	wildmon  54, TENTACRUEL
+	wildmon  30, MAGIKARP
+	wildmon  30, CHINCHOU
+	wildmon  30, DREEPY
 	end_water_wildmons
 
 	def_water_wildmons ROUTE_13_EAST
 	db 6 percent ; encounter rate
-	wildmon  49, TENTACOOL
-	wildmon  53, QUAGSIRE
-	wildmon  55, TENTACRUEL
+	wildmon  30, SHELLDER
+	wildmon  30, STARYU
+	wildmon  30, TYNAMO
 	end_water_wildmons
 
 	def_water_wildmons ROUTE_14
 	db 6 percent ; encounter rate
-	wildmon  49, TENTACOOL
-	wildmon  53, QUAGSIRE
-	wildmon  55, TENTACRUEL
+	wildmon  30, SHELLDER
+	wildmon  30, STARYU
+	wildmon  30, TYNAMO
 	end_water_wildmons
 
 	def_water_wildmons ROUTE_16_WEST
 	db 6 percent ; encounter rate
-	wildmon  53, TENTACOOL
-	wildmon  55, OCTILLERY
-	wildmon  57, TENTACRUEL
+	wildmon  30, MAGIKARP
+	wildmon  30, CHINCHOU
+	wildmon  30, DREEPY
 	end_water_wildmons
 
 	def_water_wildmons LUCKY_ISLAND
@@ -93,135 +107,135 @@
 
 	def_water_wildmons ROUTE_18_WEST
 	db 6 percent ; encounter rate
-	wildmon  54, TENTACOOL
-	wildmon  56, TENTACOOL
-	wildmon  58, TENTACRUEL
+	wildmon  30, REMORAID
+	wildmon  30, QWILFISH, HISUIAN_FORM
+	wildmon  30, QWILFISH
 	end_water_wildmons
 
 	def_water_wildmons ROUTE_19
 	db 6 percent ; encounter rate
-	wildmon  54, TENTACOOL
-	wildmon  56, TENTACOOL
-	wildmon  58, TENTACRUEL
+	wildmon  30, TENTACOOL
+	wildmon  30, HORSEA
+	wildmon  30, DRATINI
 	end_water_wildmons
 
 	def_water_wildmons ROUTE_20
 	db 6 percent ; encounter rate
-	wildmon  54, TENTACOOL
-	wildmon  56, TENTACOOL
-	wildmon  58, TENTACRUEL
+	wildmon  30, TENTACOOL
+	wildmon  30, HORSEA
+	wildmon  30, DRATINI
 	end_water_wildmons
 
 	def_water_wildmons ROUTE_21
 	db 6 percent ; encounter rate
-	wildmon  54, TENTACOOL
-	wildmon  56, TENTACOOL
-	wildmon  58, TENTACRUEL
+	wildmon  30, TENTACOOL
+	wildmon  30, HORSEA
+	wildmon  30, DRATINI
 	end_water_wildmons
 
 	def_water_wildmons ROUTE_22
 	db 2 percent ; encounter rate
-	wildmon  54, MAGIKARP
-	wildmon  56, POLIWAG
-	wildmon  58, POLIWHIRL
+	wildmon  30, TENTACOOL
+	wildmon  30, HORSEA
+	wildmon  30, DRATINI
 	end_water_wildmons
 
 	def_water_wildmons ROUTE_23_NORTH
 	db 6 percent ; encounter rate
-	wildmon  35, TENTACRUEL
-	wildmon  35, KINGLER
-	wildmon  35, GYARADOS
+	wildmon  30, TENTACOOL
+	wildmon  30, HORSEA
+	wildmon  30, DRATINI
 	end_water_wildmons
 
 	def_water_wildmons ROUTE_23_SOUTH
 	db 6 percent ; encounter rate
-	wildmon  35, TENTACRUEL
-	wildmon  35, KINGLER
-	wildmon  35, GYARADOS
+	wildmon  30, TENTACOOL
+	wildmon  30, HORSEA
+	wildmon  30, DRATINI
 	end_water_wildmons
 
 	def_water_wildmons ROUTE_24
 	db 4 percent ; encounter rate
-	wildmon  48, MAGIKARP
-	wildmon  50, REMORAID
-	wildmon  52, OCTILLERY
+	wildmon  30, TENTACOOL
+	wildmon  30, HORSEA
+	wildmon  30, DRATINI
 	end_water_wildmons
 
 	def_water_wildmons ROUTE_25
 	db 4 percent ; encounter rate
-	wildmon  48, MAGIKARP
-	wildmon  50, REMORAID
-	wildmon  52, OCTILLERY
+	wildmon  30, TENTACOOL
+	wildmon  30, HORSEA
+	wildmon  30, DRATINI
 	end_water_wildmons
 
 	def_water_wildmons ROUTE_26
 	db 6 percent ; encounter rate
-	wildmon  35, TENTACOOL
-	wildmon  30, TENTACOOL
-	wildmon  35, TENTACRUEL
+	wildmon  30, SHELLDER
+	wildmon  30, STARYU
+	wildmon  30, TYNAMO
 	end_water_wildmons
 
 	def_water_wildmons ROUTE_27
 	db 6 percent ; encounter rate
-	wildmon  20, TENTACOOL
-	wildmon  15, TENTACOOL
-	wildmon  20, TENTACRUEL
+	wildmon  30, SHELLDER
+	wildmon  30, STARYU
+	wildmon  30, TYNAMO
 	end_water_wildmons
 
 	def_water_wildmons ROUTE_28
 	db 2 percent ; encounter rate
-	wildmon  60, POLIWHIRL
-	wildmon  65, POLIWHIRL
-	wildmon  65, POLIWRATH
+	wildmon  30, TENTACOOL
+	wildmon  30, HORSEA
+	wildmon  30, DRATINI
 	end_water_wildmons
 
 	def_water_wildmons PALLET_TOWN
 	db 6 percent ; encounter rate
-	wildmon  55, TENTACOOL
-	wildmon  50, TENTACOOL
-	wildmon  55, TENTACRUEL
+	wildmon  30, SHELLDER
+	wildmon  30, STARYU
+	wildmon  30, TYNAMO
 	end_water_wildmons
 
 	def_water_wildmons VIRIDIAN_CITY
 	db 2 percent ; encounter rate
-	wildmon  55, POLIWAG
-	wildmon  50, POLIWAG
-	wildmon  55, POLIWHIRL
+	wildmon  30, SHELLDER
+	wildmon  30, STARYU
+	wildmon  30, TYNAMO
 	end_water_wildmons
 
 	def_water_wildmons CERULEAN_CITY
 	db 4 percent ; encounter rate
-	wildmon  55, REMORAID
-	wildmon  50, REMORAID
-	wildmon  55, OCTILLERY
+	wildmon  30, SHELLDER
+	wildmon  30, STARYU
+	wildmon  30, TYNAMO
 	end_water_wildmons
 
 	def_water_wildmons VERMILION_CITY
 	db 6 percent ; encounter rate
-	wildmon  45, TENTACOOL
-	wildmon  40, TENTACOOL
-	wildmon  45, TENTACRUEL
+	wildmon  30, SHELLDER
+	wildmon  30, STARYU
+	wildmon  30, TYNAMO
 	end_water_wildmons
 
 	def_water_wildmons CELADON_CITY
 	db 2 percent ; encounter rate
-	wildmon  55, GRIMER
-	wildmon  50, GRIMER
-	wildmon  55, MUK
+	wildmon  30, SHELLDER
+	wildmon  30, STARYU
+	wildmon  30, TYNAMO
 	end_water_wildmons
 
 	def_water_wildmons FUCHSIA_CITY
 	db 2 percent ; encounter rate
-	wildmon  55, MAGIKARP
-	wildmon  50, MAGIKARP
-	wildmon  55, MAGIKARP
+	wildmon  30, SHELLDER
+	wildmon  30, STARYU
+	wildmon  30, TYNAMO
 	end_water_wildmons
 
 	def_water_wildmons CINNABAR_ISLAND
 	db 6 percent ; encounter rate
-	wildmon  55, TENTACOOL
-	wildmon  50, TENTACOOL
-	wildmon  55, TENTACRUEL
+	wildmon  30, SHELLDER
+	wildmon  30, STARYU
+	wildmon  30, TYNAMO
 	end_water_wildmons
 
 	def_water_wildmons CERULEAN_CAPE
